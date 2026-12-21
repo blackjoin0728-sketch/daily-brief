@@ -25,6 +25,7 @@ from config import (
 
 JST = timezone(timedelta(hours=9))
 HTML_TAG_RE = re.compile(r"<[^>]+>")
+IMG_SRC_RE = re.compile(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', re.IGNORECASE)
 WHITESPACE_RE = re.compile(r"\s+")
 
 
@@ -38,6 +39,7 @@ class RawArticle:
     category: str
     lang: str
     published_at: str  # ISO 8601 (JST) または空文字
+    image_url: str = ""  # RSSから取得したアイキャッチ画像URL（任意）
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -60,6 +62,50 @@ def clean_text(text: str, max_chars: int | None = None) -> str:
     if max_chars and len(normalized) > max_chars:
         return normalized[: max_chars - 1] + "…"
     return normalized
+
+
+def extract_image_url(entry: dict) -> str:
+    """RSSエントリーからアイキャッチ画像URL（http/https）を抽出する。"""
+    # 1. media:content / media:thumbnail（複数サイズがある場合は最大幅を優先）
+    for key in ("media_content", "media_thumbnail"):
+        items = entry.get(key) or []
+        best_url = ""
+        best_width = -1
+        for item in items:
+            url = (item.get("url") or "").strip()
+            if not url.startswith(("http://", "https://")) or url.endswith(".svg"):
+                continue
+            try:
+                w = int(item.get("width") or 0)
+            except (TypeError, ValueError):
+                w = 0
+            if w > best_width:
+                best_width = w
+                best_url = url
+        if best_url:
+            return best_url
+
+    # 2. enclosures / links (image/*)
+    for link in entry.get("links") or []:
+        ltype = (link.get("type") or "").lower()
+        href = (link.get("href") or "").strip()
+        if ltype.startswith("image/") and href.startswith(("http://", "https://")):
+            return href
+
+    # 3. summary / content HTML内の <img> タグ
+    html_candidates = [entry.get("summary") or "", entry.get("description") or ""]
+    for content_item in entry.get("content") or []:
+        html_candidates.append(content_item.get("value") or "")
+    for chunk in html_candidates:
+        match = IMG_SRC_RE.search(chunk)
+        if match:
+            candidate = html.unescape(match.group(1)).strip()
+            # トラッキングピクセル等の極小・アイコン画像を簡易除外
+            lowered = candidate.lower()
+            if not any(ng in lowered for ng in ("pixel", "1x1", "spacer", "icon", "logo", "avatar")):
+                return candidate
+
+    return ""
 
 
 def parse_entry_datetime(entry: dict) -> datetime | None:
@@ -99,6 +145,7 @@ def fetch_single_feed(source: FeedSource, cutoff_utc: datetime) -> FeedFetchResu
 
             raw_summary = entry.get("summary") or entry.get("description") or ""
             summary = clean_text(raw_summary, max_chars=SUMMARY_MAX_CHARS)
+            image_url = extract_image_url(entry)
 
             dt_utc = parse_entry_datetime(entry)
             published_jst = dt_utc.astimezone(JST).isoformat() if dt_utc else ""
@@ -112,6 +159,7 @@ def fetch_single_feed(source: FeedSource, cutoff_utc: datetime) -> FeedFetchResu
                 category=source.category,
                 lang=source.lang,
                 published_at=published_jst,
+                image_url=image_url,
             )
 
             # 新しい記事を優先しつつ、更新頻度が低いメディア向けにフォールバックも保持

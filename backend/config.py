@@ -41,18 +41,19 @@ CATEGORY_MAP: dict[str, CategoryDef] = {c.id: c for c in CATEGORIES}
 # 1つのフィードが取得失敗しても全体を止めずにスキップする設計
 RSS_FEEDS: list[FeedSource] = [
     # --- 🇯🇵 日本時事 ---
-    FeedSource("NHKニュース（主要）", "https://www3.nhk.or.jp/rss/news/cat0.xml", "japan", "ja", 10),
-    FeedSource("NHKニュース（社会）", "https://www3.nhk.or.jp/rss/news/cat1.xml", "japan", "ja", 6),
-    FeedSource("Yahoo!ニュース（主要）", "https://news.yahoo.co.jp/rss/topics/top-picks.xml", "japan", "ja", 8),
+    FeedSource("Yahoo!ニュース（主要）", "https://news.yahoo.co.jp/rss/topics/top-picks.xml", "japan", "ja", 10),
+    FeedSource("Yahoo!ニュース（国内）", "https://news.yahoo.co.jp/rss/topics/domestic.xml", "japan", "ja", 10),
+    FeedSource("朝日新聞デジタル（速報）", "https://www.asahi.com/rss/asahi/newsheadlines.rdf", "japan", "ja", 10),
+    FeedSource("毎日新聞（速報）", "https://mainichi.jp/rss/etc/mainichi-flash.rss", "japan", "ja", 10),
 
     # --- 🌍 世界時事 ---
     FeedSource("BBC News (World)", "https://feeds.bbci.co.uk/news/world/rss.xml", "world", "en", 10),
     FeedSource("The Guardian (World)", "https://www.theguardian.com/world/rss", "world", "en", 8),
     FeedSource("NPR News (World)", "https://feeds.npr.org/1004/rss.xml", "world", "en", 6),
-    FeedSource("NHKニュース（国際）", "https://www3.nhk.or.jp/rss/news/cat6.xml", "world", "ja", 6),
+    FeedSource("Yahoo!ニュース（国際）", "https://news.yahoo.co.jp/rss/topics/world.xml", "world", "ja", 6),
 
     # --- 💹 経済・ビジネス ---
-    FeedSource("NHKニュース（経済）", "https://www3.nhk.or.jp/rss/news/cat5.xml", "economy", "ja", 6),
+    FeedSource("Yahoo!ニュース（経済）", "https://news.yahoo.co.jp/rss/topics/business.xml", "economy", "ja", 8),
     FeedSource("東洋経済オンライン", "https://toyokeizai.net/list/feed/rss", "economy", "ja", 6),
     FeedSource("CNBC Top News", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114", "economy", "en", 6),
 
@@ -77,7 +78,7 @@ RSS_FEEDS: list[FeedSource] = [
 
     # --- 🏅 スポーツ ---
     FeedSource("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml", "sports", "en", 8),
-    FeedSource("NHKニュース（スポーツ）", "https://www3.nhk.or.jp/rss/news/cat7.xml", "sports", "ja", 6),
+    FeedSource("Yahoo!ニュース（スポーツ）", "https://news.yahoo.co.jp/rss/topics/sports.xml", "sports", "ja", 8),
 
     # --- 🧭 未知の扉（セレンディピティ枠） ---
     FeedSource("The Conversation", "https://theconversation.com/global/articles.atom", "discovery", "en", 8),

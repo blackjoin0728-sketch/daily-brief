@@ -15,6 +15,7 @@ venv/
 node_modules/
 frontend/dist/
 .vite/
+*.tsbuildinfo
 
 # OS / Editor
 .DS_Store

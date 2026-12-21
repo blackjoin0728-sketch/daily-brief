@@ -25,6 +25,7 @@ sys.path.insert(0, str(BACKEND_DIR))
 
 from config import CATEGORY_MAP  # noqa: E402
 from fetch_rss import fetch_all_articles  # noqa: E402
+from notify_line import send_line_message  # noqa: E402
 from summarize import format_line_preview, generate_daily_brief  # noqa: E402
 
 
@@ -87,7 +88,29 @@ def main() -> int:
         default=None,
         help="使用するGeminiモデルを上書き指定する",
     )
+    parser.add_argument(
+        "--notify-line",
+        action="store_true",
+        help="ニュース生成後に LINE Messaging API で配信する",
+    )
+    parser.add_argument(
+        "--notify-only",
+        action="store_true",
+        help="生成済みの data/latest.json を使って LINE 配信のみ実行する（単体テスト・デプロイ後通知用）",
+    )
     args = parser.parse_args()
+
+    # 生成済みJSONを使ってLINE配信のみ行うモード
+    if args.notify_only:
+        latest_path = DATA_DIR / "latest.json"
+        if not latest_path.exists():
+            print(f"❌ {latest_path} が見つかりません。先にニュースを生成してください。")
+            return 1
+        brief_data = json.loads(latest_path.read_text(encoding="utf-8"))
+        message = format_line_preview(brief_data, app_url=os.getenv("APP_URL", ""))
+        print(f"📤 LINE配信メッセージ（{len(message)}文字）を送信します...")
+        send_line_message(message)
+        return 0
 
     print("📡 国内外のRSSフィードから記事を収集しています...")
     articles, feed_results = fetch_all_articles()
@@ -138,8 +161,8 @@ def main() -> int:
         print("❌ 記事を1件も取得できなかったため中断します。")
         return 1
 
-    print("\n🤖 Gemini API で記事の厳選・翻訳・要約・豆知識生成を実行しています...")
-    brief_data = generate_daily_brief(articles, model_name=args.model)
+    print("\n🤖 Gemini API で記事の厳選・翻訳・要約・豆知識・おすすめ本生成を実行しています...")
+    brief_data = generate_daily_brief(articles, model_name=args.model, data_dir=DATA_DIR)
 
     date_str = brief_data["date"]
     dated_path = DATA_DIR / f"{date_str}.json"
@@ -159,6 +182,10 @@ def main() -> int:
     print(preview)
     print("=" * 50)
     print(f"文字数: {len(preview)} / 5000文字")
+
+    if args.notify_line:
+        send_line_message(preview)
+
     return 0
 
 
