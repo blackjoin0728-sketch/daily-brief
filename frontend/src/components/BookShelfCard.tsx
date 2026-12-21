@@ -1,11 +1,17 @@
-import { BookOpen, Search, Sparkles } from 'lucide-react'
+import { Bookmark, BookOpen, Search, Sparkles } from 'lucide-react'
 import type { BookRecommendation } from '../types'
 
 interface BookShelfCardProps {
   books: BookRecommendation[]
+  savedBookKeys: Set<string>
+  onToggleSaveBook: (book: BookRecommendation) => void
 }
 
-export function BookShelfCard({ books }: BookShelfCardProps) {
+export function makeBookKey(book: Pick<BookRecommendation, 'title' | 'author'>): string {
+  return `${book.title.trim()}::${book.author.trim()}`
+}
+
+export function BookShelfCard({ books, savedBookKeys, onToggleSaveBook }: BookShelfCardProps) {
   if (!books || books.length === 0) return null
 
   return (
@@ -26,6 +32,8 @@ export function BookShelfCard({ books }: BookShelfCardProps) {
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {books.map((book) => {
           const isNovel = book.kind === 'novel'
+          const key = makeBookKey(book)
+          const isSaved = savedBookKeys.has(key)
           const query = encodeURIComponent(`${book.title} ${book.author}`)
           const googleUrl = `https://www.google.com/search?q=${query}`
           const amazonUrl = `https://www.amazon.co.jp/s?k=${query}`
@@ -36,20 +44,36 @@ export function BookShelfCard({ books }: BookShelfCardProps) {
               className="flex flex-col justify-between rounded-xl border border-stone-200/80 bg-white/95 p-4 shadow-[0_1px_4px_rgba(24,34,50,0.03)] dark:border-stone-800 dark:bg-[#1a1f28]"
             >
               <div>
-                {/* ジャンル & テーマタグ */}
-                <div className="mb-2.5 flex flex-wrap items-center gap-1.5">
-                  <span
-                    className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
-                      isNovel
-                        ? 'bg-rose-100/90 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300'
-                        : 'bg-emerald-100/90 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                {/* ジャンル & 積読帳保存ボタン */}
+                <div className="mb-2.5 flex items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    <span
+                      className={`rounded-full px-2.5 py-0.5 text-[11px] font-bold ${
+                        isNovel
+                          ? 'bg-rose-100/90 text-rose-800 dark:bg-rose-950/60 dark:text-rose-300'
+                          : 'bg-emerald-100/90 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                      }`}
+                    >
+                      {isNovel ? '📖 小説' : '🧠 知識・教養'}
+                    </span>
+                    <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-300">
+                      {book.theme_tag}
+                    </span>
+                  </div>
+
+                  <button
+                    type="button"
+                    onClick={() => onToggleSaveBook(book)}
+                    aria-label={isSaved ? '積読帳から外す' : '積読帳に保存する'}
+                    className={`inline-flex shrink-0 items-center gap-1 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all active:scale-95 ${
+                      isSaved
+                        ? 'border-emerald-500 bg-emerald-600 text-white shadow-xs dark:border-emerald-500 dark:bg-emerald-600'
+                        : 'border-emerald-300/80 bg-emerald-50/70 text-emerald-800 hover:bg-emerald-100/80 dark:border-emerald-500/40 dark:bg-stone-900/60 dark:text-emerald-300'
                     }`}
                   >
-                    {isNovel ? '📖 小説' : '🧠 知識・教養'}
-                  </span>
-                  <span className="rounded-full bg-stone-100 px-2 py-0.5 text-[11px] font-medium text-stone-600 dark:bg-stone-800 dark:text-stone-300">
-                    {book.theme_tag}
-                  </span>
+                    <Bookmark className={`h-3 w-3 ${isSaved ? 'fill-current' : ''}`} />
+                    <span>{isSaved ? '保存済み' : '積読帳へ'}</span>
+                  </button>
                 </div>
 
                 {/* 書名・著者 */}

@@ -65,6 +65,15 @@ export interface BookRecommendation {
   hidden_story: string
 }
 
+export type ReadingStatus = 'want' | 'reading' | 'done'
+
+export interface SavedBook extends BookRecommendation {
+  id: string
+  brief_date: string
+  saved_at: string
+  status: ReadingStatus
+}
+
 export interface DailyBriefData {
   date: string
   generated_at: string

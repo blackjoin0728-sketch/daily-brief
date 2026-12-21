@@ -17,9 +17,10 @@ import {
 } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { ArticleCard } from './components/ArticleCard'
-import { BookShelfCard } from './components/BookShelfCard'
+import { BookShelfCard, makeBookKey } from './components/BookShelfCard'
 import { IosInstallHint } from './components/IosInstallHint'
 import { PaperMap } from './components/PaperMap'
+import { ReadingListView } from './components/ReadingListView'
 import { SavedArticlesView } from './components/SavedArticlesView'
 import { SettingsView } from './components/SettingsView'
 import { TriviaCard } from './components/TriviaCard'
@@ -28,16 +29,19 @@ import { useLocalStorage } from './hooks/useLocalStorage'
 import type {
   ArchiveIndex,
   Article,
+  BookRecommendation,
   CategoryId,
   CategoryPreferences,
   CategoryVisibility,
   DailyBriefData,
+  ReadingStatus,
   SavedArticle,
+  SavedBook,
   SavedTrivia,
 } from './types'
 
 type FilterKey = 'all' | 'top3' | CategoryId
-type MainTab = 'brief' | 'saved' | 'trivia' | 'settings'
+type MainTab = 'brief' | 'saved' | 'trivia' | 'books' | 'settings'
 
 function formatDisplayDate(dateStr: string): string {
   const parts = dateStr.split('-').map(Number)
@@ -70,6 +74,7 @@ export function App() {
   const [readIds, setReadIds] = useLocalStorage<string[]>('daily-brief-read-ids', [])
   const [savedArticles, setSavedArticles] = useLocalStorage<SavedArticle[]>('daily-brief-saved-articles', [])
   const [savedTrivias, setSavedTrivias] = useLocalStorage<SavedTrivia[]>('daily-brief-saved-trivias', [])
+  const [savedBooks, setSavedBooks] = useLocalStorage<SavedBook[]>('daily-brief-saved-books', [])
   const [categoryPrefs, setCategoryPrefs] = useLocalStorage<CategoryPreferences>('daily-brief-category-prefs', {})
   const [theme, setTheme] = useLocalStorage<'light' | 'dark'>(
     'daily-brief-theme',
@@ -217,6 +222,43 @@ export function App() {
       setSavedTrivias((prev) => prev.filter((t) => t.id !== id))
     },
     [setSavedTrivias]
+  )
+
+  // おすすめ本の積読帳保存・ステータス管理
+  const savedBookKeySet = useMemo(() => new Set(savedBooks.map((b) => makeBookKey(b))), [savedBooks])
+
+  const toggleSaveBook = useCallback(
+    (book: BookRecommendation) => {
+      const key = makeBookKey(book)
+      setSavedBooks((prev) => {
+        if (prev.some((b) => makeBookKey(b) === key)) {
+          return prev.filter((b) => makeBookKey(b) !== key)
+        }
+        const entry: SavedBook = {
+          ...book,
+          id: key,
+          brief_date: brief?.date ?? new Date().toISOString().slice(0, 10),
+          saved_at: new Date().toISOString(),
+          status: 'want',
+        }
+        return [entry, ...prev]
+      })
+    },
+    [brief, setSavedBooks]
+  )
+
+  const updateBookStatus = useCallback(
+    (id: string, status: ReadingStatus) => {
+      setSavedBooks((prev) => prev.map((b) => (b.id === id ? { ...b, status } : b)))
+    },
+    [setSavedBooks]
+  )
+
+  const removeSavedBook = useCallback(
+    (id: string) => {
+      setSavedBooks((prev) => prev.filter((b) => b.id !== id))
+    },
+    [setSavedBooks]
   )
 
   const handleChangeCategoryPref = useCallback(
@@ -400,6 +442,14 @@ export function App() {
 
         {activeTab === 'trivia' && (
           <TriviaCollectionView savedTrivias={savedTrivias} onRemoveTrivia={removeSavedTrivia} />
+        )}
+
+        {activeTab === 'books' && (
+          <ReadingListView
+            savedBooks={savedBooks}
+            onUpdateStatus={updateBookStatus}
+            onRemoveBook={removeSavedBook}
+          />
         )}
 
         {activeTab === 'settings' && (
@@ -617,10 +667,14 @@ export function App() {
                   </div>
                 )}
 
-                {/* 今日のおすすめ本（小説1冊＋知識系1冊） */}
+                {/* 今日のおすすめ本（小説1冊＋知識系1冊・積読帳保存対応） */}
                 {brief.book_recommendations && brief.book_recommendations.length > 0 && (
                   <div className="mt-6">
-                    <BookShelfCard books={brief.book_recommendations} />
+                    <BookShelfCard
+                      books={brief.book_recommendations}
+                      savedBookKeys={savedBookKeySet}
+                      onToggleSaveBook={toggleSaveBook}
+                    />
                   </div>
                 )}
 
@@ -643,7 +697,7 @@ export function App() {
         className="fixed inset-x-0 bottom-0 z-40 border-t border-stone-200/90 bg-[#faf9f6]/95 backdrop-blur-md dark:border-stone-800/90 dark:bg-[#111318]/95"
         style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
       >
-        <div className="mx-auto grid max-w-2xl grid-cols-4">
+        <div className="mx-auto grid max-w-2xl grid-cols-5">
           <BottomNavButton
             active={activeTab === 'brief'}
             onClick={() => {
@@ -660,7 +714,7 @@ export function App() {
               window.scrollTo({ top: 0, behavior: 'smooth' })
             }}
             icon={<Bookmark className="h-5 w-5" />}
-            label="保存記事"
+            label="保存"
             badge={savedArticles.length}
           />
           <BottomNavButton
@@ -672,6 +726,16 @@ export function App() {
             icon={<Lightbulb className="h-5 w-5" />}
             label="雑学帳"
             badge={savedTrivias.length}
+          />
+          <BottomNavButton
+            active={activeTab === 'books'}
+            onClick={() => {
+              setActiveTab('books')
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            icon={<BookOpen className="h-5 w-5" />}
+            label="積読帳"
+            badge={savedBooks.length}
           />
           <BottomNavButton
             active={activeTab === 'settings'}
