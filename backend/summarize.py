@@ -51,6 +51,13 @@ class CuratedArticleSchema(BaseModel):
     )
 
 
+class TriviaQAItem(BaseModel):
+    question: str = Field(description="読者が思わず気になるさらに一歩踏み込んだ疑問（20〜40文字）")
+    answer: str = Field(
+        description="その疑問に対する背景・歴史・科学的仕組みなどの濃い回答（100〜160文字）"
+    )
+
+
 class DailyTriviaSchema(BaseModel):
     title: str = Field(description="豆知識コラムの引きのある小見出し（18〜32文字）")
     category_tag: str = Field(
@@ -64,6 +71,11 @@ class DailyTriviaSchema(BaseModel):
     )
     conversation_tip: str = Field(
         description="今日だれかに話すときに使えるオチ・意外な繋がりのひとこと（1〜2文、60〜100文字）"
+    )
+    deep_questions: list[TriviaQAItem] = Field(
+        description="この豆知識をさらに深掘りしたい読者向けのQ&A（必ず2〜3問）",
+        min_length=2,
+        max_length=3,
     )
 
 
@@ -117,7 +129,7 @@ SNSのアルゴリズムや炎上・ゴシップ・釣り見出しに流され�
 5. TOP3の選定:
    - 選んだ8〜10件の中から、今日もっとも知っておくべき3件に `is_top3: true` を付け、配列の先頭3件に配置する（残りは `is_top3: false`）。
 6. 今日の豆知識ミニコラム（daily_trivia）:
-   - 「へぇ」で終わらず読み応えがある濃いミニコラムにする（導入フック → 2〜3段落の深掘り解説 → 会話のオチ）。
+   - 「へぇ」で終わらず読み応えがある濃いミニコラムにする（導入フック → 2〜3段落の深掘り解説 → 会話のオチ → さらに深掘りするQ&A 2〜3問）。
    - 歴史・制度の裏話、科学の面白いメカニズム、実在の場所や言葉の語源、または今日のニュースに絡む意外な背景から、確実な事実だけを書くこと（嘘や都市伝説の捏造は厳禁）。
 7. 今日のおすすめ本（book_recommendations：必ず novel 1冊 + nonfiction 1冊）:
    - 今日のニュースの大きなテーマ（AI、国際政治、科学、建築、歴史、スポーツなど）や豆知識の雰囲気に「ゆるく」響き合う、小説1冊と知識系1冊を毎回提案する。

@@ -1,14 +1,43 @@
-import { Bookmark, BookOpen, Calendar, CheckCircle2, Lightbulb, Moon, RefreshCw, Sparkles, Sun } from 'lucide-react'
+import {
+  Bookmark,
+  BookOpen,
+  Calendar,
+  CheckCircle2,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  ChevronUp,
+  Lightbulb,
+  Moon,
+  Newspaper,
+  RefreshCw,
+  SlidersHorizontal,
+  Sparkles,
+  Sun,
+} from 'lucide-react'
 import { useCallback, useEffect, useMemo, useState } from 'react'
 import { ArticleCard } from './components/ArticleCard'
 import { BookShelfCard } from './components/BookShelfCard'
 import { IosInstallHint } from './components/IosInstallHint'
 import { PaperMap } from './components/PaperMap'
+import { SavedArticlesView } from './components/SavedArticlesView'
+import { SettingsView } from './components/SettingsView'
 import { TriviaCard } from './components/TriviaCard'
+import { TriviaCollectionView } from './components/TriviaCollectionView'
 import { useLocalStorage } from './hooks/useLocalStorage'
-import type { ArchiveIndex, CategoryId, DailyBriefData } from './types'
+import type {
+  ArchiveIndex,
+  Article,
+  CategoryId,
+  CategoryPreferences,
+  CategoryVisibility,
+  DailyBriefData,
+  SavedArticle,
+  SavedTrivia,
+} from './types'
 
-type FilterKey = 'all' | 'top3' | 'bookmarked' | CategoryId
+type FilterKey = 'all' | 'top3' | CategoryId
+type MainTab = 'brief' | 'saved' | 'trivia' | 'settings'
 
 function formatDisplayDate(dateStr: string): string {
   const parts = dateStr.split('-').map(Number)
@@ -28,16 +57,20 @@ function formatTime(isoStr: string): string {
 }
 
 export function App() {
+  const [activeTab, setActiveTab] = useState<MainTab>('brief')
   const [brief, setBrief] = useState<DailyBriefData | null>(null)
   const [archive, setArchive] = useState<ArchiveIndex | null>(null)
   const [selectedDate, setSelectedDate] = useState<string>('latest')
   const [activeFilter, setActiveFilter] = useState<FilterKey>('all')
+  const [showHiddenArticles, setShowHiddenArticles] = useState<boolean>(false)
   const [loading, setLoading] = useState<boolean>(true)
   const [refreshing, setRefreshing] = useState<boolean>(false)
   const [error, setError] = useState<string | null>(null)
 
   const [readIds, setReadIds] = useLocalStorage<string[]>('daily-brief-read-ids', [])
-  const [bookmarkedIds, setBookmarkedIds] = useLocalStorage<string[]>('daily-brief-bookmarks', [])
+  const [savedArticles, setSavedArticles] = useLocalStorage<SavedArticle[]>('daily-brief-saved-articles', [])
+  const [savedTrivias, setSavedTrivias] = useLocalStorage<SavedTrivia[]>('daily-brief-saved-trivias', [])
+  const [categoryPrefs, setCategoryPrefs] = useLocalStorage<CategoryPreferences>('daily-brief-category-prefs', {})
   const [theme, setTheme] = useLocalStorage<'light' | 'dark'>(
     'daily-brief-theme',
     typeof window !== 'undefined' && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
@@ -89,6 +122,28 @@ export function App() {
     loadData(selectedDate)
   }, [selectedDate, loadData])
 
+  // 旧バージョン（IDのみ保存）から新しい保存記事形式へ自動移行
+  useEffect(() => {
+    if (!brief) return
+    try {
+      const legacyRaw = window.localStorage.getItem('daily-brief-bookmarks')
+      if (!legacyRaw) return
+      const legacyIds = JSON.parse(legacyRaw) as string[]
+      if (Array.isArray(legacyIds) && legacyIds.length > 0) {
+        setSavedArticles((prev) => {
+          const existingIds = new Set(prev.map((a) => a.id))
+          const migrated: SavedArticle[] = brief.articles
+            .filter((a) => legacyIds.includes(a.id) && !existingIds.has(a.id))
+            .map((a) => ({ ...a, brief_date: brief.date, saved_at: new Date().toISOString() }))
+          return migrated.length > 0 ? [...migrated, ...prev] : prev
+        })
+      }
+      window.localStorage.removeItem('daily-brief-bookmarks')
+    } catch {
+      // ignore
+    }
+  }, [brief, setSavedArticles])
+
   useEffect(() => {
     const handleVisibility = () => {
       if (document.visibilityState === 'visible' && selectedDate === 'latest') {
@@ -100,7 +155,7 @@ export function App() {
   }, [selectedDate, loadData])
 
   const readSet = useMemo(() => new Set(readIds), [readIds])
-  const bookmarkSet = useMemo(() => new Set(bookmarkedIds), [bookmarkedIds])
+  const savedArticleIdSet = useMemo(() => new Set(savedArticles.map((a) => a.id)), [savedArticles])
 
   const toggleRead = useCallback(
     (id: string) => {
@@ -109,16 +164,75 @@ export function App() {
     [setReadIds]
   )
 
-  const toggleBookmark = useCallback(
-    (id: string) => {
-      setBookmarkedIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]))
+  const toggleBookmarkArticle = useCallback(
+    (article: Article) => {
+      setSavedArticles((prev) => {
+        if (prev.some((a) => a.id === article.id)) {
+          return prev.filter((a) => a.id !== article.id)
+        }
+        const entry: SavedArticle = {
+          ...article,
+          brief_date: brief?.date ?? article.id.slice(0, 10),
+          saved_at: new Date().toISOString(),
+        }
+        return [entry, ...prev]
+      })
     },
-    [setBookmarkedIds]
+    [brief, setSavedArticles]
   )
 
-  // 目次から記事へジャンプ（絞り込み中なら全表示に戻してからスクロール）
+  const removeSavedArticleById = useCallback(
+    (id: string) => {
+      setSavedArticles((prev) => prev.filter((a) => a.id !== id))
+    },
+    [setSavedArticles]
+  )
+
+  // 豆知識の雑学帳保存（日付＋タイトルで一意ID化）
+  const currentTriviaId = brief?.daily_trivia ? `${brief.date}::${brief.daily_trivia.title}` : ''
+  const isCurrentTriviaSaved = useMemo(
+    () => Boolean(currentTriviaId) && savedTrivias.some((t) => t.id === currentTriviaId),
+    [currentTriviaId, savedTrivias]
+  )
+
+  const toggleSaveCurrentTrivia = useCallback(() => {
+    if (!brief?.daily_trivia) return
+    const id = `${brief.date}::${brief.daily_trivia.title}`
+    setSavedTrivias((prev) => {
+      if (prev.some((t) => t.id === id)) {
+        return prev.filter((t) => t.id !== id)
+      }
+      const entry: SavedTrivia = {
+        ...brief.daily_trivia,
+        id,
+        brief_date: brief.date,
+        saved_at: new Date().toISOString(),
+      }
+      return [entry, ...prev]
+    })
+  }, [brief, setSavedTrivias])
+
+  const removeSavedTrivia = useCallback(
+    (id: string) => {
+      setSavedTrivias((prev) => prev.filter((t) => t.id !== id))
+    },
+    [setSavedTrivias]
+  )
+
+  const handleChangeCategoryPref = useCallback(
+    (cat: CategoryId, visibility: CategoryVisibility) => {
+      setCategoryPrefs((prev) => ({ ...prev, [cat]: visibility }))
+    },
+    [setCategoryPrefs]
+  )
+
+  const handleResetCategoryPrefs = useCallback(() => {
+    setCategoryPrefs({})
+  }, [setCategoryPrefs])
+
   const handleJumpToArticle = useCallback((articleId: string) => {
     setActiveFilter('all')
+    setShowHiddenArticles(true)
     requestAnimationFrame(() => {
       const el = document.getElementById(`article-${articleId}`)
       if (el) {
@@ -139,6 +253,44 @@ export function App() {
     return map
   }, [brief])
 
+  // カテゴリ表示設定（方法A）に基づく並び替えと折りたたみ分類
+  const { visibleArticles, hiddenArticles } = useMemo(() => {
+    if (!brief) return { visibleArticles: [] as Article[], hiddenArticles: [] as Article[] }
+
+    if (activeFilter !== 'all') {
+      const filtered =
+        activeFilter === 'top3'
+          ? brief.articles.filter((a) => a.is_top3)
+          : brief.articles.filter((a) => a.category === activeFilter)
+      return { visibleArticles: filtered, hiddenArticles: [] as Article[] }
+    }
+
+    const pinned: Article[] = []
+    const normal: Article[] = []
+    const hidden: Article[] = []
+
+    for (const art of brief.articles) {
+      const pref = categoryPrefs[art.category] ?? 'normal'
+      if (pref === 'hide') {
+        hidden.push(art)
+      } else if (pref === 'pin') {
+        pinned.push(art)
+      } else {
+        normal.push(art)
+      }
+    }
+
+    // 優先設定がある場合は「TOP3 → 優先カテゴリ → 標準」の順に自然に並べる
+    const top3Visible = [...pinned, ...normal].filter((a) => a.is_top3)
+    const nonTop3Pinned = pinned.filter((a) => !a.is_top3)
+    const nonTop3Normal = normal.filter((a) => !a.is_top3)
+
+    return {
+      visibleArticles: [...top3Visible, ...nonTop3Pinned, ...nonTop3Normal],
+      hiddenArticles: hidden,
+    }
+  }, [brief, activeFilter, categoryPrefs])
+
   const categoryTabs = useMemo(() => {
     if (!brief) return []
     const seen = new Map<CategoryId, { label: string; emoji: string; count: number }>()
@@ -153,26 +305,35 @@ export function App() {
     return Array.from(seen.entries()).map(([id, meta]) => ({ id, ...meta }))
   }, [brief])
 
-  const filteredArticles = useMemo(() => {
-    if (!brief) return []
-    if (activeFilter === 'all') return brief.articles
-    if (activeFilter === 'top3') return brief.articles.filter((a) => a.is_top3)
-    if (activeFilter === 'bookmarked') return brief.articles.filter((a) => bookmarkSet.has(a.id))
-    return brief.articles.filter((a) => a.category === activeFilter)
-  }, [brief, activeFilter, bookmarkSet])
-
   const unreadCount = useMemo(() => {
     if (!brief) return 0
     return brief.articles.filter((a) => !readSet.has(a.id)).length
   }, [brief, readSet])
 
-  const bookmarkedInCurrentCount = useMemo(() => {
-    if (!brief) return 0
-    return brief.articles.filter((a) => bookmarkSet.has(a.id)).length
-  }, [brief, bookmarkSet])
+  // アーカイブの前日・翌日ナビゲーション
+  const currentArchiveIndex = useMemo(() => {
+    if (!archive || !brief) return -1
+    const key = selectedDate === 'latest' ? archive.latest : selectedDate
+    return archive.dates.indexOf(key)
+  }, [archive, brief, selectedDate])
+
+  const hasOlderDate = Boolean(archive && currentArchiveIndex >= 0 && currentArchiveIndex < archive.dates.length - 1)
+  const hasNewerDate = Boolean(archive && currentArchiveIndex > 0)
+
+  const goOlderDate = () => {
+    if (!archive || !hasOlderDate) return
+    setSelectedDate(archive.dates[currentArchiveIndex + 1])
+    setActiveFilter('all')
+  }
+
+  const goNewerDate = () => {
+    if (!archive || !hasNewerDate) return
+    setSelectedDate(archive.dates[currentArchiveIndex - 1])
+    setActiveFilter('all')
+  }
 
   return (
-    <div className="min-h-screen bg-[#faf9f6] text-stone-900 transition-colors dark:bg-[#111318] dark:text-stone-100">
+    <div className="min-h-screen bg-[#faf9f6] pb-24 text-stone-900 transition-colors dark:bg-[#111318] dark:text-stone-100">
       {/* 固定ヘッダー（朝刊マストヘッド） */}
       <header className="safe-top sticky top-0 z-30 border-b border-stone-200/80 bg-[#faf9f6]/92 backdrop-blur-md dark:border-stone-800/80 dark:bg-[#111318]/92">
         <div className="mx-auto flex max-w-2xl items-center justify-between px-4 pb-3">
@@ -194,17 +355,7 @@ export function App() {
           </div>
 
           <div className="flex items-center gap-1">
-            {brief?.daily_trivia && (
-              <a
-                href="#daily-trivia"
-                aria-label="今日の豆知識へ移動"
-                className="flex h-9 w-9 items-center justify-center rounded-full text-amber-600 transition-colors hover:bg-amber-100/70 dark:text-amber-400 dark:hover:bg-amber-900/30"
-              >
-                <Lightbulb className="h-4 w-4" />
-              </a>
-            )}
-
-            {brief?.book_recommendations && brief.book_recommendations.length > 0 && (
+            {activeTab === 'brief' && brief?.book_recommendations && brief.book_recommendations.length > 0 && (
               <a
                 href="#book-recommendations"
                 aria-label="今日のおすすめ本へ移動"
@@ -236,170 +387,303 @@ export function App() {
         </div>
       </header>
 
-      <main className="safe-bottom mx-auto max-w-2xl px-4 pt-4">
-        <IosInstallHint />
-
-        {loading && (
-          <div className="space-y-4 py-8">
-            {[1, 2, 3].map((n) => (
-              <div
-                key={n}
-                className="h-48 animate-pulse rounded-2xl border border-stone-200 bg-white/70 dark:border-stone-800 dark:bg-stone-900/50"
-              />
-            ))}
-          </div>
+      <main className="mx-auto max-w-2xl px-4 pt-4">
+        {activeTab === 'saved' && (
+          <SavedArticlesView
+            savedArticles={savedArticles}
+            readSet={readSet}
+            onToggleRead={toggleRead}
+            onRemoveArticle={removeSavedArticleById}
+            onClearAll={() => setSavedArticles([])}
+          />
         )}
 
-        {!loading && error && (
-          <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center dark:border-rose-900/60 dark:bg-rose-950/30">
-            <p className="mb-3 text-sm font-medium text-rose-700 dark:text-rose-300">{error}</p>
-            <button
-              type="button"
-              onClick={() => loadData(selectedDate)}
-              className="rounded-full bg-stone-900 px-4 py-2 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
-            >
-              再試行する
-            </button>
-          </div>
+        {activeTab === 'trivia' && (
+          <TriviaCollectionView savedTrivias={savedTrivias} onRemoveTrivia={removeSavedTrivia} />
         )}
 
-        {!loading && !error && brief && (
+        {activeTab === 'settings' && (
+          <SettingsView
+            preferences={categoryPrefs}
+            onChangePreference={handleChangeCategoryPref}
+            onResetPreferences={handleResetCategoryPrefs}
+          />
+        )}
+
+        {activeTab === 'brief' && (
           <>
-            {/* サマリーバー：アーカイブ切替 & 未読ステータス */}
-            <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500 dark:text-stone-400">
-              <div className="flex items-center gap-2">
-                {archive && archive.dates.length > 1 ? (
-                  <label className="inline-flex items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 py-1.5 font-medium text-stone-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200">
-                    <Calendar className="h-3.5 w-3.5 text-stone-400" />
-                    <select
-                      value={selectedDate === 'latest' ? archive.latest : selectedDate}
-                      onChange={(e) => {
-                        setSelectedDate(e.target.value)
-                        setActiveFilter('all')
-                      }}
-                      className="bg-transparent focus:outline-none"
-                    >
-                      {archive.dates.map((d) => (
-                        <option key={d} value={d} className="bg-white text-stone-900 dark:bg-stone-900 dark:text-stone-100">
-                          {d}{d === archive.latest ? '（最新）' : ''}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                ) : (
-                  <span className="inline-flex items-center gap-1">
-                    <Calendar className="h-3.5 w-3.5" />
-                    {brief.total_fetched}件の国内外記事から{brief.articles.length}件を厳選
-                  </span>
-                )}
-              </div>
+            <IosInstallHint />
 
-              <div className="inline-flex items-center gap-1.5 font-medium">
-                {unreadCount === 0 ? (
-                  <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
-                    <CheckCircle2 className="h-3.5 w-3.5" />
-                    今日の朝刊を読了！
-                  </span>
-                ) : (
-                  <span>残り未読 {unreadCount} / {brief.articles.length}件</span>
-                )}
-              </div>
-            </div>
-
-            {/* 編集長のひとこと */}
-            {brief.editor_note && (
-              <div className="mb-4 rounded-2xl border border-stone-200/80 bg-white/80 px-4 py-3 text-[13.5px] leading-relaxed text-stone-700 dark:border-stone-800 dark:bg-[#161a22] dark:text-stone-300">
-                <span className="mr-1.5 font-bold text-stone-900 dark:text-stone-100">今朝のまとめ：</span>
-                {brief.editor_note}
-              </div>
-            )}
-
-            {/* 図解付き紙面マップ（ビジュアル目次） */}
-            <PaperMap
-              articles={brief.articles}
-              trivia={brief.daily_trivia}
-              books={brief.book_recommendations}
-              readSet={readSet}
-              onJumpToArticle={handleJumpToArticle}
-            />
-
-            {/* カテゴリフィルタ（横スクロール） */}
-            <nav
-              aria-label="カテゴリ絞り込み"
-              className="no-scrollbar -mx-4 mb-5 flex gap-2 overflow-x-auto px-4 pb-1"
-            >
-              <FilterPill
-                active={activeFilter === 'all'}
-                onClick={() => setActiveFilter('all')}
-                label={`すべて (${brief.articles.length})`}
-              />
-              <FilterPill
-                active={activeFilter === 'top3'}
-                onClick={() => setActiveFilter('top3')}
-                icon={<Sparkles className="h-3.5 w-3.5 text-amber-500" />}
-                label="TOP 3"
-              />
-              {bookmarkedInCurrentCount > 0 && (
-                <FilterPill
-                  active={activeFilter === 'bookmarked'}
-                  onClick={() => setActiveFilter('bookmarked')}
-                  icon={<Bookmark className="h-3.5 w-3.5 text-amber-500" />}
-                  label={`保存 (${bookmarkedInCurrentCount})`}
-                />
-              )}
-              {categoryTabs.map((cat) => (
-                <FilterPill
-                  key={cat.id}
-                  active={activeFilter === cat.id}
-                  onClick={() => setActiveFilter(cat.id)}
-                  label={`${cat.emoji} ${cat.label}`}
-                />
-              ))}
-            </nav>
-
-            {/* ニュースカード一覧 */}
-            <section className="space-y-4">
-              {filteredArticles.length === 0 ? (
-                <div className="rounded-2xl border border-stone-200 bg-white p-8 text-center text-sm text-stone-500 dark:border-stone-800 dark:bg-[#181c24] dark:text-stone-400">
-                  該当する記事がありません。
-                </div>
-              ) : (
-                filteredArticles.map((article) => (
-                  <ArticleCard
-                    key={article.id}
-                    article={article}
-                    topRank={topRankMap.get(article.id)}
-                    isRead={readSet.has(article.id)}
-                    isBookmarked={bookmarkSet.has(article.id)}
-                    onToggleRead={toggleRead}
-                    onToggleBookmark={toggleBookmark}
+            {loading && (
+              <div className="space-y-4 py-8">
+                {[1, 2, 3].map((n) => (
+                  <div
+                    key={n}
+                    className="h-48 animate-pulse rounded-2xl border border-stone-200 bg-white/70 dark:border-stone-800 dark:bg-stone-900/50"
                   />
-                ))
-              )}
-            </section>
-
-            {/* 今日の豆知識ミニコラム */}
-            {brief.daily_trivia && (
-              <div className="mt-6">
-                <TriviaCard trivia={brief.daily_trivia} />
+                ))}
               </div>
             )}
 
-            {/* 今日のおすすめ本（小説1冊＋知識系1冊） */}
-            {brief.book_recommendations && brief.book_recommendations.length > 0 && (
-              <div className="mt-6">
-                <BookShelfCard books={brief.book_recommendations} />
+            {!loading && error && (
+              <div className="rounded-2xl border border-rose-200 bg-rose-50 p-6 text-center dark:border-rose-900/60 dark:bg-rose-950/30">
+                <p className="mb-3 text-sm font-medium text-rose-700 dark:text-rose-300">{error}</p>
+                <button
+                  type="button"
+                  onClick={() => loadData(selectedDate)}
+                  className="rounded-full bg-stone-900 px-4 py-2 text-xs font-medium text-white dark:bg-stone-100 dark:text-stone-900"
+                >
+                  再試行する
+                </button>
               </div>
             )}
 
-            {/* フッター */}
-            <footer className="mt-8 border-t border-stone-200/80 pt-5 text-center text-xs text-stone-400 dark:border-stone-800 dark:text-stone-500">
-              <p>Daily Brief — アルゴリズムフリーの個人用朝刊</p>
-              <p className="mt-1 opacity-80">Curated by {brief.model} from {brief.total_fetched} RSS items</p>
-            </footer>
+            {!loading && !error && brief && (
+              <>
+                {/* サマリーバー：アーカイブ切替（前日/翌日ボタン付き） & 未読ステータス */}
+                <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2 text-xs text-stone-500 dark:text-stone-400">
+                  <div className="flex items-center gap-1.5">
+                    {archive && archive.dates.length > 1 ? (
+                      <>
+                        <button
+                          type="button"
+                          onClick={goOlderDate}
+                          disabled={!hasOlderDate}
+                          aria-label="前の日の朝刊へ"
+                          className="flex h-8 w-8 items-center justify-center rounded-lg border border-stone-200 bg-white text-stone-600 disabled:opacity-35 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+                        >
+                          <ChevronLeft className="h-4 w-4" />
+                        </button>
+                        <label className="inline-flex h-8 items-center gap-1.5 rounded-lg border border-stone-200 bg-white px-2.5 font-medium text-stone-700 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-200">
+                          <Calendar className="h-3.5 w-3.5 text-stone-400" />
+                          <select
+                            value={selectedDate === 'latest' ? archive.latest : selectedDate}
+                            onChange={(e) => {
+                              setSelectedDate(e.target.value)
+                              setActiveFilter('all')
+                            }}
+                            className="bg-transparent focus:outline-none"
+                          >
+                            {archive.dates.map((d) => (
+                              <option
+                                key={d}
+                                value={d}
+                                className="bg-white text-stone-900 dark:bg-stone-900 dark:text-stone-100"
+                              >
+                                {d}
+                                {d === archive.latest ? '（最新）' : ''}
+                              </option>
+                            ))}
+                          </select>
+                        </label>
+                        <button
+                          type="button"
+                          onClick={goNewerDate}
+                          disabled={!hasNewerDate}
+                          aria-label="次の日の朝刊へ"
+                          className="flex h-8 w-8 items-center justify-center rounded-lg border border-stone-200 bg-white text-stone-600 disabled:opacity-35 dark:border-stone-700 dark:bg-stone-900 dark:text-stone-300"
+                        >
+                          <ChevronRight className="h-4 w-4" />
+                        </button>
+                      </>
+                    ) : (
+                      <span className="inline-flex items-center gap-1">
+                        <Calendar className="h-3.5 w-3.5" />
+                        {brief.total_fetched}件から{brief.articles.length}件を厳選
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="inline-flex items-center gap-1.5 font-medium">
+                    {unreadCount === 0 ? (
+                      <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
+                        <CheckCircle2 className="h-3.5 w-3.5" />
+                        今日の朝刊を読了！
+                      </span>
+                    ) : (
+                      <span>
+                        残り未読 {unreadCount} / {brief.articles.length}件
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                {/* 編集長のひとこと */}
+                {brief.editor_note && (
+                  <div className="mb-4 rounded-2xl border border-stone-200/80 bg-white/80 px-4 py-3 text-[13.5px] leading-relaxed text-stone-700 dark:border-stone-800 dark:bg-[#161a22] dark:text-stone-300">
+                    <span className="mr-1.5 font-bold text-stone-900 dark:text-stone-100">今朝のまとめ：</span>
+                    {brief.editor_note}
+                  </div>
+                )}
+
+                {/* 図解付き紙面マップ（ビジュアル目次） */}
+                <PaperMap
+                  articles={brief.articles}
+                  trivia={brief.daily_trivia}
+                  books={brief.book_recommendations}
+                  readSet={readSet}
+                  onJumpToArticle={handleJumpToArticle}
+                />
+
+                {/* カテゴリフィルタ（横スクロール） */}
+                <nav
+                  aria-label="カテゴリ絞り込み"
+                  className="no-scrollbar -mx-4 mb-5 flex gap-2 overflow-x-auto px-4 pb-1"
+                >
+                  <FilterPill
+                    active={activeFilter === 'all'}
+                    onClick={() => setActiveFilter('all')}
+                    label={`すべて (${brief.articles.length})`}
+                  />
+                  <FilterPill
+                    active={activeFilter === 'top3'}
+                    onClick={() => setActiveFilter('top3')}
+                    icon={<Sparkles className="h-3.5 w-3.5 text-amber-500" />}
+                    label="TOP 3"
+                  />
+                  {categoryTabs.map((cat) => (
+                    <FilterPill
+                      key={cat.id}
+                      active={activeFilter === cat.id}
+                      onClick={() => setActiveFilter(cat.id)}
+                      label={`${cat.emoji} ${cat.label}`}
+                    />
+                  ))}
+                </nav>
+
+                {/* ニュースカード一覧 */}
+                <section className="space-y-4">
+                  {visibleArticles.length === 0 ? (
+                    <div className="rounded-2xl border border-stone-200 bg-white p-8 text-center text-sm text-stone-500 dark:border-stone-800 dark:bg-[#181c24] dark:text-stone-400">
+                      表示対象の記事がありません（表示設定またはカテゴリ絞り込みをご確認ください）。
+                    </div>
+                  ) : (
+                    visibleArticles.map((article) => (
+                      <ArticleCard
+                        key={article.id}
+                        article={article}
+                        topRank={topRankMap.get(article.id)}
+                        isRead={readSet.has(article.id)}
+                        isBookmarked={savedArticleIdSet.has(article.id)}
+                        onToggleRead={toggleRead}
+                        onToggleBookmark={() => toggleBookmarkArticle(article)}
+                      />
+                    ))
+                  )}
+                </section>
+
+                {/* 表示設定で「折畳」にしたカテゴリがある場合の展開トグル */}
+                {hiddenArticles.length > 0 && (
+                  <div className="mt-4">
+                    <button
+                      type="button"
+                      onClick={() => setShowHiddenArticles((v) => !v)}
+                      className="flex w-full items-center justify-between rounded-xl border border-stone-200 bg-white/80 px-4 py-3 text-xs font-semibold text-stone-600 transition-colors hover:bg-stone-50 dark:border-stone-800 dark:bg-[#181c24] dark:text-stone-300"
+                    >
+                      <span>折りたたんだ分野の記事（{hiddenArticles.length}件）</span>
+                      {showHiddenArticles ? (
+                        <ChevronUp className="h-4 w-4" />
+                      ) : (
+                        <ChevronDown className="h-4 w-4" />
+                      )}
+                    </button>
+                    {showHiddenArticles && (
+                      <div className="mt-3 space-y-4">
+                        {hiddenArticles.map((article) => (
+                          <ArticleCard
+                            key={article.id}
+                            article={article}
+                            topRank={topRankMap.get(article.id)}
+                            isRead={readSet.has(article.id)}
+                            isBookmarked={savedArticleIdSet.has(article.id)}
+                            onToggleRead={toggleRead}
+                            onToggleBookmark={() => toggleBookmarkArticle(article)}
+                          />
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {/* 今日の豆知識ミニコラム（保存＆ハイブリッド深掘り対応） */}
+                {brief.daily_trivia && (
+                  <div className="mt-6">
+                    <TriviaCard
+                      trivia={brief.daily_trivia}
+                      briefDate={brief.date}
+                      isSaved={isCurrentTriviaSaved}
+                      onToggleSave={toggleSaveCurrentTrivia}
+                    />
+                  </div>
+                )}
+
+                {/* 今日のおすすめ本（小説1冊＋知識系1冊） */}
+                {brief.book_recommendations && brief.book_recommendations.length > 0 && (
+                  <div className="mt-6">
+                    <BookShelfCard books={brief.book_recommendations} />
+                  </div>
+                )}
+
+                {/* フッター */}
+                <footer className="mt-8 border-t border-stone-200/80 pt-5 text-center text-xs text-stone-400 dark:border-stone-800 dark:text-stone-500">
+                  <p>Daily Brief — アルゴリズムフリーの個人用朝刊</p>
+                  <p className="mt-1 opacity-80">
+                    Curated by {brief.model} from {brief.total_fetched} RSS items
+                  </p>
+                </footer>
+              </>
+            )}
           </>
         )}
       </main>
+
+      {/* iPhone 片手操作向け 固定ボトムナビゲーションバー */}
+      <nav
+        aria-label="メインナビゲーション"
+        className="fixed inset-x-0 bottom-0 z-40 border-t border-stone-200/90 bg-[#faf9f6]/95 backdrop-blur-md dark:border-stone-800/90 dark:bg-[#111318]/95"
+        style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}
+      >
+        <div className="mx-auto grid max-w-2xl grid-cols-4">
+          <BottomNavButton
+            active={activeTab === 'brief'}
+            onClick={() => {
+              setActiveTab('brief')
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            icon={<Newspaper className="h-5 w-5" />}
+            label="朝刊"
+          />
+          <BottomNavButton
+            active={activeTab === 'saved'}
+            onClick={() => {
+              setActiveTab('saved')
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            icon={<Bookmark className="h-5 w-5" />}
+            label="保存記事"
+            badge={savedArticles.length}
+          />
+          <BottomNavButton
+            active={activeTab === 'trivia'}
+            onClick={() => {
+              setActiveTab('trivia')
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            icon={<Lightbulb className="h-5 w-5" />}
+            label="雑学帳"
+            badge={savedTrivias.length}
+          />
+          <BottomNavButton
+            active={activeTab === 'settings'}
+            onClick={() => {
+              setActiveTab('settings')
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            }}
+            icon={<SlidersHorizontal className="h-5 w-5" />}
+            label="設定"
+          />
+        </div>
+      </nav>
     </div>
   )
 }
@@ -423,6 +707,38 @@ function FilterPill({ active, onClick, label, icon }: FilterPillProps) {
       }`}
     >
       {icon}
+      <span>{label}</span>
+    </button>
+  )
+}
+
+interface BottomNavButtonProps {
+  active: boolean
+  onClick: () => void
+  icon: React.ReactNode
+  label: string
+  badge?: number
+}
+
+function BottomNavButton({ active, onClick, icon, label, badge }: BottomNavButtonProps) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      className={`relative flex flex-col items-center justify-center gap-0.5 py-2.5 text-[11px] font-medium transition-colors ${
+        active
+          ? 'text-stone-900 dark:text-amber-400'
+          : 'text-stone-400 hover:text-stone-700 dark:text-stone-500 dark:hover:text-stone-300'
+      }`}
+    >
+      <div className="relative">
+        {icon}
+        {badge !== undefined && badge > 0 && (
+          <span className="absolute -top-1.5 -right-2.5 flex h-4 min-w-4 items-center justify-center rounded-full bg-amber-500 px-1 text-[10px] font-bold text-white">
+            {badge > 99 ? '99+' : badge}
+          </span>
+        )}
+      </div>
       <span>{label}</span>
     </button>
   )

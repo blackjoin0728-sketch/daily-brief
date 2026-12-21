@@ -29,14 +29,31 @@ export interface Article {
   sources: SourceLink[]
 }
 
+export interface SavedArticle extends Article {
+  brief_date: string
+  saved_at: string
+}
+
+export interface TriviaQAItem {
+  question: string
+  answer: string
+}
+
 export interface DailyTrivia {
   title: string
   category_tag: string
   hook?: string
   deep_dive?: string[]
   conversation_tip?: string
+  deep_questions?: TriviaQAItem[]
   /** 旧データ互換用 */
   body?: string
+}
+
+export interface SavedTrivia extends DailyTrivia {
+  id: string
+  brief_date: string
+  saved_at: string
 }
 
 export interface BookRecommendation {
@@ -63,3 +80,18 @@ export interface ArchiveIndex {
   latest: string
   dates: string[]
 }
+
+export type CategoryVisibility = 'pin' | 'normal' | 'hide'
+
+export type CategoryPreferences = Partial<Record<CategoryId, CategoryVisibility>>
+
+export const ALL_CATEGORIES: { id: CategoryId; label: string; emoji: string }[] = [
+  { id: 'japan', label: '日本時事', emoji: '🇯🇵' },
+  { id: 'world', label: '世界時事', emoji: '🌍' },
+  { id: 'economy', label: '経済・ビジネス', emoji: '💹' },
+  { id: 'ai_gadget', label: 'AI・ガジェット', emoji: '🤖' },
+  { id: 'science', label: '科学・技術', emoji: '🔬' },
+  { id: 'culture', label: 'アート・カルチャー', emoji: '🎨' },
+  { id: 'sports', label: 'スポーツ', emoji: '🏅' },
+  { id: 'discovery', label: '未知の扉', emoji: '🧭' },
+]
