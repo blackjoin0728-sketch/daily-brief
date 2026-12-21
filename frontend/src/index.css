@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* クラスベースのダークモード切り替えを有効化 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html {
+    font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+
+  .font-editorial {
+    font-family: 'Shippori Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  }
+}
+
+/* iPhone のノッチ・Dynamic Island・ホームバー対応 */
+.safe-top {
+  padding-top: max(env(safe-area-inset-top), 0.75rem);
+}
+
+.safe-bottom {
+  padding-bottom: max(env(safe-area-inset-bottom), 1.5rem);
+}
+
+/* カテゴリタブの横スクロールバーを非表示に */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

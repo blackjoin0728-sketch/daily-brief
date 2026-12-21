@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/articlecard.tsx","./src/components/bookshelfcard.tsx","./src/components/iosinstallhint.tsx","./src/components/papermap.tsx","./src/components/triviacard.tsx","./src/hooks/uselocalstorage.ts"],"version":"5.9.3"}
