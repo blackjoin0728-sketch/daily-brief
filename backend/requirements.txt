@@ -1,0 +1,10 @@
+# RSS取得・HTTP通信
+requests>=2.32.0
+feedparser>=6.0.11
+
+# 環境変数読み込み
+python-dotenv>=1.0.1
+
+# Gemini API公式SDK & 構造化出力スキーマ
+google-genai>=1.0.0
+pydantic>=2.10.0
