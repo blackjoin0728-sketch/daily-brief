@@ -31,6 +31,7 @@ CATEGORIES: list[CategoryDef] = [
     CategoryDef("ai_gadget", "AI・ガジェット", "🤖", "AIの最新動向・実践的活用・注目ガジェット"),
     CategoryDef("science", "科学・技術", "🔬", "宇宙・物理・バイオ・新素材・注目の研究"),
     CategoryDef("culture", "アート・カルチャー", "🎨", "美術・建築・デザイン・深いコラム・時々ファッション"),
+    CategoryDef("entertainment", "エンタメ", "🎬", "芸能界・アニメ・漫画・映画・ドラマの注目ニュースや話題作"),
     CategoryDef("sports", "スポーツ", "🏅", "幅広いスポーツ（野球の浅い話題は除外）"),
     CategoryDef("discovery", "未知の扉", "🧭", "歴史・考古学・心理・民俗・自然など新しいジャンルを知る枠"),
 ]
@@ -75,6 +76,12 @@ RSS_FEEDS: list[FeedSource] = [
     FeedSource("Dezeen (Architecture & Design)", "https://www.dezeen.com/feed/", "culture", "en", 6),
     FeedSource("AXIS Web", "https://www.axismag.jp/feed", "culture", "ja", 6),
     FeedSource("FASHIONSNAP", "https://www.fashionsnap.com/rss.xml", "culture", "ja", 5),
+
+    # --- 🎬 エンタメ（芸能・アニメ・漫画・映画・ドラマ） ---
+    FeedSource("Yahoo!ニュース（エンタメ）", "https://news.yahoo.co.jp/rss/topics/entertainment.xml", "entertainment", "ja", 8),
+    FeedSource("コミックナタリー", "https://natalie.mu/comic/feed/news", "entertainment", "ja", 8),
+    FeedSource("映画ナタリー", "https://natalie.mu/eiga/feed/news", "entertainment", "ja", 8),
+    FeedSource("アニメ！アニメ！", "https://animeanime.jp/rss/index.rdf", "entertainment", "ja", 6),
 
     # --- 🏅 スポーツ ---
     FeedSource("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml", "sports", "en", 8),

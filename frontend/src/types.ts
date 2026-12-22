@@ -5,6 +5,7 @@ export type CategoryId =
   | 'ai_gadget'
   | 'science'
   | 'culture'
+  | 'entertainment'
   | 'sports'
   | 'discovery'
 
@@ -101,6 +102,7 @@ export const ALL_CATEGORIES: { id: CategoryId; label: string; emoji: string }[] 
   { id: 'ai_gadget', label: 'AI・ガジェット', emoji: '🤖' },
   { id: 'science', label: '科学・技術', emoji: '🔬' },
   { id: 'culture', label: 'アート・カルチャー', emoji: '🎨' },
+  { id: 'entertainment', label: 'エンタメ', emoji: '🎬' },
   { id: 'sports', label: 'スポーツ', emoji: '🏅' },
   { id: 'discovery', label: '未知の扉', emoji: '🧭' },
 ]

@@ -27,6 +27,7 @@ CategoryId = Literal[
     "ai_gadget",
     "science",
     "culture",
+    "entertainment",
     "sports",
     "discovery",
 ]
@@ -95,9 +96,9 @@ class BookRecommendationSchema(BaseModel):
 class DailyBriefSchema(BaseModel):
     editor_note: str = Field(description="今朝の朝刊のひとこと導入（全体の傾向を1〜2文、60〜100文字）")
     articles: list[CuratedArticleSchema] = Field(
-        description="厳選された9〜10件（基本10件）のニュース一覧。TOP3を先頭に配置すること。",
-        min_length=9,
-        max_length=10,
+        description="厳選された11〜12件（基本12件）のニュース一覧。TOP3を先頭に配置すること。",
+        min_length=11,
+        max_length=12,
     )
     daily_trivia: DailyTriviaSchema = Field(description="その日使える濃い豆知識ミニコラム（1本）")
     book_recommendations: list[BookRecommendationSchema] = Field(
@@ -119,12 +120,14 @@ SNSのアルゴリズムや炎上・ゴシップ・釣り見出しに流され�
 2. 読者の興味・専門性への配慮:
    - 理系であり、科学技術（宇宙・物理・バイオ・新素材・研究）、AI（最新動向や実践的な使い方）、ガジェットへの関心が高い。
    - アート・建築・デザイン・深いカルチャーコラムを好む。ファッションも大きなトピックがあれば時々混ぜる。
+   - エンタメ（entertainment枠）では、芸能界の大きなニュース・アニメ・漫画・映画・ドラマの注目作や話題から必ず1件選ぶこと（ただし過度なゴシップ・炎上・スキャンダル煽り記事は避け、作品や業界の大きな話題をフラットに選ぶ）。
    - スポーツは幅広い競技を好むが、**野球の浅い情報（通常の試合結果・移籍の噂など）は除外する**こと（歴史的快挙や深い分析のみ例外）。
 3. 未知の扉（discovery枠）:
    - 普段自分から検索しない新ジャンル（歴史・考古学・心理学・民俗・自然・建築・哲学など）から、世界が広がる記事を必ず1件選ぶ。
-4. 柔軟な件数配分（合計9〜10件、基本10件）:
-   - **日本時事（japan）は必ず2件（大きな国内ニュースが多い日は2〜3件）確保すること**。
-   - 基本目安：japan(2), world(2), economy(1), ai_gadget(1〜2), science(1), culture(1), sports(1), discovery(1)。
+4. 柔軟な件数配分（合計11〜12件、基本12件）:
+   - **日本時事（japan）は必ず3件確保すること**。
+   - **エンタメ（entertainment）は必ず1件確保すること**。
+   - 基本目安：japan(3), world(2), economy(1), ai_gadget(1〜2), science(1), culture(1), entertainment(1), sports(1), discovery(1)。
    - 重大事件・災害・大きな技術発表などがある日は、その日のニュースの厚みに合わせて柔軟に配分を調整してよい。
 5. TOP3の選定:
    - 選んだ8〜10件の中から、今日もっとも知っておくべき3件に `is_top3: true` を付け、配列の先頭3件に配置する（残りは `is_top3: false`）。
@@ -167,7 +170,7 @@ def build_user_prompt(articles: list[RawArticle], date_str: str, recent_books: l
 
     lines = [
         f"本日は {date_str}（日本時間）です。",
-        "以下のRSS収集記事リストから、編集方針に従って今日の厳選ニュース（8〜10件・基本9件）、濃い豆知識ミニコラム（1本）、今日のおすすめ本（小説1冊・知識系1冊）を作成してください。",
+        "以下のRSS収集記事リストから、編集方針に従って今日の厳選ニュース（11〜12件・基本12件）、濃い豆知識ミニコラム（1本）、今日のおすすめ本（小説1冊・知識系1冊）を作成してください。",
         "",
         "【カテゴリID一覧】",
         category_guide,

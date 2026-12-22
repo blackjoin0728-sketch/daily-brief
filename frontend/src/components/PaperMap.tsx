@@ -17,6 +17,7 @@ const SEGMENT_COLORS: Record<CategoryId, string> = {
   ai_gadget: 'bg-violet-500',
   science: 'bg-cyan-500',
   culture: 'bg-amber-500',
+  entertainment: 'bg-pink-500',
   sports: 'bg-orange-500',
   discovery: 'bg-indigo-500',
 }
