@@ -96,7 +96,13 @@ def main() -> int:
     parser.add_argument(
         "--notify-only",
         action="store_true",
-        help="生成済みの data/latest.json を使って LINE 配信のみ実行する（単体テスト・デプロイ後通知用）",
+        help="生成済みの data/latest.json を使って LINE 配信のみ実行する（単体テスト・デプロイ後通知・緊急再送用）",
+    )
+    parser.add_argument(
+        "--prefix",
+        type=str,
+        default=None,
+        help="LINEメッセージの先頭に添えるひとこと（緊急メッセージ用）",
     )
     args = parser.parse_args()
 
@@ -108,6 +114,9 @@ def main() -> int:
             return 1
         brief_data = json.loads(latest_path.read_text(encoding="utf-8"))
         message = format_line_preview(brief_data, app_url=os.getenv("APP_URL", ""))
+        prefix = (args.prefix if args.prefix is not None else os.getenv("LINE_CUSTOM_PREFIX", "")).strip()
+        if prefix:
+            message = f"{prefix}\n\n{message}"
         print(f"📤 LINE配信メッセージ（{len(message)}文字）を送信します...")
         send_line_message(message)
         return 0

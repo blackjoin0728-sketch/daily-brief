@@ -18,6 +18,16 @@ on:
         required: false
         default: true
         type: boolean
+      notify_only:
+        description: '【緊急送信】ニュース再生成せず、今日の朝刊を今すぐ友だち全員へLINE送信する'
+        required: false
+        default: false
+        type: boolean
+      custom_prefix:
+        description: '【任意】LINEの先頭に添えるひとことメッセージ（例：朝の設定ミスでごめん！今日の朝刊です）'
+        required: false
+        default: ''
+        type: string
 
 permissions:
   contents: write
@@ -29,9 +39,11 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # 1. RSS収集 → Gemini要約 → JSONをリポジトリへ自動保存（スケジュール or 手動実行時のみ）
+  # 1. RSS収集 → Gemini要約 → JSONをリポジトリへ自動保存
   update-news:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    if: >-
+      github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.notify_only != true)
     runs-on: ubuntu-latest
     steps:
       - name: リポジトリをチェックアウト
@@ -68,7 +80,10 @@ jobs:
   # 2. 最新JSONを取り込んで PWA をビルドし GitHub Pages へ公開
   deploy-pages:
     needs: [update-news]
-    if: always() && (needs.update-news.result == 'success' || needs.update-news.result == 'skipped')
+    if: >-
+      always() &&
+      !(github.event_name == 'workflow_dispatch' && inputs.notify_only == true) &&
+      (needs.update-news.result == 'success' || needs.update-news.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -114,12 +129,16 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-  # 3. Webアプリ公開完了の直後に LINE Messaging API へダイジェスト配信
+  # 3. 友だち全員へ LINE Messaging API (Broadcast) でダイジェスト配信
   notify-line:
     needs: [update-news, deploy-pages]
     if: >-
-      (github.event_name == 'schedule') ||
-      (github.event_name == 'workflow_dispatch' && inputs.send_line != false)
+      always() &&
+      (
+        (github.event_name == 'schedule' && needs.deploy-pages.result == 'success') ||
+        (github.event_name == 'workflow_dispatch' && inputs.notify_only == true) ||
+        (github.event_name == 'workflow_dispatch' && inputs.send_line != false && needs.deploy-pages.result == 'success')
+      )
     runs-on: ubuntu-latest
     steps:
       - name: 最新のリポジトリをチェックアウト
@@ -137,9 +156,10 @@ jobs:
       - name: Python 依存パッケージをインストール
         run: pip install -r backend/requirements.txt
 
-      - name: LINE Messaging API で朝のダイジェストを配信
+      - name: LINE Messaging API で友だち全員へダイジェストを配信
         env:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_USER_ID: ${{ secrets.LINE_USER_ID }}
-          APP_URL: ${{ needs.deploy-pages.outputs.page_url }}
+          LINE_CUSTOM_PREFIX: ${{ inputs.custom_prefix }}
+          APP_URL: ${{ needs.deploy-pages.outputs.page_url || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
         run: python backend/main.py --notify-only
