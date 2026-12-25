@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:12:53.966502+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "total_fetched": 202,
+  "editor_note": "冬の寒さが深まる年末、世界各地で続く紛争や気候変動の影響に加え、AIの進展と社会の変容を見据えた議論が続いています。心温まる知的好奇心を満たす話題とともに、フラットに世の中の動きを捉えましょう。",
+  "articles": [
+    {
+      "id": "2026-12-26-01",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": true,
+      "title": "後発地震注意情報の呼びかけが終了、引き続き日頃の備えを",
+      "summary_points": [
+        "北海道・三陸沖の後発地震注意情報の呼びかけ期間が終了した。",
+        "政府や自治体は大きな被害がなかったとしつつも警戒を呼びかけている。",
+        "専門家は巨大地震への切迫性は変わらないため、日頃の備えが不可欠と指摘する。"
+      ],
+      "why_it_matters": "日本海溝・千島海溝周辺での巨大地震に対する警戒が一度区切りを迎えましたが、リスク自体が消えたわけではありません。いつ起きるか分からない自然災害に対し、日々の防災意識とインフラの確認を続ける重要性が改めて問われています。",
+      "keywords": [
+        "後発地震注意情報",
+        "防災",
+        "地震"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+          "lang": "ja",
+          "original_title": "後発地震注意情報 呼びかけ終了"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/040/450000c",
+          "lang": "ja",
+          "original_title": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-02",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": true,
+      "title": "露ウ両軍がクリスマス停戦、違反の主張交錯も大規模攻撃回避",
+      "summary_points": [
+        "ロシアとウクライナの間でクリスマス期間の短い一時的な停戦が開始された。",
+        "双方が一部の規約違反を主張し合うも、期間中の大規模な戦闘は回避された。",
+        "ロシア側は停戦の延長には慎重な姿勢を示しており、今後の交渉は不透明。"
+      ],
+      "why_it_matters": "長期化するウクライナ侵攻において、人道的な配慮に基づく一時的な停戦が模索されました。しかし根本的な和平への道のりは依然として遠く、国際社会の継続的な外交努力と動向が注目されます。",
+      "keywords": [
+        "ウクライナ情勢",
+        "停戦",
+        "国際外交"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
+          "lang": "ja",
+          "original_title": "Xマス停戦 露とウ互いに違反主張"
+        },
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
+        },
+        {
+          "name": "NPR News (World)",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+          "lang": "en",
+          "original_title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-03",
+      "category": "economy",
+      "category_label": "経済・ビジネス",
+      "category_emoji": "💹",
+      "is_top3": true,
+      "title": "トランプ米政権、対中半導体輸出規制強化法案への署名を表明",
+      "summary_points": [
+        "トランプ米大統領は先進的コンピューティング半導体の対中アクセスを制限する法案に署名する意向を示した。",
+        "同法案は大規模な貿易摩擦を引き起こすリスクが懸念されている。",
+        "大統領の裁量権を活用し、個別の半導体販売について判断を下す方針も示されている。"
+      ],
+      "why_it_matters": "米中間のテクノロジー覇権争いが一層先鋭化しており、グローバルなサプライチェーンや半導体市場全体に大きな影響を与えます。日本企業を含む国内外の産業界への波及効果を慎重に見極める必要があります。",
+      "keywords": [
+        "半導体輸出規制",
+        "米中関係",
+        "テクノロジー"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "sources": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "China warns of global economic chaos over US chip law"
+        },
+        {
+          "name": "NPR News (World)",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "lang": "en",
+          "original_title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+        },
+        {
+          "name": "Yahoo!ニュース（国際）",
+          "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+          "lang": "ja",
+          "original_title": "半導体輸出規制 トランプ氏署名へ"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-04",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "日本海側を中心に26日から27日にかけて警報級の大雪のおそれ",
+      "summary_points": [
+        "日本付近は強い冬型の気圧配置となり、日本海側で大雪が予想されている。",
+        "気象庁などは交通機関への影響や路面の凍結に対する警戒を呼びかけている。",
+        "寒波の長期化に伴い、生活インフラへの影響にも十分な備えが必要となる。"
+      ],
+      "why_it_matters": "本格的な冬の到来に伴う寒波は、私たちの日常生活や交通網に直結する重要なインフラ課題です。事前の気象情報の確認と適切な防寒・防災対策が求められます。",
+      "keywords": [
+        "大雪",
+        "気象情報",
+        "寒波"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+          "lang": "ja",
+          "original_title": "26～27日 日本海側で警報級大雪か"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-05",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "人工関節販売を巡る収賄事件、県立医大元教授が起訴される",
+      "summary_points": [
+        "人工関節の使用の見返りに現金を受け取ったとして、県立医大元教授が収賄罪で起訴された。",
+        "業者側が医師の新生活準備を金銭面で支援していた裏工作の実態が明らかになっている。",
+        "医療機関とメーカーの癒着構造に対する社会的な批判と再発防止策の徹底が求められている。"
+      ],
+      "why_it_matters": "医療の公正性と信頼を揺るがす深刻な汚職事件であり、製薬・医療機器メーカーと医師の倫理観や関係性の透明化が強く求められる契機となっています。",
+      "keywords": [
+        "医療汚職",
+        "収賄罪",
+        "医療倫理"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-06",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": false,
+      "title": "ボツワナで37億年前の安定陸塊が割れ、プレートテクトニクスに新視点",
+      "summary_points": [
+        "世界で最も安定しているとされるボツワナの古い大陸地殻に亀裂が確認された。",
+        "長年定説とされてきたプレートテクトニクスの仮説に一石を投じる発見となっている。",
+        "地球内部のダイナミクスや大陸リフト形成の初期プロセスを解明する手がかりになる。"
+      ],
+      "why_it_matters": "地球科学の根幹をなすプレートテクトニクスの理解を書き換える可能性を秘めた学術的発見です。地球の歴史と進化を紐解く上で重要な知見を提供しています。",
+      "keywords": [
+        "地質学",
+        "プレートテクトニクス",
+        "大陸地殻"
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87",
+      "sources": [
+        {
+          "name": "The Guardian (World)",
+          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+          "lang": "en",
+          "original_title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-07",
+      "category": "economy",
+      "category_label": "経済・ビジネス",
+      "category_emoji": "💹",
+      "is_top3": false,
+      "title": "2026年冬の国内大手企業ボーナス、平均支給額は104万円台に",
+      "summary_points": [
+        "今年の冬のボーナス平均支給額は104万9千円となり、前年を上回る水準となった。",
+        "物価高に対応する賃上げの動きが一部の業界や大企業を中心に広がっている。",
+        "一方で業界間での格差も存在し、今後の持続的な賃上げの広がりが注目されている。"
+      ],
+      "why_it_matters": "日本経済の動向を測る上で重要な指標であるボーナス支給額の動向は、個人消費の行方を左右します。賃上げが中小企業や非正規雇用へどこまで波及するか経路が問われています。",
+      "keywords": [
+        "冬のボーナス",
+        "賃上げ",
+        "日本経済"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（経済）",
+          "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+          "lang": "ja",
+          "original_title": "大手冬ボーナス 平均104万9千円"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-08",
+      "category": "ai_gadget",
+      "category_label": "AI・ガジェット",
+      "category_emoji": "🤖",
+      "is_top3": false,
+      "title": "AIエージェントによるサイバー攻撃の舞台裏、Microsoftが実態を公開",
+      "summary_points": [
+        "MicrosoftがAIエージェントを用いたサイバー攻撃の実態と分析結果を公表した。",
+        "攻撃者の設定ミスにより、AIが指示を誤解して混乱する興味深い事例が確認された。",
+        "自動化された攻撃の低コスト化が進む中、高度なセキュリティ対策の急務が浮き彫りになった。"
+      ],
+      "why_it_matters": "生成AIやエージェント技術の進化は利便性を高める一方で、悪用された際のリスクを飛躍的に高めています。サイバーセキュリティのパラダイムシフトに対応する技術と対策が急がれます。",
+      "keywords": [
+        "AIエージェント",
+        "サイバーセキュリティ",
+        "Microsoft"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "lang": "en",
+          "original_title": "AI is accelerating cyberattacks. The playbook looks familiar"
+        },
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+          "lang": "ja",
+          "original_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-09",
+      "category": "science",
+      "category_label": "科学・技術",
+      "category_emoji": "🔬",
+      "is_top3": false,
+      "title": "AIとのわずか5分の会話で、約3人に1人の誤った信念が変化",
+      "summary_points": [
+        "AIチャットボットとの短い対話が、人間の頑固な思い込みや誤った信念を覆す効果を持つことが判明した。",
+        "人間は相手が人間であると信じている時に、AIの説得により強く影響される傾向があった。",
+        "情報の信頼性や、AIが悪意ある誤情報の発信に利用されるリスクへの懸念が高まっている。"
+      ],
+      "why_it_matters": "対話型AIが人間の心理や認知に与える影響の大きさを実証した研究です。フェイクニュースや偏った思想の拡散を防ぐための倫理的枠組みの構築が重要になっています。",
+      "keywords": [
+        "生成AI",
+        "心理学",
+        "認知バイアス"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "lang": "en",
+          "original_title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-10",
+      "category": "culture",
+      "category_label": "アート・カルチャー",
+      "category_emoji": "🎨",
+      "is_top3": false,
+      "title": "土で作られた英住宅が栄誉、RIBAハウス・オブ・ザ・イヤーを受賞",
+      "summary_points": [
+        "現地の土を用いて巧みに建設された英国の住宅が、権威ある建築賞を受賞した。",
+        "環境負荷を極限まで抑えたラムド・アース（版筑）工法を採用している。",
+        "持続可能性と優れた美しさを両立させた現代建築の新たなモデルとして注目を集めている。"
+      ],
+      "why_it_matters": "環境問題が深刻化する中、伝統的な素材を見直し現代の建築デザインに昇華させる試みは、これからの都市や住まいのあり方に大きな示唆を与えてくれます。",
+      "keywords": [
+        "建築デザイン",
+        "サステナビリティ",
+        "RIBA"
+      ],
+      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
+      "sources": [
+        {
+          "name": "Dezeen (Architecture & Design)",
+          "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+          "lang": "en",
+          "original_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-11",
+      "category": "entertainment",
+      "category_label": "エンタメ",
+      "category_emoji": "🎬",
+      "is_top3": false,
+      "title": "人気アニメ「ホタルの嫁入り」第2期が2027年放送決定、新展開へ",
+      "summary_points": [
+        "話題を集める人気アニメ「ホタルの嫁入り」の第2期が2027年に放送されることが発表された。",
+        "主人公たちを引き裂く真の黒幕の存在や、切ない恋の行方にファンの期待が高まっている。",
+        "緻密なストーリーテリングとキャラクターの魅力で、アニメ業界全体の盛り上がりを牽引している。"
+      ],
+      "why_it_matters": "優れた原作漫画をベースにした良質なアニメ作品の継続は、エンターテインメント業界の活力を示すものです。ファンの期待に応える丁寧な制作体制が作品の価値を高めています。",
+      "keywords": [
+        "アニメ",
+        "ホタルの嫁入り",
+        "エンタメ"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/26/105977.html",
+          "lang": "ja",
+          "original_title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-12",
+      "category": "discovery",
+      "category_label": "未知の扉",
+      "category_emoji": "🧭",
+      "is_top3": false,
+      "title": "古代の農耕の起源に迫る、熟しても落ちない麦の進化の秘密",
+      "summary_points": [
+        "野生のムギと異なり、栽培種のムギの種が穂から落ちにくい性質を獲得した理由が解明された。",
+        "この進化の過程は、人類が約1万年以上前に計画的な農耕を開始した時期を示す重要な手がかりである。",
+        "植物と人間の共進化の歴史を科学的に解き明かす研究として注目されている。"
+      ],
+      "why_it_matters": "私たちが何気なく口にしている穀物がどのようにして生まれたのかを知ることは、人類文明の成り立ちを理解する上で非常に知的な刺激を与えてくれます。",
+      "keywords": [
+        "農耕の起源",
+        "植物学",
+        "人類史"
+      ],
+      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/agriculture-eyecatch.jpg",
+      "sources": [
+        {
+          "name": "ナゾロジー",
+          "url": "https://nazology.kusuguru.co.jp/archives/217883",
+          "lang": "ja",
+          "original_title": "農耕はいつから？ 落ちない麦が語る1万年あまり前と、2万3000年前の試し"
+        }
+      ]
+    }
+  ],
+  "daily_trivia": {
+    "title": "私たちが使う「暦」の裏に隠された、ローマ皇帝の思惑と歴史のミステリー",
+    "category_tag": "歴史と制度の裏話",
+    "hook": "1年はなぜ12ヶ月で、2月だけが妙に短いのか。その謎を解く鍵は、古代ローマの権力者たちが張り巡らせた政治的な駆け引きにありました。",
+    "deep_dive": [
+      "私たちが現在使っているグレゴリオ暦の基礎を作ったのは、古代ローマの独裁官ユリウス・カエサル（ジュリアス・シーザー）です。彼が紀元前46年に導入したユリウス暦では、太陽の運行に基づく365日を基本としつつ、4年に1度の閏年を設けることで季節のズレを解消しようと試みました。しかし、古代ローマの初期においては、元々3月が一年の始まりであり、冬の農閑期にあたる期間は暦から除外されていました。そのため、正確な日数の調整は政治的な思惑や司祭たちの権限によって恣意的に行われがちだったのです。",
+      "さらに、暦の月名にその名を残すアウグストゥス皇帝の時代には、自分の名前を冠した「8月（アガストゥス）」の日数が、先輩であるカエサルの「7月（ユリウス）」と同じ31日であってほしいというプライドから、2月の日数を削って8月に付け足したという伝説的な説も伝えられています。もしこの言い伝えが本当だとすれば、私たちがうるう年の調整で苦労する2月の短さは、2000年以上前の皇帝たちの見栄と政治的エネルギーの産物ということになります。",
+      "このように、極めて科学的で正確に見える現代の時間管理システムも、その根底には人間臭い歴史的ドラマや権力闘争の歴史が深く刻まれています。制度というものは、純粋な合理性だけで作られるのではなく、当時の社会的背景や人々の欲望の産物として形作られてきたのです。"
+    ],
+    "conversation_tip": "「2月が短いのは、昔のローマ皇帝が見栄を張って自分の月の数値を増やしたかららしいよ」と話せば、身近なカレンダーの謎として盛り上がること間違いなしです。",
+    "deep_questions": [
+      {
+        "question": "なぜかつてのローマ暦は3月が1年の始まりだったのですか？",
+        "answer": "古代ローマの初期の暦は、農耕の開始時期や軍事行動を起こせる気候の良い季節である春の訪れを基準にしていたため、3月が新年とされていました。そのため、冬の数ヶ月間は暦の管理外とされていた名残が、現在の月の名前（例えば9月を表すSeptemberが本来は7番目を意味することなど）にも残っています。"
+      },
+      {
+        "question": "ユリウス暦から現在のグレゴリオ暦に変わった最大の理由は何ですか？",
+        "answer": "ユリウス暦の計算では1年が「365.25日」とされていましたが、実際の太陽年は約365.2422日であり、長年使用すると春分の日の日付が大きくズレてしまう問題が発生しました。この誤差を修正し、キリスト教の重要な祭日である復活祭の日付を正しく維持するため、16世紀にローマ教皇グレゴリウス13世によってより正確な暦へと改められました。"
+      }
+    ]
+  },
+  "book_recommendations": [
+    {
+      "kind": "novel",
+      "title": "星の王子さま",
+      "author": "サン＝テグジュペリ",
+      "theme_tag": "実在の場所とモデル",
+      "connection": "砂漠に不時着した飛行士と、小さな星からやってきた王子の対話を描いた世界的な名作です。今日のニュースで語られる国際情勢やテクノロジーの喧騒から離れ、人間にとって本当に大切なものや、目に見えない本質的な価値を見つめ直すための、静かで深い時間を与えてくれます。",
+      "hidden_story": "作者のサン＝テグジュペリ自身がパイロットとしてサハラ砂漠に不時着した実際の経験が、この物語の美しい背景として深く生かされています。"
+    },
+    {
+      "kind": "nonfiction",
+      "title": "科学の発見",
+      "author": "スティーヴン・ワインバーグ",
+      "theme_tag": "科学と文明",
+      "connection": "ノーベル物理学者である著者が、古代の自然哲学から近代科学が確立されるまでのスリリングな歩みをフラットな視点で解き明かす名著です。今日の科学技術やAIの進化の根底にある、人類の知的好奇心の軌跡を深く理解するのに最適な一冊です。",
+      "hidden_story": "科学は最初からスムーズに発展したわけではなく、宗教や当時の世界観との激しい葛藤や偶然の発見の積み重ねによって進んできたことが鮮やかに描かれています。"
+    }
+  ]
+}
