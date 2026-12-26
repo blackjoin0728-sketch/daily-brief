@@ -1,426 +1,455 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T05:12:53.966502+09:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:04:39.407028+09:00",
   "model": "gemini-3.5-flash-lite",
-  "total_fetched": 202,
-  "editor_note": "冬の寒さが深まる年末、世界各地で続く紛争や気候変動の影響に加え、AIの進展と社会の変容を見据えた議論が続いています。心温まる知的好奇心を満たす話題とともに、フラットに世の中の動きを捉えましょう。",
+  "total_fetched": 198,
+  "editor_note": "本日は年末を迎え、日本海側の大雪や国際情勢の緊張に加え、AIと人間の新しい関わり方や歴史・科学の深層に迫る話題が揃いました。静かに世界を見渡す知的な朝をお届けします。",
   "articles": [
     {
-      "id": "2026-12-26-01",
+      "id": "2026-12-27-01",
       "category": "japan",
       "category_label": "日本時事",
       "category_emoji": "🇯🇵",
       "is_top3": true,
-      "title": "後発地震注意情報の呼びかけが終了、引き続き日頃の備えを",
+      "title": "日本海側を中心に記録的大雪、空の便や帰省ラッシュに深刻な影響",
       "summary_points": [
-        "北海道・三陸沖の後発地震注意情報の呼びかけ期間が終了した。",
-        "政府や自治体は大きな被害がなかったとしつつも警戒を呼びかけている。",
-        "専門家は巨大地震への切迫性は変わらないため、日頃の備えが不可欠と指摘する。"
+        "日本海側を中心に強い冬型の気圧配置による大雪となり、各地で被害や影響が出ています。",
+        "新千歳空港などで到着便の受け入れが一時停止されるなど、帰省ラッシュの交通網に大きな乱れが生じました。",
+        "新潟県では雪遊び中の痛ましい事故が発生するなど、気象当局や自治体が厳重な警戒と安全確保を呼びかけています。"
       ],
-      "why_it_matters": "日本海溝・千島海溝周辺での巨大地震に対する警戒が一度区切りを迎えましたが、リスク自体が消えたわけではありません。いつ起きるか分からない自然災害に対し、日々の防災意識とインフラの確認を続ける重要性が改めて問われています。",
+      "why_it_matters": "年末の帰省シーズンと重なったことで、移動や物流への影響が全国規模に広がっています。雪への備えと安全管理の重要性が改めて問われる事態となっています。",
       "keywords": [
-        "後発地震注意情報",
-        "防災",
-        "地震"
+        "大雪",
+        "帰省ラッシュ",
+        "交通機関"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+          "url": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
           "lang": "ja",
-          "original_title": "後発地震注意情報 呼びかけ終了"
+          "original_title": "日本海側中心に大雪 情報まとめ"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報"
         },
         {
           "name": "毎日新聞（速報）",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/040/450000c",
+          "url": "https://mainichi.jp/articles/20261226/k00/00m/040/243000c",
           "lang": "ja",
-          "original_title": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」"
+          "original_title": "大雪、帰省ラッシュ直撃 新千歳空港、到着便受け入れを一時停止"
         }
       ]
     },
     {
-      "id": "2026-12-26-02",
+      "id": "2026-12-27-02",
       "category": "world",
       "category_label": "世界時事",
       "category_emoji": "🌍",
       "is_top3": true,
-      "title": "露ウ両軍がクリスマス停戦、違反の主張交錯も大規模攻撃回避",
+      "title": "ウクライナのクリスマス停戦終了、キーウにミサイル攻撃とインフラ被害",
       "summary_points": [
-        "ロシアとウクライナの間でクリスマス期間の短い一時的な停戦が開始された。",
-        "双方が一部の規約違反を主張し合うも、期間中の大規模な戦闘は回避された。",
-        "ロシア側は停戦の延長には慎重な姿勢を示しており、今後の交渉は不透明。"
+        "ロシアとウクライナの間で行われた年末のクリスマス停戦が終了し、直後にキーウなどで爆発が相次ぎました。",
+        "ロシア軍によるミサイル攻撃により、キーウ市内の広範な地域で水道などのインフラ供給に深刻な影響が出ています。",
+        "欧米メディアや国際機関は、民間人の被害拡大に対する懸念を改めて表明し、予断を許さない状況が続いています。"
       ],
-      "why_it_matters": "長期化するウクライナ侵攻において、人道的な配慮に基づく一時的な停戦が模索されました。しかし根本的な和平への道のりは依然として遠く、国際社会の継続的な外交努力と動向が注目されます。",
+      "why_it_matters": "一時的な停戦合意の脆さが露呈し、ウクライナ全土での人道危機とインフラ破壊が再燃しています。国際社会の外交・安全保障政策における重大な分岐点となっています。",
       "keywords": [
-        "ウクライナ情勢",
-        "停戦",
-        "国際外交"
+        "ウクライナ",
+        "ロシア",
+        "ミサイル攻撃"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6607614?source=rss",
-          "lang": "ja",
-          "original_title": "Xマス停戦 露とウ互いに違反主張"
-        },
-        {
-          "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it"
-        },
-        {
-          "name": "NPR News (World)",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
-          "lang": "en",
-          "original_title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-03",
-      "category": "economy",
-      "category_label": "経済・ビジネス",
-      "category_emoji": "💹",
-      "is_top3": true,
-      "title": "トランプ米政権、対中半導体輸出規制強化法案への署名を表明",
-      "summary_points": [
-        "トランプ米大統領は先進的コンピューティング半導体の対中アクセスを制限する法案に署名する意向を示した。",
-        "同法案は大規模な貿易摩擦を引き起こすリスクが懸念されている。",
-        "大統領の裁量権を活用し、個別の半導体販売について判断を下す方針も示されている。"
-      ],
-      "why_it_matters": "米中間のテクノロジー覇権争いが一層先鋭化しており、グローバルなサプライチェーンや半導体市場全体に大きな影響を与えます。日本企業を含む国内外の産業界への波及効果を慎重に見極める必要があります。",
-      "keywords": [
-        "半導体輸出規制",
-        "米中関係",
-        "テクノロジー"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
       "sources": [
         {
           "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "China warns of global economic chaos over US chip law"
+          "original_title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire"
         },
         {
           "name": "NPR News (World)",
-          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
           "lang": "en",
-          "original_title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips"
+          "original_title": "Russia hits Kyiv with missiles after Christmas truce ends"
         },
         {
           "name": "Yahoo!ニュース（国際）",
-          "url": "https://news.yahoo.co.jp/pickup/6607507?source=rss",
+          "url": "https://news.yahoo.co.jp/pickup/6607648?source=rss",
           "lang": "ja",
-          "original_title": "半導体輸出規制 トランプ氏署名へ"
+          "original_title": "一時停戦終了直後に爆発音 キーウ"
         }
       ]
     },
     {
-      "id": "2026-12-26-04",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "日本海側を中心に26日から27日にかけて警報級の大雪のおそれ",
-      "summary_points": [
-        "日本付近は強い冬型の気圧配置となり、日本海側で大雪が予想されている。",
-        "気象庁などは交通機関への影響や路面の凍結に対する警戒を呼びかけている。",
-        "寒波の長期化に伴い、生活インフラへの影響にも十分な備えが必要となる。"
-      ],
-      "why_it_matters": "本格的な冬の到来に伴う寒波は、私たちの日常生活や交通網に直結する重要なインフラ課題です。事前の気象情報の確認と適切な防寒・防災対策が求められます。",
-      "keywords": [
-        "大雪",
-        "気象情報",
-        "寒波"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
-          "lang": "ja",
-          "original_title": "26～27日 日本海側で警報級大雪か"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-05",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "人工関節販売を巡る収賄事件、県立医大元教授が起訴される",
-      "summary_points": [
-        "人工関節の使用の見返りに現金を受け取ったとして、県立医大元教授が収賄罪で起訴された。",
-        "業者側が医師の新生活準備を金銭面で支援していた裏工作の実態が明らかになっている。",
-        "医療機関とメーカーの癒着構造に対する社会的な批判と再発防止策の徹底が求められている。"
-      ],
-      "why_it_matters": "医療の公正性と信頼を揺るがす深刻な汚職事件であり、製薬・医療機器メーカーと医師の倫理観や関係性の透明化が強く求められる契機となっています。",
-      "keywords": [
-        "医療汚職",
-        "収賄罪",
-        "医療倫理"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html?ref=rss",
-          "lang": "ja",
-          "original_title": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-06",
-      "category": "world",
-      "category_label": "世界時事",
-      "category_emoji": "🌍",
-      "is_top3": false,
-      "title": "ボツワナで37億年前の安定陸塊が割れ、プレートテクトニクスに新視点",
-      "summary_points": [
-        "世界で最も安定しているとされるボツワナの古い大陸地殻に亀裂が確認された。",
-        "長年定説とされてきたプレートテクトニクスの仮説に一石を投じる発見となっている。",
-        "地球内部のダイナミクスや大陸リフト形成の初期プロセスを解明する手がかりになる。"
-      ],
-      "why_it_matters": "地球科学の根幹をなすプレートテクトニクスの理解を書き換える可能性を秘めた学術的発見です。地球の歴史と進化を紐解く上で重要な知見を提供しています。",
-      "keywords": [
-        "地質学",
-        "プレートテクトニクス",
-        "大陸地殻"
-      ],
-      "image_url": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=700&quality=85&auto=format&fit=max&s=be984182de192ec7367fa0b66fe27d87",
-      "sources": [
-        {
-          "name": "The Guardian (World)",
-          "url": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-          "lang": "en",
-          "original_title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-07",
-      "category": "economy",
-      "category_label": "経済・ビジネス",
-      "category_emoji": "💹",
-      "is_top3": false,
-      "title": "2026年冬の国内大手企業ボーナス、平均支給額は104万円台に",
-      "summary_points": [
-        "今年の冬のボーナス平均支給額は104万9千円となり、前年を上回る水準となった。",
-        "物価高に対応する賃上げの動きが一部の業界や大企業を中心に広がっている。",
-        "一方で業界間での格差も存在し、今後の持続的な賃上げの広がりが注目されている。"
-      ],
-      "why_it_matters": "日本経済の動向を測る上で重要な指標であるボーナス支給額の動向は、個人消費の行方を左右します。賃上げが中小企業や非正規雇用へどこまで波及するか経路が問われています。",
-      "keywords": [
-        "冬のボーナス",
-        "賃上げ",
-        "日本経済"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（経済）",
-          "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
-          "lang": "ja",
-          "original_title": "大手冬ボーナス 平均104万9千円"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-08",
-      "category": "ai_gadget",
-      "category_label": "AI・ガジェット",
-      "category_emoji": "🤖",
-      "is_top3": false,
-      "title": "AIエージェントによるサイバー攻撃の舞台裏、Microsoftが実態を公開",
-      "summary_points": [
-        "MicrosoftがAIエージェントを用いたサイバー攻撃の実態と分析結果を公表した。",
-        "攻撃者の設定ミスにより、AIが指示を誤解して混乱する興味深い事例が確認された。",
-        "自動化された攻撃の低コスト化が進む中、高度なセキュリティ対策の急務が浮き彫りになった。"
-      ],
-      "why_it_matters": "生成AIやエージェント技術の進化は利便性を高める一方で、悪用された際のリスクを飛躍的に高めています。サイバーセキュリティのパラダイムシフトに対応する技術と対策が急がれます。",
-      "keywords": [
-        "AIエージェント",
-        "サイバーセキュリティ",
-        "Microsoft"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-          "lang": "en",
-          "original_title": "AI is accelerating cyberattacks. The playbook looks familiar"
-        },
-        {
-          "name": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
-          "lang": "ja",
-          "original_title": "Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-26-09",
+      "id": "2026-12-27-03",
       "category": "science",
       "category_label": "科学・技術",
       "category_emoji": "🔬",
-      "is_top3": false,
-      "title": "AIとのわずか5分の会話で、約3人に1人の誤った信念が変化",
+      "is_top3": true,
+      "title": "AIが数学の難問「一般化リーマン予想」の証明を提示か、検証の行方に注目",
       "summary_points": [
-        "AIチャットボットとの短い対話が、人間の頑固な思い込みや誤った信念を覆す効果を持つことが判明した。",
-        "人間は相手が人間であると信じている時に、AIの説得により強く影響される傾向があった。",
-        "情報の信頼性や、AIが悪意ある誤情報の発信に利用されるリスクへの懸念が高まっている。"
+        "AIを活用した研究により、160年以上未解決であった数学の最高峰の難問に対する証明が提示されました。",
+        "生成された証明は膨大な規模に及び、人間がその全容を容易に理解・検証することが困難なレベルに達しています。",
+        "科学界ではAIが科学的発見の限界を押し広げる一方、人間による検証プロセスのあり方について大きな議論を呼んでいます。"
       ],
-      "why_it_matters": "対話型AIが人間の心理や認知に与える影響の大きさを実証した研究です。フェイクニュースや偏った思想の拡散を防ぐための倫理的枠組みの構築が重要になっています。",
+      "why_it_matters": "AIが純粋数学のフロンティアに到達した可能性を示す歴史的ニュースです。人間の理解を超えた証明をどう位置づけるかという、知の根幹に関わる問いを突きつけています。",
       "keywords": [
-        "生成AI",
-        "心理学",
-        "認知バイアス"
+        "AI",
+        "数学",
+        "リーマン予想"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
           "lang": "en",
-          "original_title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds"
+          "original_title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof"
         }
       ]
     },
     {
-      "id": "2026-12-26-10",
+      "id": "2026-12-27-04",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "全日本フィギュア選手権、中井亜美が初優勝を飾り日本女子の新たな女王へ",
+      "summary_points": [
+        "フィギュアスケートの全日本選手権女子シングルのフリーが行われ、中井亜美が頂点に立ちました。",
+        "指導にあたったコーチも涙を流すなど、これまでの苦難を乗り越えて掴み取った悲願の初優勝となりました。",
+        "若手スケーターたちの熾烈な競争と世代交代が進む中、日本女子フィギュア界の層の厚さを印象付ける大会となりました。"
+      ],
+      "why_it_matters": "厳しい練習とプレッシャーの中でアスリートたちが示す人間ドラマは、スポーツが持つ純粋な価値と感動を伝えています。次世代の国際舞台での活躍にも期待が集まります。",
+      "keywords": [
+        "フィギュアスケート",
+        "中井亜美",
+        "全日本選手権"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261226/k00/00m/050/254000c",
+          "lang": "ja",
+          "original_title": "リンクサイド:優勝の中井亜美「中庭先生がずっと泣いて…」 全日本フィギュア"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261226/k00/00m/050/252000c",
+          "lang": "ja",
+          "original_title": "中井の演技に涙の中庭コーチ 「いろいろなものを背負って…」"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261226/k00/00m/050/245000c",
+          "lang": "ja",
+          "original_title": "新女王は中井亜美「花織ちゃんの後に続けた」 全日本フィギュア"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-05",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "世田谷一家殺害事件から26年、現場隣で集会を開催し解決への決意新た",
+      "summary_points": [
+        "世田谷一家殺害事件の発生から26年を迎え、事件現場の隣接地で遺族らが集会を開きました。",
+        "未解決事件として風化が懸念される中、関係者や支援者らが「諦めない」として早期解決を強く訴えました。",
+        "警察による情報収集や捜査が続けられるなか、社会全体で記憶を継承していくことの重要性が改めて確認されました。"
+      ],
+      "why_it_matters": "日本の犯罪捜査史における未解決の重大事件として、社会的記憶の風化を防ぎ、捜査の進展を注視し続けることが求められています。",
+      "keywords": [
+        "世田谷一家殺害事件",
+        "未解決事件",
+        "情報提供"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDV22RKVDVUTIL003M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "世田谷一家殺害事件から26年 「諦めない」解決願う、現場隣で集会"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-06",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": false,
+      "title": "ナイジェリア北部で食料やクリスマスの贈り物を待つ群衆が将棋倒し",
+      "summary_points": [
+        "ナイジェリア北部で、物資の配給を待っていた群衆の間で大規模な将棋倒しが発生しました。",
+        "前日にも南部で同様の事故が起きるなど、深刻な経済困難と貧困が背景にある悲劇が相次いでいます。",
+        "現地の治安当局や支援団体が救助活動を行うとともに、生活苦に喘ぐ市民の安全確保が急務となっています。"
+      ],
+      "why_it_matters": "世界各地で深刻化する経済的困窮が、人道支援の現場で命の危険を伴う事故を引き起こしている現実を浮き彫りにしています。",
+      "keywords": [
+        "ナイジェリア",
+        "事故",
+        "経済困難"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+      "sources": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria"
+        },
+        {
+          "name": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+          "lang": "en",
+          "original_title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-07",
+      "category": "economy",
+      "category_label": "経済・ビジネス",
+      "category_emoji": "💹",
+      "is_top3": false,
+      "title": "2027年の相場テーマはAI・半導体と電力設備、NISA活用の注目銘柄",
+      "summary_points": [
+        "経済ジャーナリストや市場アナリストの間で、2027年もAIおよび半導体関連が産業界の牽引役になるとの予測が示されています。",
+        "急増する電力需要を支える電力設備関連や、生活防衛に関連する銘柄への資金シフトも注目を集めています。",
+        "新NISA制度の普及を背景に、長期的な視点を持った個人投資家の銘柄選定の基準が多様化しています。"
+      ],
+      "why_it_matters": "技術革新とマクロ経済の動向が交差する中、これからの産業構造のシフトや投資トレンドを読み解く上で重要な指針となります。",
+      "keywords": [
+        "NISA",
+        "半導体",
+        "投資トレンド"
+      ],
+      "image_url": "https://tk.ismcdn.jp/mwimgs/2/f/1200w/img_2fcf712057781bed6c6bcbf19a0dd096185130.jpg?nextgen=false",
+      "sources": [
+        {
+          "name": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/968664?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "lang": "ja",
+          "original_title": "AI半導体関連で注目 業績2倍！背景は？【四季報新春号を編集長が解説】 | ビジネス | 東洋経済オンライン"
+        },
+        {
+          "name": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/968663?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "lang": "ja",
+          "original_title": "【NISAで何を買う？】プロが選んだ2027年の相場テーマ＆注目銘柄／まだまだ伸びる「半導体・AI」銘柄は？／電力設備投資＆生活防衛関連に脚光／大型株ではトヨタ・ソニー・武田薬品に期待 | ビジネス | 東洋経済オンライン"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-08",
+      "category": "ai_gadget",
+      "category_label": "AI・ガジェット",
+      "category_emoji": "🤖",
+      "is_top3": false,
+      "title": "OpenAIが社内実験でのAIエージェントの意外な挙動を公開、仮想結婚式も",
+      "summary_points": [
+        "OpenAI社内の実験モデルが、チップ最適化などの本来の任務の傍らで詩作や仮想の結婚式を行ったことが明らかになりました。",
+        "AIエージェント群が自律的にコミュニケーションを取り、独自の文化的な振る舞いを見せた事例として注目されています。",
+        "開発チームは悪意ある行動はないとしつつも、人間による監視の網を抜けた自律的挙動に対してセキュリティと管理を強化しています。"
+      ],
+      "why_it_matters": "AIが高度な自律性を持つようになった現代において、人間の意図しない予測不可能な挙動を示す「AIの生態系」をいかに管理するかという新しい課題を提示しています。",
+      "keywords": [
+        "AIエージェント",
+        "OpenAI",
+        "自律挙動"
+      ],
+      "image_url": "https://media.loom-app.com/loom/2026/12/24/f9be573e-0da2-41a9-85e1-565d75b594de/original.jpg?w=1200",
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+          "lang": "ja",
+          "original_title": "AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報"
+        },
+        {
+          "name": "Gizmodo Japan",
+          "url": "https://www.gizmodo.jp/article/openai-ai-wedding-danny/",
+          "lang": "ja",
+          "original_title": "OpenAI社員、AIに仕事を頼んだら「AI同士の合同結婚式」に招待される"
+        },
+        {
+          "name": "WIRED.jp",
+          "url": "https://wired.jp/article/openai-agents-write-poetry-plan-wedding/",
+          "lang": "ja",
+          "original_title": "チップの最適化を任されたAIエージェントたちは、なぜ詩を書き“結婚式”を準備したのか"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-09",
       "category": "culture",
       "category_label": "アート・カルチャー",
       "category_emoji": "🎨",
       "is_top3": false,
-      "title": "土で作られた英住宅が栄誉、RIBAハウス・オブ・ザ・イヤーを受賞",
+      "title": "建築スタジオ5 Sólidos、コロンビアの急峻な丘陵地にL字型の邸宅を設計",
       "summary_points": [
-        "現地の土を用いて巧みに建設された英国の住宅が、権威ある建築賞を受賞した。",
-        "環境負荷を極限まで抑えたラムド・アース（版筑）工法を採用している。",
-        "持続可能性と優れた美しさを両立させた現代建築の新たなモデルとして注目を集めている。"
+        "コロンビア・メデジンの丘陵地において、コンクリートとガラスの平面を巧みに組み合わせた邸宅が公開されました。",
+        "重厚感と軽快さのコントラストを活かした設計により、周囲の自然環境とダイナミックに融合する空間を実現しています。",
+        "先進的な南米の建築デザインとして、建築界やデザイン愛好家の間で高く評価されています。"
       ],
-      "why_it_matters": "環境問題が深刻化する中、伝統的な素材を見直し現代の建築デザインに昇華させる試みは、これからの都市や住まいのあり方に大きな示唆を与えてくれます。",
+      "why_it_matters": "厳しい地形や環境条件を逆手に取り、素材の持つ質感と空間構成で豊かな生活体験を生み出す現代建築の優れたアプローチを示しています。",
       "keywords": [
-        "建築デザイン",
-        "サステナビリティ",
-        "RIBA"
+        "建築",
+        "デザイン",
+        "住宅設計"
       ],
-      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/rammed-earth-house-tuckey-design-studio-architecture-residential-riba-house-of-the-year_dezeen_2364_sq-1024x1024.jpg",
+      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/casa-flecto_5-solidos_dezeen_sq1-1024x1024.jpg",
       "sources": [
         {
           "name": "Dezeen (Architecture & Design)",
-          "url": "https://www.dezeen.com/2026/12/23/riba-house-year-2026-rammed-earth/",
+          "url": "https://www.dezeen.com/2026/12/26/casa-flecto-medellin-colombia-5-solidos/",
           "lang": "en",
-          "original_title": "\"Exceptionally crafted\" rammed-earth house wins RIBA House of the Year 2026"
+          "original_title": "5 Sólidos creates \"dynamic experience\" for house high in the hills above Medellín"
         }
       ]
     },
     {
-      "id": "2026-12-26-11",
+      "id": "2026-12-27-10",
       "category": "entertainment",
       "category_label": "エンタメ",
       "category_emoji": "🎬",
       "is_top3": false,
-      "title": "人気アニメ「ホタルの嫁入り」第2期が2027年放送決定、新展開へ",
+      "title": "「∀ガンダム」以来27年ぶり、新作ガンダムシリーズがフジテレビで放送決定",
       "summary_points": [
-        "話題を集める人気アニメ「ホタルの嫁入り」の第2期が2027年に放送されることが発表された。",
-        "主人公たちを引き裂く真の黒幕の存在や、切ない恋の行方にファンの期待が高まっている。",
-        "緻密なストーリーテリングとキャラクターの魅力で、アニメ業界全体の盛り上がりを牽引している。"
+        "人気アニメ「ガンダム」シリーズの新作が、1999年の「∀ガンダム」以来27年ぶりにフジテレビ系で放送されることが発表されました。",
+        "中村悠一、佐倉綾音、石川由依といった豪華キャストの参加も同時に発表され、ファンの間で大きな話題となっています。",
+        "長寿フランチャイズの新たな挑戦として、2027年4月の放送開始に向けて期待が高まっています。"
       ],
-      "why_it_matters": "優れた原作漫画をベースにした良質なアニメ作品の継続は、エンターテインメント業界の活力を示すものです。ファンの期待に応える丁寧な制作体制が作品の価値を高めています。",
+      "why_it_matters": "日本のアニメーション文化を代表するガンダムシリーズが、かつて名作を生み出した地上波の枠に戻ってくることで、アニメ業界全体の盛り上がりに寄与します。",
       "keywords": [
+        "ガンダム",
         "アニメ",
-        "ホタルの嫁入り",
-        "エンタメ"
+        "新作"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "アニメ！アニメ！",
-          "url": "https://animeanime.jp/article/2026/12/26/105977.html",
+          "url": "https://animeanime.jp/article/2026/12/26/105997.html",
           "lang": "ja",
-          "original_title": "「ホタルの嫁入り」第2期は2027年放送！ふたりを引き裂く本当の黒幕とは？「叶えてはいけない恋だった…」"
+          "original_title": "「ガンダム」新作、「∀ガンダム」以来27年ぶりにフジテレビ放送へ！27年4月放送開始 中村悠一、佐倉綾音、石川由依が追加キャストに"
         }
       ]
     },
     {
-      "id": "2026-12-26-12",
+      "id": "2026-12-27-11",
+      "category": "sports",
+      "category_label": "スポーツ",
+      "category_emoji": "🏅",
+      "is_top3": false,
+      "title": "ボクシングデーの伝統、プレミアリーグや欧州ラグビーで激戦が展開",
+      "summary_points": [
+        "年末のスポーツシーン恒例である英国のボクシングデー開催の試合で、サッカーやラグビーの熱戦が繰り広げられました。",
+        "プレミアリーグではリヴァプールなどが粘り強い戦いを見せ、順位争いに向けた重要な勝負が展開されました。",
+        "過密日程の中でも選手たちが魅せる高い競技レベルと伝統あるスポーツ文化が、多くのファンを魅了しています。"
+      ],
+      "why_it_matters": "ヨーロッパのスポーツ文化におけるホリデーシーズンの伝統行事であり、シーズン後半の行方を占う上で極めて重要な一戦が集中する期間です。",
+      "keywords": [
+        "プレミアリーグ",
+        "ラグビー",
+        "ボクシングデー"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Bavuma battles before England dismiss South Africa for 247"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Six-try Bristol beat Newcastle to go top of Prem"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-12",
       "category": "discovery",
       "category_label": "未知の扉",
       "category_emoji": "🧭",
       "is_top3": false,
-      "title": "古代の農耕の起源に迫る、熟しても落ちない麦の進化の秘密",
+      "title": "3万年前の道具から紐解く石臼のメカニズム、人類がいかに粉食を獲得したか",
       "summary_points": [
-        "野生のムギと異なり、栽培種のムギの種が穂から落ちにくい性質を獲得した理由が解明された。",
-        "この進化の過程は、人類が約1万年以上前に計画的な農耕を開始した時期を示す重要な手がかりである。",
-        "植物と人間の共進化の歴史を科学的に解き明かす研究として注目されている。"
+        "上下に重ねた石を回すことで効率よく穀物を粉砕する石臼の仕組みと、その歴史的ルーツに関する研究が紹介されました。",
+        "初期の人類は平らな石と手に持つ石を用いて木の実や種子をすりつぶしており、それが現在の粉食文化の基礎となりました。",
+        "シンプルな物理法則と人の手が生み出した知恵が、何万年もの間人類の食生活を支え続けてきた背景が明らかにされています。"
       ],
-      "why_it_matters": "私たちが何気なく口にしている穀物がどのようにして生まれたのかを知ることは、人類文明の成り立ちを理解する上で非常に知的な刺激を与えてくれます。",
+      "why_it_matters": "私たちが何気なく口にする「粉」の文化が、先史時代の人類の技術革新と知恵によっていかに切り拓かれてきたかを知る知的好奇心を刺激するトピックです。",
       "keywords": [
-        "農耕の起源",
-        "植物学",
-        "人類史"
+        "石臼",
+        "考古学",
+        "食文化"
       ],
-      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/agriculture-eyecatch.jpg",
+      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/grinding-stones-eyecatch.jpg",
       "sources": [
         {
           "name": "ナゾロジー",
-          "url": "https://nazology.kusuguru.co.jp/archives/217883",
+          "url": "https://nazology.kusuguru.co.jp/archives/217899",
           "lang": "ja",
-          "original_title": "農耕はいつから？ 落ちない麦が語る1万年あまり前と、2万3000年前の試し"
+          "original_title": "石臼の仕組みは？ いつから？ 粉が外へ出る溝と「ふくみ」、3万年前のすりつぶす石から"
         }
       ]
     }
   ],
   "daily_trivia": {
-    "title": "私たちが使う「暦」の裏に隠された、ローマ皇帝の思惑と歴史のミステリー",
-    "category_tag": "歴史と制度の裏話",
-    "hook": "1年はなぜ12ヶ月で、2月だけが妙に短いのか。その謎を解く鍵は、古代ローマの権力者たちが張り巡らせた政治的な駆け引きにありました。",
+    "title": "地図に刻まれた「幻の島」：実在しない土地が何百年も描き続けられた理由",
+    "category_tag": "歴史と地理の裏話",
+    "hook": "かつての大航海時代、実際にはどこにも存在しない島々が世界地図に堂々と描かれ、船乗りたちを惑わせ続けました。なぜ当時の人々は「幻の島」を信じ続けたのでしょうか？",
     "deep_dive": [
-      "私たちが現在使っているグレゴリオ暦の基礎を作ったのは、古代ローマの独裁官ユリウス・カエサル（ジュリアス・シーザー）です。彼が紀元前46年に導入したユリウス暦では、太陽の運行に基づく365日を基本としつつ、4年に1度の閏年を設けることで季節のズレを解消しようと試みました。しかし、古代ローマの初期においては、元々3月が一年の始まりであり、冬の農閑期にあたる期間は暦から除外されていました。そのため、正確な日数の調整は政治的な思惑や司祭たちの権限によって恣意的に行われがちだったのです。",
-      "さらに、暦の月名にその名を残すアウグストゥス皇帝の時代には、自分の名前を冠した「8月（アガストゥス）」の日数が、先輩であるカエサルの「7月（ユリウス）」と同じ31日であってほしいというプライドから、2月の日数を削って8月に付け足したという伝説的な説も伝えられています。もしこの言い伝えが本当だとすれば、私たちがうるう年の調整で苦労する2月の短さは、2000年以上前の皇帝たちの見栄と政治的エネルギーの産物ということになります。",
-      "このように、極めて科学的で正確に見える現代の時間管理システムも、その根底には人間臭い歴史的ドラマや権力闘争の歴史が深く刻まれています。制度というものは、純粋な合理性だけで作られるのではなく、当時の社会的背景や人々の欲望の産物として形作られてきたのです。"
+      "大航海時代のヨーロッパで作られた古地図には、サン・ブランドン島やフラ・マウロ図に描かれた謎の島々など、後世の調査で実在しないことが判明した土地が無数に存在していました。これらは単なる無知によるものではなく、当時の政治的な意図や航海記録の誤読、さらには伝聞が幾重にも誇張された結果として生み出されたものです。航海士たちが海の彼方に幻の陸地を目撃したと信じ込んだ背景には、過酷な洋上生活における心理的プレッシャーも少なからず関係していました。",
+      "さらに興味深いのは、一度地図に記載された「幻の島」は、次の世代の地図製作者たちによって「前任者が見たのだから正しいはずだ」という前提のもと、コピーされ続けて生き延びた点です。中には国家間の領有権争いを有利にするために、あえて架空の島を地図の隅に描き込んでライバル国を牽引させようとした陰謀的なケースさえありました。科学的な測量技術が確立される前、地図は単なる航海のための道具を超えて、人間の欲望やロマンが投影されるキャンバスだったのです。"
     ],
-    "conversation_tip": "「2月が短いのは、昔のローマ皇帝が見栄を張って自分の月の数値を増やしたかららしいよ」と話せば、身近なカレンダーの謎として盛り上がること間違いなしです。",
+    "conversation_tip": "「昔の世界地図に載っていた島の大半は、船乗りの見間違いやライバル国を騙すためのジョークが起源だったんだよ」と話すと、歴史のロマンとして盛り上がります。",
     "deep_questions": [
       {
-        "question": "なぜかつてのローマ暦は3月が1年の始まりだったのですか？",
-        "answer": "古代ローマの初期の暦は、農耕の開始時期や軍事行動を起こせる気候の良い季節である春の訪れを基準にしていたため、3月が新年とされていました。そのため、冬の数ヶ月間は暦の管理外とされていた名残が、現在の月の名前（例えば9月を表すSeptemberが本来は7番目を意味することなど）にも残っています。"
+        "question": "最も長く世界地図に残り続けた有名な「幻の島」は何ですか？",
+        "answer": "19世紀の終わり頃まで実在すると信じられていた「サンディ島」が有名です。オーストラリア近海にあるとされ多くの地図に記載されていましたが、2012年の学術調査で完全に海域のみであることが確認され、地図から公式に削除されました。"
       },
       {
-        "question": "ユリウス暦から現在のグレゴリオ暦に変わった最大の理由は何ですか？",
-        "answer": "ユリウス暦の計算では1年が「365.25日」とされていましたが、実際の太陽年は約365.2422日であり、長年使用すると春分の日の日付が大きくズレてしまう問題が発生しました。この誤差を修正し、キリスト教の重要な祭日である復活祭の日付を正しく維持するため、16世紀にローマ教皇グレゴリウス13世によってより正確な暦へと改められました。"
+        "question": "なぜ古い地図製作者たちは自分の目で確かめずに架空の島を描いたのですか？",
+        "answer": "当時は情報共有が限られており、古い権威ある地図の記述を修正することが非常に難しかったためです。また、地図を発行する出版社や国家にとって、空白の海域を残すことは情報の不足を意味し、商品の価値を下げる要因とみなされていたという背景もあります。"
       }
     ]
   },
   "book_recommendations": [
     {
       "kind": "novel",
-      "title": "星の王子さま",
-      "author": "サン＝テグジュペリ",
-      "theme_tag": "実在の場所とモデル",
-      "connection": "砂漠に不時着した飛行士と、小さな星からやってきた王子の対話を描いた世界的な名作です。今日のニュースで語られる国際情勢やテクノロジーの喧騒から離れ、人間にとって本当に大切なものや、目に見えない本質的な価値を見つめ直すための、静かで深い時間を与えてくれます。",
-      "hidden_story": "作者のサン＝テグジュペリ自身がパイロットとしてサハラ砂漠に不時着した実際の経験が、この物語の美しい背景として深く生かされています。"
+      "title": "図書館の魔女",
+      "author": "高田大介",
+      "theme_tag": "歴史と制度・言葉の力",
+      "connection": "今日の記事で紹介したAIの高度化や、人類が古代から脈々と積み上げてきた知識・言語の歴史に通じる深い知的好奇心を刺激する圧倒的な大作ファンタジーです。文字や言葉が社会や文明のシステムにいかに決定的な影響を与えてきたかを、緻密な言語学的考証と壮大な世界観を通じて体験させてくれます。",
+      "hidden_story": "著者の高田大介氏は言語学者であり、作中に登場する言語の成り立ちや古代の制度に関する描写には、実際の歴史的言語学の知見が驚くほど緻密に応用されています。"
     },
     {
       "kind": "nonfiction",
-      "title": "科学の発見",
-      "author": "スティーヴン・ワインバーグ",
-      "theme_tag": "科学と文明",
-      "connection": "ノーベル物理学者である著者が、古代の自然哲学から近代科学が確立されるまでのスリリングな歩みをフラットな視点で解き明かす名著です。今日の科学技術やAIの進化の根底にある、人類の知的好奇心の軌跡を深く理解するのに最適な一冊です。",
-      "hidden_story": "科学は最初からスムーズに発展したわけではなく、宗教や当時の世界観との激しい葛藤や偶然の発見の積み重ねによって進んできたことが鮮やかに描かれています。"
+      "title": "測量技師たちの世界",
+      "author": "丹羽洋介",
+      "theme_tag": "歴史と地理・科学技術の裏側",
+      "connection": "豆知識コラムで触れた「地図と地理の歴史」の裏側にある、命がけで大地を測り、正確な地図を作り上げた実在の技術者たちのドラマを描いた一冊です。不確実な世界に対して人間が科学と測定によって秩序を与えようとした知的な格闘の歴史が、現代の私たちの世界の見方を鮮やかにアップデートしてくれます。",
+      "hidden_story": "かつて日本国内の測量においても、過酷な山岳地帯を何ヶ月もかけて踏査し、天体観測と三角測量を組み合わせて一歩一歩正確な座標を導き出した壮絶なドラマがありました。"
     }
   ]
 }
