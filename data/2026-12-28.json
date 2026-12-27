@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T05:05:21.791422+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "total_fetched": 185,
+  "editor_note": "本日は世界の時事、経済、先端テクノロジー、そして知的好奇心を刺激するディスカバリーやカルチャーまで、フラットかつ深く俯瞰できるラインナップでお届けします。",
+  "articles": [
+    {
+      "id": "2026-12-28-01",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": true,
+      "title": "新潟の雪遊び中の3歳児死亡事故、保育施設が保護者会",
+      "summary_points": [
+        "ふたのある側溝で行方不明になっていた3歳児が発見後に死亡が確認された。",
+        "保育施設側は「取り返しつかぬ事故」として緊急の保護者会を開いて経緯を説明。",
+        "冬の雪遊びにおける安全管理の徹底と、除雪後の側溝の危険性について議論が広がる。"
+      ],
+      "why_it_matters": "冬のレジャーや日常の保育における安全管理のあり方に大きな一石を投じる事故であり、行政や施設側による再発防止策の徹底が強く求められています。",
+      "keywords": [
+        "新潟",
+        "事故",
+        "安全管理"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
+          "lang": "ja",
+          "original_title": "新潟で3歳死亡 緊急で保護者会"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDW3D9VVDWUTIL00FM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "新潟の3歳児死亡、保育施設「取り返しつかぬ事故」 緊急で保護者会"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "ふたのある側溝で発見の3歳児が死亡 新潟で雪遊び中に行方不明"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-02",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": true,
+      "title": "イスラエル軍がレバノンでヒズボラ司令官を殺害、緊張が高まる",
+      "summary_points": [
+        "イスラエル軍がレバノン領内でヒズボラの高官を標的とした大規模な攻撃を実行した。",
+        "首都ベイルート近郊での攻撃となり、市民生活や航空便の運行にも大きな混乱が生じている。",
+        "一連の衝突激化を受け、国際社会からさらなるエスカレーションを懸念する声が上がっている。"
+      ],
+      "why_it_matters": "中東地域における力関係と安全保障のバランスを大きく揺るがす重大な軍事衝突であり、今後の国際外交および周辺国の動向に直結する極めて重要なニュースです。",
+      "keywords": [
+        "イスラエル",
+        "ヒズボラ",
+        "中東情勢"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "sources": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Funeral held for Hezbollah commander killed in Israeli strike"
+        },
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Beirut flights to resume after street protests stopped air travel"
+        },
+        {
+          "name": "NPR News (World)",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "lang": "en",
+          "original_title": "Israel kills Hezbollah military chief in major attack in Lebanon"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-03",
+      "category": "ai_gadget",
+      "category_label": "AI・ガジェット",
+      "category_emoji": "🤖",
+      "is_top3": true,
+      "title": "履歴書の1%に「AIだけが読める文字」、全米研究で判明",
+      "summary_points": [
+        "米国の大学研究チームが、AIスクリーニングを突破するための隠し文字の手口を調査した。",
+        "約20万件の調査から、応募書類の100通に1通の割合でAI向けプロンプトインジェクションが確認された。",
+        "採用プロセスの自動化が進む中、AIを欺く新たな不正手法への対策が急務となっている。"
+      ],
+      "why_it_matters": "採用や審査における生成AIの導入が急速に進む一方で、システムの脆弱性を突いた「就活ハック」の現実的な脅威が浮き彫りになっており、AI時代の公平性とセキュリティのあり方を問う事例です。",
+      "keywords": [
+        "AI",
+        "プロンプトインジェクション",
+        "採用"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+          "lang": "ja",
+          "original_title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-04",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "北海道で住宅6棟全焼の火災、新聞販売所から出火か",
+      "summary_points": [
+        "未明の破裂音とともに火が広がり、北海道内で計6棟が全焼する火災が発生した。",
+        "新聞販売所が焼け、現場からは4人の遺体が発見され、住民に大きな衝撃を与えている。",
+        "警察と消防が詳細な出火原因と身元の特定を進め、周辺住民への支援が急がれている。"
+      ],
+      "why_it_matters": "乾燥と寒さが厳しくなる冬季における住宅火災の恐ろしさを示すとともに、地域コミュニティや販売網の安全を守る重要性を改めて認識させる事故です。",
+      "keywords": [
+        "北海道",
+        "火災",
+        "災害"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
+          "lang": "ja",
+          "original_title": "北海道6棟火災 住民「ショック」"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDW3FZWVDWOXIE00LM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "未明の破裂音、住民「次々に燃え広がりショック」 北海道6棟火災"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "北海道の新聞販売所が火災、4人の遺体発見 計6棟が焼ける"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-05",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "日本の出生率目標値、13県が取り下げへ",
+      "summary_points": [
+        "地方自治体が独自に掲げていた出生率の数値目標を見直し、取り下げる動きが広がっている。",
+        "人口減少の現実と数値目標の乖離を受け、実効性のある少子化対策へ舵を切る自治体が増加。",
+        "数字の達成にとらわれず、子育て支援や雇用環境の改善に注力する方針への転換が模索されている。"
+      ],
+      "why_it_matters": "日本全国で深刻化する少子化に対し、行政の目標設定のあり方が「計画の数値化」から「実態に即した支援の充実」へと実質的な転換点にきていることを示しています。",
+      "keywords": [
+        "少子化",
+        "自治体",
+        "出生率"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+          "lang": "ja",
+          "original_title": "出生率の目標値 13県が取り下げ"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-06",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": false,
+      "title": "カメルーンのコンサート会場で群衆雪崩、21人死亡",
+      "summary_points": [
+        "首都ヤウンデのスタジアムで人気ラッパーの公演前に大勢のファンが詰めかけ群衆雪崩が発生した。",
+        "狭い入口に人が殺到して転倒し、少なくとも21人が死亡、30人以上が負傷した。",
+        "大規模イベントにおける入場管理や安全対策の不備が改めて深刻な問題として指摘されている。"
+      ],
+      "why_it_matters": "興行イベントにおける過密と安全管理の不徹底が招いた悲劇であり、世界中の大型スタジアムやコンサートにおける群衆コントロールの重要性を強く喚起しています。",
+      "keywords": [
+        "カメルーン",
+        "群衆雪崩",
+        "事故"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "sources": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
+        },
+        {
+          "name": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "lang": "en",
+          "original_title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-07",
+      "category": "economy",
+      "category_label": "経済・ビジネス",
+      "category_emoji": "💹",
+      "is_top3": false,
+      "title": "盗まれたカードをスマホ決済で悪用、ワンタイムコード詐欺が増加",
+      "summary_points": [
+        "ネット通販の本人確認をすり抜け、スマホのウォレット決済に盗んだカードを登録する手口が拡大。",
+        "ワンタイムコードを巡る巧妙な詐欺や不正利用に関するダークウェブ上の議論が1年で約3倍に急増。",
+        "キャッシュレス決済の利便性の裏で、より高度なセキュリティ対策とユーザーへの注意喚起が求められている。"
+      ],
+      "why_it_matters": "急速に普及するデジタル決済やウォレット機能の隙を突くサイバー犯罪の巧妙化を示しており、金融機関やプラットフォーム事業者だけでなく利用者個人の防衛意識も試されています。",
+      "keywords": [
+        "サイバー犯罪",
+        "クレジットカード",
+        "セキュリティ"
+      ],
+      "image_url": "https://tk.ismcdn.jp/mwimgs/a/e/1200w/img_aefaca4274b5df84590d0758b41e6cbb173035.jpg?nextgen=false",
+      "sources": [
+        {
+          "name": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/968054?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "lang": "ja",
+          "original_title": "盗まれたカードをスマホに登録､狙われるのは｢ワンタイムコード｣…ダークウェブで関連議論が1年で約3倍に | ビジネス | 東洋経済オンライン"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-08",
+      "category": "science",
+      "category_label": "科学・技術",
+      "category_emoji": "🔬",
+      "is_top3": false,
+      "title": "単一タンパク質のブロックでがん免疫が劇的に向上",
+      "summary_points": [
+        "科学者チームが特定の単一タンパク質を阻害することで免疫細胞を再プログラムすることに成功した。",
+        "がん細胞を認識して破壊する免疫の自然な能力が飛躍的に高まり、新しい治療法への道が開けた。",
+        "マウス実験において優れた効果が確認されており、実用化に向けた臨床研究の進展が期待されている。"
+      ],
+      "why_it_matters": "免疫療法の効果を根本から底上げする可能性を秘めた画期的な基礎研究であり、難治性がんに対する次世代の治療戦略に大きな変革をもたらす可能性があります。",
+      "keywords": [
+        "がん治療",
+        "免疫学",
+        "バイオテクノロジー"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+          "lang": "en",
+          "original_title": "Blocking just one protein supercharges the immune system against cancer"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-09",
+      "category": "culture",
+      "category_label": "アート・カルチャー",
+      "category_emoji": "🎨",
+      "is_top3": false,
+      "title": "ガラスブロックが光を通す、ロンドンのヴィクトリアン住宅拡張",
+      "summary_points": [
+        "ロンドンの建築スタジオが伝統的なテラスハウスにガラスブロックのファサードを組み込んだ。",
+        "自然光を巧みに室内に取り込み、プロの料理人である施主のために機能的で遊び心のある空間を実現。",
+        "歴史ある外観の文脈を尊重しながら現代的なデザインと採光を両立させた優れた建築事例。"
+      ],
+      "why_it_matters": "古い都市住宅の構造を現代的にアップデートするリノベーションのデザイン手法として、素材選びと空間構成の美しさが際立つ優れた建築的アプローチです。",
+      "keywords": [
+        "建築",
+        "デザイン",
+        "リノベーション"
+      ],
+      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "sources": [
+        {
+          "name": "Dezeen (Architecture & Design)",
+          "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
+          "lang": "en",
+          "original_title": "Glass bricks filter daylight into London house extension by THISS Studio"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-10",
+      "category": "entertainment",
+      "category_label": "エンタメ",
+      "category_emoji": "🎬",
+      "is_top3": false,
+      "title": "アニメ「鬼滅の刃」遊郭編再放送、ムキムキねずみの登場にファン歓喜",
+      "summary_points": [
+        "「鬼滅の刃」遊郭編の再放送で、木村昴が声を演じる「ムキムキねずみ」の登場が大きな話題となった。",
+        "音柱・宇髄天元の部下としてコミカルかつ愛嬌のある姿が描かれ、SNS上でファンの歓声を集めた。",
+        "シリアスな戦闘シーンの合間に挟まれるキャラクターの人間味や細やかな演出に改めて注目が集まっている。"
+      ],
+      "why_it_matters": "大ヒットアニメ作品における緻密な世界観とユーモアの絶妙なバランスが、放送から時間が経っても色褪せないエンターテインメントとしての魅力を生み出していることを示しています。",
+      "keywords": [
+        "アニメ",
+        "鬼滅の刃",
+        "エンタメ"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/27/106012.html",
+          "lang": "ja",
+          "original_title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-11",
+      "category": "sports",
+      "category_label": "スポーツ",
+      "category_emoji": "🏅",
+      "is_top3": false,
+      "title": "フィギュアスケート全日本選手権、三浦佳生が涙の初優勝",
+      "summary_points": [
+        "フィギュアスケートの全日本選手権男子シングルで、三浦佳生が激戦を制して初の栄冠に輝いた。",
+        "演技終了後には感極まって涙を流し、周囲の支えやコーチへの感謝を語る感動的な場面となった。",
+        "世界選手権代表にも選出され、日本男子シングルの次代を担うエースとしての活躍に期待が高まる。"
+      ],
+      "why_it_matters": "厳しい練習と重圧を乗り越えたアスリートの純粋な歓喜と成長のドラマであり、日本のフィギュアスケート界の厚みと未来を象徴する素晴らしい快挙です。",
+      "keywords": [
+        "フィギュアスケート",
+        "全日本選手権",
+        "スポーツ"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261227/k00/00m/050/274000c",
+          "lang": "ja",
+          "original_title": "リンクサイド:涙の佐藤紀子コーチ 三浦佳生の全日本初V「よくここまで…」"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261227/k00/00m/050/256000c",
+          "lang": "ja",
+          "original_title": "リンクサイド:初Vの三浦佳生「僕ばかり持ち上げられてるけど…」 全日本男子"
+        },
+        {
+          "name": "Yahoo!ニュース（スポーツ）",
+          "url": "https://news.yahoo.co.jp/pickup/6607834?source=rss",
+          "lang": "ja",
+          "original_title": "フィギュア三浦佳生 涙の全日本V"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-12",
+      "category": "discovery",
+      "category_label": "未知の扉",
+      "category_emoji": "🧭",
+      "is_top3": false,
+      "title": "地下水をくみ上げる歴史と仕組み、井戸が支えた人類の営み",
+      "summary_points": [
+        "地面に縦穴を掘り、地下水を汲み上げる井戸は人類の文明を支えてきた重要なインフラである。",
+        "ポンプが普及する以前は、つるべと呼ばれる縄やさおの仕組みを用いて効率的に水を得ていた。",
+        "水脈の科学的な仕組みや、人類がいつから地下水を求めて大地を掘り始めたのかを探る。"
+      ],
+      "why_it_matters": "私たちが何気なく享受してきた水インフラの原点を知ることで、自然環境と人類の知恵がどのように結びついてきたのかという歴史的な深みを感じることができます。",
+      "keywords": [
+        "井戸",
+        "歴史",
+        "インフラ"
+      ],
+      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/wells-eyecatch.jpg",
+      "sources": [
+        {
+          "name": "ナゾロジー",
+          "url": "https://nazology.kusuguru.co.jp/archives/217930",
+          "lang": "ja",
+          "original_title": "井戸の仕組みは？ 掘ると水が出る理由と、つるべの工夫と歴史"
+        }
+      ]
+    }
+  ],
+  "daily_trivia": {
+    "title": "「束になって守り続ける」そうめんの赤い帯に秘められた職人の誇り",
+    "category_tag": "場所と文化の秘密",
+    "hook": "夏や冬に何気なく口にするそうめんですが、あの束を結んでいる「赤い帯」に刻まれた驚きの秘密をご存知でしょうか。",
+    "deep_dive": [
+      "そうめんの束を束ねる紙の帯の色には、実は明確な意味と歴史があります。多くのブランドで使われる赤い帯は、単なるデザインではなく、その製品の等級や製造所を証明する厳格な品質管理の証として機能してきました。昔の職人たちは、気候や湿度が目まぐるしく変わる中で小麦粉の配合や塩加減を調整し、一本の細い麺に全神経を注いでいました。",
+      "さらに驚くべきことに、伝統的な手延べそうめんの製法では、生地を幾度もより合わせて熟成させる工程で職人の手の感覚が何よりもモノを言います。乾燥の度合いを見極めるために木槌で麺を叩いたときの音を聞き分けるなど、機械化が進んだ現代でも人間の五感をフル活用した職人技が継承されています。あの細い一本のなかに、何百年と受け継がれてきた知恵とプライドが凝縮されているのです。",
+      "私たちが普段何気なく手に取る乾麺の一束一束には、日本の気候風土と職人たちの妥協なき手仕事の歴史がしっかりと刻み込まれています。次にそうめんを茹でるときは、その赤い帯の向こう側にある気の遠くなるような職人の営みに思いを馳せてみると、味わいもまた違ったものに感じられるはずです。"
+    ],
+    "conversation_tip": "「そうめんの赤い帯って、ただの飾りじゃなくて職人のプライドが詰まった等級の証なんだって」と話せば、毎日の食卓の会話がちょっと知的に弾みます。",
+    "deep_questions": [
+      {
+        "question": "なぜそうめんは細ければ細いほど高級とされるのですか？",
+        "answer": "細く延ばすためには生地のグルテンの結合を均一に保つ高度な技術が必要であり、細いほど喉越しが滑らかで職人の熟練度が求められるためです。"
+      },
+      {
+        "question": "そうめんに使われる油にはどのような役割があるのですか？",
+        "answer": "生地をより合わせる工程でくっつかないようにするため、また乾燥を防いで保存性を高めるために綿実油やごま油などが使用されています。"
+      }
+    ]
+  },
+  "book_recommendations": [
+    {
+      "kind": "novel",
+      "title": "浅草鬼妻日記",
+      "author": "友アキ",
+      "theme_tag": "歴史と制度",
+      "connection": "現代の東京に息づく下町の文化や古い建造物の歴史的背景をベースに、人間と不可思議な存在が織りなす心温まるドラマを描いた作品です。今日のニュースやコラムにあるような、地域に根ざした営みや伝統の尊さを物語を通じてしみじみと感じることができます。",
+      "hidden_story": "作中に登場する東京の名所や下町の描写は、実際に作者が綿密に歩いてリサーチしたリアルな歴史的空間がモデルになっています。"
+    },
+    {
+      "kind": "nonfiction",
+      "title": "人類の歴史を変えた10の植物",
+      "author": "ビル・ローリー",
+      "theme_tag": "科学と文明",
+      "connection": "小麦や米といった私たちが日常的に口にする植物が、いかにして人類の文明を形作り、歴史の大きなうねりを生み出してきたのかを科学と歴史の両面から解き明かします。そうめんの素材である小麦をはじめとする農作物が持つ壮大な背景を知ることで、日々の食卓の見え方がガラリと変わる一冊です。",
+      "hidden_story": "私たちが何気なく消費している身近な植物が、かつて国家間の戦争や貿易の独占権を巡る激しい争いの火種になっていたという歴史的な事実が描かれています。"
+    }
+  ]
+}
