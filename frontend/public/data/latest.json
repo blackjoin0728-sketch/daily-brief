@@ -1,438 +1,497 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T05:05:21.791422+09:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:15:19.630984+09:00",
   "model": "gemini-3.5-flash-lite",
-  "total_fetched": 185,
-  "editor_note": "本日は世界の時事、経済、先端テクノロジー、そして知的好奇心を刺激するディスカバリーやカルチャーまで、フラットかつ深く俯瞰できるラインナップでお届けします。",
+  "total_fetched": 194,
+  "editor_note": "本日の朝刊では、米軍によるキューバ攻撃とその国際的波紋、および国内の重大な司法・行政の動きをフラットに配置。AIセキュリティや量子物理の最前線、知的好奇心を刺激するディスカバリー枠まで、世界の動きを多角的に俯瞰します。",
   "articles": [
     {
-      "id": "2026-12-28-01",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": true,
-      "title": "新潟の雪遊び中の3歳児死亡事故、保育施設が保護者会",
-      "summary_points": [
-        "ふたのある側溝で行方不明になっていた3歳児が発見後に死亡が確認された。",
-        "保育施設側は「取り返しつかぬ事故」として緊急の保護者会を開いて経緯を説明。",
-        "冬の雪遊びにおける安全管理の徹底と、除雪後の側溝の危険性について議論が広がる。"
-      ],
-      "why_it_matters": "冬のレジャーや日常の保育における安全管理のあり方に大きな一石を投じる事故であり、行政や施設側による再発防止策の徹底が強く求められています。",
-      "keywords": [
-        "新潟",
-        "事故",
-        "安全管理"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6607851?source=rss",
-          "lang": "ja",
-          "original_title": "新潟で3歳死亡 緊急で保護者会"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDW3D9VVDWUTIL00FM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "新潟の3歳児死亡、保育施設「取り返しつかぬ事故」 緊急で保護者会"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDV3GTCVDVUTIL00LM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "ふたのある側溝で発見の3歳児が死亡 新潟で雪遊び中に行方不明"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-02",
+      "id": "2026-12-29-01",
       "category": "world",
       "category_label": "世界時事",
       "category_emoji": "🌍",
       "is_top3": true,
-      "title": "イスラエル軍がレバノンでヒズボラ司令官を殺害、緊張が高まる",
+      "title": "米軍がキューバへ精密攻撃を実施、トランプ氏は「直接の脅威」と正当化",
       "summary_points": [
-        "イスラエル軍がレバノン領内でヒズボラの高官を標的とした大規模な攻撃を実行した。",
-        "首都ベイルート近郊での攻撃となり、市民生活や航空便の運行にも大きな混乱が生じている。",
-        "一連の衝突激化を受け、国際社会からさらなるエスカレーションを懸念する声が上がっている。"
+        "米軍がハバナの港湾部やドローン関連施設に対して軍事攻撃を敢行した。",
+        "トランプ大統領はキューバが米本土への直接的な脅威であったと主張している。",
+        "国連事務総長や周辺国からは国際法違反であるとして強い懸念と批判が相次いだ。"
       ],
-      "why_it_matters": "中東地域における力関係と安全保障のバランスを大きく揺るがす重大な軍事衝突であり、今後の国際外交および周辺国の動向に直結する極めて重要なニュースです。",
+      "why_it_matters": "米国の軍事介入は中南米の地政学的バランスに深刻な衝撃を与えており、国際社会の法秩序や今後の外交関係に計り知れない波紋を広げているため。",
       "keywords": [
-        "イスラエル",
-        "ヒズボラ",
-        "中東情勢"
+        "キューバ",
+        "米軍",
+        "国際法"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+      "image_url": "https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=700&quality=85&auto=format&fit=max&s=a5ad3baeea23888c27c6d2d398d92ae1",
       "sources": [
         {
-          "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Funeral held for Hezbollah commander killed in Israeli strike"
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+          "lang": "ja",
+          "original_title": "米大統領会見 キューバ攻撃正当化"
         },
         {
-          "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Beirut flights to resume after street protests stopped air travel"
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261229/k00/00m/030/003000c",
+          "lang": "ja",
+          "original_title": "キューバ攻撃巡りトランプ氏が会見 「あらゆる面で完全な成功」"
         },
         {
-          "name": "NPR News (World)",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261229/k00/00m/030/001000c",
+          "lang": "ja",
+          "original_title": "キューバ攻撃は「国際法違反」 国連事務総長、米国に対話求める"
+        },
+        {
+          "name": "The Guardian (World)",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
           "lang": "en",
-          "original_title": "Israel kills Hezbollah military chief in major attack in Lebanon"
+          "original_title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes"
+        },
+        {
+          "name": "Yahoo!ニュース（国際）",
+          "url": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+          "lang": "ja",
+          "original_title": "米軍がキューバに精密攻撃を実施"
         }
       ]
     },
     {
-      "id": "2026-12-28-03",
+      "id": "2026-12-29-02",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": true,
+      "title": "植松聖死刑囚らの死刑執行、相模原事件が社会に突きつけた課題と遺族の思い",
+      "summary_points": [
+        "相模原市の障害者施設で19人を殺害した植松聖死刑囚ら2人の死刑が執行された。",
+        "遺族からは「遅すぎた」という声や、大切な家族が戻らない悲しみが吐露された。",
+        "事件が浮き彫りにした「生産性」を重視する風潮に対する深い省察が続けられている。"
+      ],
+      "why_it_matters": "極刑の執行という司法判断とともに、現代社会に根深く残る命の選別意識や差別の問題に対して私たちが向き合い続ける必要があるため。",
+      "keywords": [
+        "死刑執行",
+        "相模原事件",
+        "社会問題"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+          "lang": "ja",
+          "original_title": "植松死刑囚の刑執行 遺族らの願い"
+        },
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+          "lang": "ja",
+          "original_title": "植松聖死刑囚含む2人の死刑執行"
+        },
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+          "lang": "ja",
+          "original_title": "植松聖死刑囚 最期まで持論曲げず"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDX42BCVDXUTIL02FM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "「高い生産性」求める風潮いまも 相模原殺傷事件が突きつけたもの"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDX0HRJVDXUTIL004M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "「美帆は戻ってこない」「遅かった」 植松聖死刑囚の死刑執行に遺族"
+        },
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Japan executes man who stabbed 19 people in a care home"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-03",
       "category": "ai_gadget",
       "category_label": "AI・ガジェット",
       "category_emoji": "🤖",
       "is_top3": true,
-      "title": "履歴書の1%に「AIだけが読める文字」、全米研究で判明",
+      "title": "トランプ米大統領、AIチップの対中輸出制限強化法案への署名を拒否へ",
       "summary_points": [
-        "米国の大学研究チームが、AIスクリーニングを突破するための隠し文字の手口を調査した。",
-        "約20万件の調査から、応募書類の100通に1通の割合でAI向けプロンプトインジェクションが確認された。",
-        "採用プロセスの自動化が進む中、AIを欺く新たな不正手法への対策が急務となっている。"
+        "トランプ大統領は先端AIチップの輸出を厳しく制限する法案に署名しない意向を表明した。",
+        "ただし法案自体は拒否権を発動せず、そのまま成立させる方針をとっている。",
+        "米中間のテクノロジー覇権争いや半導体サプライチェーンに新たな駆け引きを生んでいる。"
       ],
-      "why_it_matters": "採用や審査における生成AIの導入が急速に進む一方で、システムの脆弱性を突いた「就活ハック」の現実的な脅威が浮き彫りになっており、AI時代の公平性とセキュリティのあり方を問う事例です。",
+      "why_it_matters": "AIの進化を左右する半導体輸出規制の枠組みに大統領の政治判断が加わることで、グローバルなテクノロジー産業の戦略が大きな転換点を迎えているため。",
       "keywords": [
-        "AI",
-        "プロンプトインジェクション",
-        "採用"
+        "AIチップ",
+        "輸出制限",
+        "半導体"
       ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "ITmedia AI+",
-          "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-          "lang": "ja",
-          "original_title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-04",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "北海道で住宅6棟全焼の火災、新聞販売所から出火か",
-      "summary_points": [
-        "未明の破裂音とともに火が広がり、北海道内で計6棟が全焼する火災が発生した。",
-        "新聞販売所が焼け、現場からは4人の遺体が発見され、住民に大きな衝撃を与えている。",
-        "警察と消防が詳細な出火原因と身元の特定を進め、周辺住民への支援が急がれている。"
-      ],
-      "why_it_matters": "乾燥と寒さが厳しくなる冬季における住宅火災の恐ろしさを示すとともに、地域コミュニティや販売網の安全を守る重要性を改めて認識させる事故です。",
-      "keywords": [
-        "北海道",
-        "火災",
-        "災害"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6607831?source=rss",
-          "lang": "ja",
-          "original_title": "北海道6棟火災 住民「ショック」"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDW3FZWVDWOXIE00LM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "未明の破裂音、住民「次々に燃え広がりショック」 北海道6棟火災"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDW0J2FVDWUTIL001M.html?ref=rss",
-          "lang": "ja",
-          "original_title": "北海道の新聞販売所が火災、4人の遺体発見 計6棟が焼ける"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-05",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "日本の出生率目標値、13県が取り下げへ",
-      "summary_points": [
-        "地方自治体が独自に掲げていた出生率の数値目標を見直し、取り下げる動きが広がっている。",
-        "人口減少の現実と数値目標の乖離を受け、実効性のある少子化対策へ舵を切る自治体が増加。",
-        "数字の達成にとらわれず、子育て支援や雇用環境の改善に注力する方針への転換が模索されている。"
-      ],
-      "why_it_matters": "日本全国で深刻化する少子化に対し、行政の目標設定のあり方が「計画の数値化」から「実態に即した支援の充実」へと実質的な転換点にきていることを示しています。",
-      "keywords": [
-        "少子化",
-        "自治体",
-        "出生率"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（国内）",
-          "url": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
-          "lang": "ja",
-          "original_title": "出生率の目標値 13県が取り下げ"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-28-06",
-      "category": "world",
-      "category_label": "世界時事",
-      "category_emoji": "🌍",
-      "is_top3": false,
-      "title": "カメルーンのコンサート会場で群衆雪崩、21人死亡",
-      "summary_points": [
-        "首都ヤウンデのスタジアムで人気ラッパーの公演前に大勢のファンが詰めかけ群衆雪崩が発生した。",
-        "狭い入口に人が殺到して転倒し、少なくとも21人が死亡、30人以上が負傷した。",
-        "大規模イベントにおける入場管理や安全対策の不備が改めて深刻な問題として指摘されている。"
-      ],
-      "why_it_matters": "興行イベントにおける過密と安全管理の不徹底が招いた悲劇であり、世界中の大型スタジアムやコンサートにおける群衆コントロールの重要性を強く喚起しています。",
-      "keywords": [
-        "カメルーン",
-        "群衆雪崩",
-        "事故"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
       "sources": [
         {
           "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert"
+          "original_title": "Trump says he will not sign bill that puts tight limits on AI chip exports"
         },
         {
-          "name": "The Guardian (World)",
-          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
           "lang": "en",
-          "original_title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola"
+          "original_title": "Trump refuses to sign tougher AI export control bill — but will let it become law"
         }
       ]
     },
     {
-      "id": "2026-12-28-07",
+      "id": "2026-12-29-04",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "関芳弘文部科学大臣が辞任、後任には高階恵美子氏が就任へ",
+      "summary_points": [
+        "関芳弘文部科学大臣が辞任を表明し、政権運営における大きなトピックとなった。",
+        "野党側からは任命責任を問う厳しい批判の声が相次いで上がっている。",
+        "後任には高階恵美子氏が起用され、今後の国会論戦への影響が注目されている。"
+      ],
+      "why_it_matters": "閣僚の辞任は政権の安定性や通常国会に向けた与野党の勢力図に直結するため、国内政治の動向として見逃せないため。",
+      "keywords": [
+        "文部科学相",
+        "辞任",
+        "内閣"
+      ],
+      "image_url": "https://tk.ismcdn.jp/mwimgs/4/0/1200w/img_40f08f3787113190b132af879db0dfa6557002.jpg?nextgen=false",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+          "lang": "ja",
+          "original_title": "関文科相辞任 後任に高階恵美子氏"
+        },
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
+          "lang": "ja",
+          "original_title": "文科相辞任 野党側から批判の声"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261228/k00/00m/010/296000c",
+          "lang": "ja",
+          "original_title": "「法令違反はない」は本当？ 関芳弘文科相辞任、識者の意見は"
+        },
+        {
+          "name": "東洋経済オンライン",
+          "url": "https://toyokeizai.net/articles/-/968152?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "lang": "ja",
+          "original_title": "〈独自･内幕検証〉高市首相が外した｢参院のドン｣に党幹部が頼ったワケ…関文科相の｢辞任シナリオ｣ | ビジネス | 東洋経済オンライン"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-05",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "能登半島地震から3年、復興への歩みと被災地の現在地を追う",
+      "summary_points": [
+        "輪島朝市跡地に新たな建物が完成し、再建第一号となる住宅に灯りが戻った。",
+        "被災者からは生活の激変を語る声が聞かれ、ドローン等で変化の記録も続けられている。",
+        "復興住宅での新たな暮らしの中で、人々がそれぞれの3年後の目標を模索している。"
+      ],
+      "why_it_matters": "甚大な被害を受けた地域が時間をかけて生活や生業を立て直していく過程は、日本の防災と地域社会の持続可能性を考える上で極めて重要であるため。",
+      "keywords": [
+        "能登半島地震",
+        "復興",
+        "輪島朝市"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDP4197VDPPJLB001M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "輪島朝市跡に住宅のあかり 「全然違った」再建1号の一家が見た光景"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDP43DBVDPPTIL00CM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "無人になった故郷いつ帰れる 毎日通う82歳「一瞬で人生様変わり」"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDP44HWVDPPJLB00BM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "病気の兄と支え合い生きる 復興住宅に住む65歳、3年後の目標は"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDV2DBHVDVPQIP03NM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "「輪島朝市」に新たな建物、津波被害地域もドローンで 能登地震3年"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDX1PKLVDXPJLB001M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "響くつち音、更地の中で 能登の被災地、3年の変化を動画で記録"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-06",
       "category": "economy",
       "category_label": "経済・ビジネス",
       "category_emoji": "💹",
       "is_top3": false,
-      "title": "盗まれたカードをスマホ決済で悪用、ワンタイムコード詐欺が増加",
+      "title": "トヨタと日産がエンジン領域での提携交渉、自動車業界に新たな再編の波",
       "summary_points": [
-        "ネット通販の本人確認をすり抜け、スマホのウォレット決済に盗んだカードを登録する手口が拡大。",
-        "ワンタイムコードを巡る巧妙な詐欺や不正利用に関するダークウェブ上の議論が1年で約3倍に急増。",
-        "キャッシュレス決済の利便性の裏で、より高度なセキュリティ対策とユーザーへの注意喚起が求められている。"
+        "トヨタ自動車と日産自動車の間で、エンジン領域およびHVシステムの供給を軸とした提携交渉が浮上した。",
+        "激化するグローバル競争や環境対応の中で、業界再編に向けた動きが加速している。",
+        "他社も含めた自動車メーカーの戦略的な提携関係の行方に高い関心が集まっている。"
       ],
-      "why_it_matters": "急速に普及するデジタル決済やウォレット機能の隙を突くサイバー犯罪の巧妙化を示しており、金融機関やプラットフォーム事業者だけでなく利用者個人の防衛意識も試されています。",
+      "why_it_matters": "日本の基幹産業である自動車業界において、巨額の開発投資が必要とされる電動化とエンジン技術の共存に向けて構造的な変化が起きているため。",
       "keywords": [
-        "サイバー犯罪",
-        "クレジットカード",
-        "セキュリティ"
+        "トヨタ自動車",
+        "日産自動車",
+        "自動車業界"
       ],
-      "image_url": "https://tk.ismcdn.jp/mwimgs/a/e/1200w/img_aefaca4274b5df84590d0758b41e6cbb173035.jpg?nextgen=false",
+      "image_url": "https://tk.ismcdn.jp/mwimgs/7/b/1200w/img_7baf95668789c39afae8c57181e48dfa163544.jpg?nextgen=false",
       "sources": [
         {
           "name": "東洋経済オンライン",
-          "url": "https://toyokeizai.net/articles/-/968054?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+          "url": "https://toyokeizai.net/articles/-/968697?utm_source=rss&utm_medium=http&utm_campaign=link_back",
           "lang": "ja",
-          "original_title": "盗まれたカードをスマホに登録､狙われるのは｢ワンタイムコード｣…ダークウェブで関連議論が1年で約3倍に | ビジネス | 東洋経済オンライン"
+          "original_title": "｢資本提携は話が飛躍しすぎ｣トヨタと日産\"エンジン提携\"の真相…焦ったホンダが再び鳴らす業界再編の号砲 | ビジネス | 東洋経済オンライン"
         }
       ]
     },
     {
-      "id": "2026-12-28-08",
+      "id": "2026-12-29-07",
       "category": "science",
       "category_label": "科学・技術",
       "category_emoji": "🔬",
       "is_top3": false,
-      "title": "単一タンパク質のブロックでがん免疫が劇的に向上",
+      "title": "わずか1次元で存在する奇妙な量子磁性が発見、物質の新しい状態を解明",
       "summary_points": [
-        "科学者チームが特定の単一タンパク質を阻害することで免疫細胞を再プログラムすることに成功した。",
-        "がん細胞を認識して破壊する免疫の自然な能力が飛躍的に高まり、新しい治療法への道が開けた。",
-        "マウス実験において優れた効果が確認されており、実用化に向けた臨床研究の進展が期待されている。"
+        "科学者らが超 superoxide ナトリウムにおいて、実質的に1次元でのみ機能する量子磁性を発見した。",
+        "極低温に冷却されたこの物質は、これまで知られていない異常な非磁性状態へと移行する。",
+        "ミクロな世界の物理現象に対する理解を深め、新素材の物性研究に大きな手掛かりを与える。"
       ],
-      "why_it_matters": "免疫療法の効果を根本から底上げする可能性を秘めた画期的な基礎研究であり、難治性がんに対する次世代の治療戦略に大きな変革をもたらす可能性があります。",
+      "why_it_matters": "量子力学的な極限状態における物質の振る舞いを解き明かすことは、将来の次世代コンピューティングや物性物理学の基礎を支えるため。",
       "keywords": [
-        "がん治療",
-        "免疫学",
-        "バイオテクノロジー"
+        "量子磁性",
+        "新素材",
+        "物理学"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "ScienceDaily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261222011858.htm",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070414.htm",
           "lang": "en",
-          "original_title": "Blocking just one protein supercharges the immune system against cancer"
+          "original_title": "Scientists discover a strange form of magnetism that exists in just one dimension"
         }
       ]
     },
     {
-      "id": "2026-12-28-09",
+      "id": "2026-12-29-08",
+      "category": "ai_gadget",
+      "category_label": "AI・ガジェット",
+      "category_emoji": "🤖",
+      "is_top3": false,
+      "title": "政府職員向けの「国会答弁作成支援AIアプリ」が2027年1月に本格提供へ",
+      "summary_points": [
+        "官僚の大きな負担となっている答弁作成業務を効率化するため、専用のAIアプリが導入される。",
+        "NTTドコモビジネスなどが開発に携わり、行政現場のデジタル変革を後押しする。",
+        "長時間労働が問題視されてきた官公庁の働き方改革の試金石として注目されている。"
+      ],
+      "why_it_matters": "生成AIの実践的な行政利用が進むことで、公務の効率化や政策立案の質向上にどのような変化をもたらすかを示す先進的な事例となるため。",
+      "keywords": [
+        "生成AI",
+        "国会答弁",
+        "行政改革"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+          "lang": "ja",
+          "original_title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-09",
       "category": "culture",
       "category_label": "アート・カルチャー",
       "category_emoji": "🎨",
       "is_top3": false,
-      "title": "ガラスブロックが光を通す、ロンドンのヴィクトリアン住宅拡張",
+      "title": "フィンランドデザインの不変性、テキスタイルや建築に見る美意識の源流",
       "summary_points": [
-        "ロンドンの建築スタジオが伝統的なテラスハウスにガラスブロックのファサードを組み込んだ。",
-        "自然光を巧みに室内に取り込み、プロの料理人である施主のために機能的で遊び心のある空間を実現。",
-        "歴史ある外観の文脈を尊重しながら現代的なデザインと採光を両立させた優れた建築事例。"
+        "北欧フィンランドのデザインが時代を超えて愛され続ける理由に迫る特集が注目を集めている。",
+        "自然の造形や雪の起伏などから着想を得た独創的なジュエリーや建築のデザインが紹介された。",
+        "機能性と美しさを高次元で融合させるクラフトマンシップの現在地が明らかにされている。"
       ],
-      "why_it_matters": "古い都市住宅の構造を現代的にアップデートするリノベーションのデザイン手法として、素材選びと空間構成の美しさが際立つ優れた建築的アプローチです。",
+      "why_it_matters": "消費社会の中で消耗しない、永続的な価値を持つデザインのあり方や哲学は、現代のクリエイティブや建築の領域に深い示唆を与えるため。",
       "keywords": [
+        "フィンランドデザイン",
         "建築",
-        "デザイン",
-        "リノベーション"
+        "クラフトマンシップ"
       ],
-      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/crooks-kitchen-thiss-studio-extension-east-london-sq_dezeen_2364_col_1-1024x1024.jpg",
+      "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/IMG_2340.jpg",
       "sources": [
         {
-          "name": "Dezeen (Architecture & Design)",
-          "url": "https://www.dezeen.com/2026/12/27/crooks-kitchen-thiss-studio/",
-          "lang": "en",
-          "original_title": "Glass bricks filter daylight into London house extension by THISS Studio"
+          "name": "AXIS Web",
+          "url": "https://www.axismag.jp/posts/2026/12/735789.html",
+          "lang": "ja",
+          "original_title": "フィンランドのデザインは、なぜ古びないのか ――テキスタイル、ジュエリー、建築の「いま」を訪ねて"
         }
       ]
     },
     {
-      "id": "2026-12-28-10",
+      "id": "2026-12-29-10",
       "category": "entertainment",
       "category_label": "エンタメ",
       "category_emoji": "🎬",
       "is_top3": false,
-      "title": "アニメ「鬼滅の刃」遊郭編再放送、ムキムキねずみの登場にファン歓喜",
+      "title": "『GRIDMAN』の新作アニメ制作決定、雨宮哲監督らによる新プロジェクト始動",
       "summary_points": [
-        "「鬼滅の刃」遊郭編の再放送で、木村昴が声を演じる「ムキムキねずみ」の登場が大きな話題となった。",
-        "音柱・宇髄天元の部下としてコミカルかつ愛嬌のある姿が描かれ、SNS上でファンの歓声を集めた。",
-        "シリアスな戦闘シーンの合間に挟まれるキャラクターの人間味や細やかな演出に改めて注目が集まっている。"
+        "人気アニメシリーズの新たな展開となる「NEXT GRIDMAN PROJECT」の制作が発表された。",
+        "雨宮哲監督も視聴者としての期待を語り、ファンクションへの大きな喜びが広がっている。",
+        "特撮とアニメを融合させた独自の世界観が、再び新たな作品として描かれることへの期待が高い。"
       ],
-      "why_it_matters": "大ヒットアニメ作品における緻密な世界観とユーモアの絶妙なバランスが、放送から時間が経っても色褪せないエンターテインメントとしての魅力を生み出していることを示しています。",
+      "why_it_matters": "良質なアニメーション作品の動向は、国内外のエンターテインメント業界やポップカルチャーのトレンドにおいて大きなエネルギーを持つため。",
       "keywords": [
+        "GRIDMAN",
         "アニメ",
-        "鬼滅の刃",
-        "エンタメ"
+        "新作"
       ],
       "image_url": "",
       "sources": [
         {
-          "name": "アニメ！アニメ！",
-          "url": "https://animeanime.jp/article/2026/12/27/106012.html",
+          "name": "Yahoo!ニュース（エンタメ）",
+          "url": "https://news.yahoo.co.jp/pickup/6607973?source=rss",
           "lang": "ja",
-          "original_title": "ムキムキッ！「鬼滅の刃」ムキムキねずみ（CV.木村昴）の登場にファン歓喜☆「ホント贅沢」「大好きw」音柱・宇髄天元の言葉に「一番人間臭くて好き」「部下に優しい」…遊郭編 再放送第四話【ネタバレあり反応まとめ】"
+          "original_title": "グリッドマン 新作アニメ制作決定"
+        },
+        {
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/28/106044.html",
+          "lang": "ja",
+          "original_title": "グリッドマンの新企画「NEXT GRIDMAN PROJECT」制作決定！ 雨宮哲監督の応援コメントも「視聴者としてグリッドマンが楽しみ」"
         }
       ]
     },
     {
-      "id": "2026-12-28-11",
+      "id": "2026-12-29-11",
       "category": "sports",
       "category_label": "スポーツ",
       "category_emoji": "🏅",
       "is_top3": false,
-      "title": "フィギュアスケート全日本選手権、三浦佳生が涙の初優勝",
+      "title": "南アフリカ戦で奮闘するイングランド、デービッド・ベディングハムの圧巻のプレー",
       "summary_points": [
-        "フィギュアスケートの全日本選手権男子シングルで、三浦佳生が激戦を制して初の栄冠に輝いた。",
-        "演技終了後には感極まって涙を流し、周囲の支えやコーチへの感謝を語る感動的な場面となった。",
-        "世界選手権代表にも選出され、日本男子シングルの次代を担うエースとしての活躍に期待が高まる。"
+        "テストマッチの舞台で南アフリカのデービッド・ベディングハム選手が印象的な182得点を記録した。",
+        "苦戦を強いられたイングランド代表は、歴史的な勝利に向けて厳しい逆境からの巻き返しを迫られている。",
+        "競技の奥深い戦術と選手の卓越した個人技がファンの熱い視線を集めている。"
       ],
-      "why_it_matters": "厳しい練習と重圧を乗り越えたアスリートの純粋な歓喜と成長のドラマであり、日本のフィギュアスケート界の厚みと未来を象徴する素晴らしい快挙です。",
+      "why_it_matters": "国際的な舞台での真摯な競技の積み重ねは、スポーツが持つ純粋なドラマと戦術的進化を伝える貴重な機会であるため。",
       "keywords": [
-        "フィギュアスケート",
-        "全日本選手権",
-        "スポーツ"
+        "テストマッチ",
+        "クリケット",
+        "国際スポーツ"
       ],
-      "image_url": "",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c008/live/620ef460-02da-11f2-84ce-9bba6ea5f2eb.jpg",
       "sources": [
         {
-          "name": "毎日新聞（速報）",
-          "url": "https://mainichi.jp/articles/20261227/k00/00m/050/274000c",
-          "lang": "ja",
-          "original_title": "リンクサイド:涙の佐藤紀子コーチ 三浦佳生の全日本初V「よくここまで…」"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Stokesian Sonny shows he can handle the heat"
         },
         {
-          "name": "毎日新聞（速報）",
-          "url": "https://mainichi.jp/articles/20261227/k00/00m/050/256000c",
-          "lang": "ja",
-          "original_title": "リンクサイド:初Vの三浦佳生「僕ばかり持ち上げられてるけど…」 全日本男子"
-        },
-        {
-          "name": "Yahoo!ニュース（スポーツ）",
-          "url": "https://news.yahoo.co.jp/pickup/6607834?source=rss",
-          "lang": "ja",
-          "original_title": "フィギュア三浦佳生 涙の全日本V"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Brilliant Bedingham leaves England needing history"
         }
       ]
     },
     {
-      "id": "2026-12-28-12",
+      "id": "2026-12-29-12",
       "category": "discovery",
       "category_label": "未知の扉",
       "category_emoji": "🧭",
       "is_top3": false,
-      "title": "地下水をくみ上げる歴史と仕組み、井戸が支えた人類の営み",
+      "title": "数字や文字に色が鮮やかに見える「共感覚」、その実在を証明するテストの手法",
       "summary_points": [
-        "地面に縦穴を掘り、地下水を汲み上げる井戸は人類の文明を支えてきた重要なインフラである。",
-        "ポンプが普及する以前は、つるべと呼ばれる縄やさおの仕組みを用いて効率的に水を得ていた。",
-        "水脈の科学的な仕組みや、人類がいつから地下水を求めて大地を掘り始めたのかを探る。"
+        "黒い数字に対して特定の色彩を感じ取る「共感覚」のメカニズムと検証テストに光が当てられている。",
+        "本人の主観的な思い込みではなく、客観的な認知の特性として見分ける方法が研究されてきた。",
+        "人間の脳が持つ多様な知覚の仕組みや意識の境界についての興味深い知見を提供している。"
       ],
-      "why_it_matters": "私たちが何気なく享受してきた水インフラの原点を知ることで、自然環境と人類の知恵がどのように結びついてきたのかという歴史的な深みを感じることができます。",
+      "why_it_matters": "私たちが当たり前だと思っている世界の知覚方法が、人によって全く異なる可能性を示す科学的アプローチであり、人間の認知への理解を広げるため。",
       "keywords": [
-        "井戸",
-        "歴史",
-        "インフラ"
+        "共感覚",
+        "認知科学",
+        "脳科学"
       ],
-      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/wells-eyecatch.jpg",
+      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/synesthesia-eyecatch-1.jpg",
       "sources": [
         {
           "name": "ナゾロジー",
-          "url": "https://nazology.kusuguru.co.jp/archives/217930",
+          "url": "https://nazology.kusuguru.co.jp/archives/216830",
           "lang": "ja",
-          "original_title": "井戸の仕組みは？ 掘ると水が出る理由と、つるべの工夫と歴史"
+          "original_title": "共感覚は思い込み？ 数字に色が見える人を見分けたテストと、「ひとみ」に出た手がかり"
         }
       ]
     }
   ],
   "daily_trivia": {
-    "title": "「束になって守り続ける」そうめんの赤い帯に秘められた職人の誇り",
-    "category_tag": "場所と文化の秘密",
-    "hook": "夏や冬に何気なく口にするそうめんですが、あの束を結んでいる「赤い帯」に刻まれた驚きの秘密をご存知でしょうか。",
+    "title": "灌漑がもたらした文明の繁栄と、畑に塩がたまる意外な歴史の罠",
+    "category_tag": "歴史と制度の裏話",
+    "hook": "人類は8000年以上前から川から水を引いて作物を育ててきましたが、その「潤い」こそがかつての巨大文明を滅ぼした原因だったとしたら驚きでしょうか。",
     "deep_dive": [
-      "そうめんの束を束ねる紙の帯の色には、実は明確な意味と歴史があります。多くのブランドで使われる赤い帯は、単なるデザインではなく、その製品の等級や製造所を証明する厳格な品質管理の証として機能してきました。昔の職人たちは、気候や湿度が目まぐるしく変わる中で小麦粉の配合や塩加減を調整し、一本の細い麺に全神経を注いでいました。",
-      "さらに驚くべきことに、伝統的な手延べそうめんの製法では、生地を幾度もより合わせて熟成させる工程で職人の手の感覚が何よりもモノを言います。乾燥の度合いを見極めるために木槌で麺を叩いたときの音を聞き分けるなど、機械化が進んだ現代でも人間の五感をフル活用した職人技が継承されています。あの細い一本のなかに、何百年と受け継がれてきた知恵とプライドが凝縮されているのです。",
-      "私たちが普段何気なく手に取る乾麺の一束一束には、日本の気候風土と職人たちの妥協なき手仕事の歴史がしっかりと刻み込まれています。次にそうめんを茹でるときは、その赤い帯の向こう側にある気の遠くなるような職人の営みに思いを馳せてみると、味わいもまた違ったものに感じられるはずです。"
+      "メソポタミアなどの古代文明では、乾燥した大地に大河から水を引く灌漑農業によって爆発的な食糧増産に成功し、都市国家が生まれました。しかし、人工的に撒かれた水は太陽熱で蒸発する際、水に含まれていた微量の塩分を地表に残しました。数千年という長い年月をかけてこの塩分が蓄積し、やがて作物が全く育たない「不毛の塩の大地」へと変貌させてしまったのです。",
+      "この塩害によって古代シュメール文明の農業基盤は崩壊し、主食もそれまで育てやすかった小麦から耐塩性の高い大麦へとシフトせざるを得なくなりました。人間が自然をコントロールしようとして作り出した技術が、かえって文明そのものの寿命を縮めるという歴史の皮肉は、現代の持続可能な農業や環境問題にもそのまま通じる深い教訓を含んでいます。"
     ],
-    "conversation_tip": "「そうめんの赤い帯って、ただの飾りじゃなくて職人のプライドが詰まった等級の証なんだって」と話せば、毎日の食卓の会話がちょっと知的に弾みます。",
+    "conversation_tip": "「お水をあげるだけの農業が、実は何千年も前から土を塩漬けにして文明を滅ぼしてきたんだよね」と話すと、一歩引いた歴史の視点に驚かれます。",
     "deep_questions": [
       {
-        "question": "なぜそうめんは細ければ細いほど高級とされるのですか？",
-        "answer": "細く延ばすためには生地のグルテンの結合を均一に保つ高度な技術が必要であり、細いほど喉越しが滑らかで職人の熟練度が求められるためです。"
+        "question": "なぜ水を与えるだけで畑に塩がたまってしまうのですか？",
+        "answer": "川や地下水には目に見えないほどのわずかな塩分が含まれています。雨が少ない地域でその水を撒くと、水分だけが蒸発して塩分が土壌の表面に残り、年月とともに濃度が上がってしまうためです。"
       },
       {
-        "question": "そうめんに使われる油にはどのような役割があるのですか？",
-        "answer": "生地をより合わせる工程でくっつかないようにするため、また乾燥を防いで保存性を高めるために綿実油やごま油などが使用されています。"
+        "question": "古代の人々は塩害に気づいていたのでしょうか？",
+        "answer": "収穫量が急激に落ちることで異変には気づいていましたが、原因を塩分の蓄積ではなく神の怒りと捉えることが多く、根本的な解決は困難でした。"
       }
     ]
   },
   "book_recommendations": [
     {
       "kind": "novel",
-      "title": "浅草鬼妻日記",
-      "author": "友アキ",
-      "theme_tag": "歴史と制度",
-      "connection": "現代の東京に息づく下町の文化や古い建造物の歴史的背景をベースに、人間と不可思議な存在が織りなす心温まるドラマを描いた作品です。今日のニュースやコラムにあるような、地域に根ざした営みや伝統の尊さを物語を通じてしみじみと感じることができます。",
-      "hidden_story": "作中に登場する東京の名所や下町の描写は、実際に作者が綿密に歩いてリサーチしたリアルな歴史的空間がモデルになっています。"
+      "title": "塩の街",
+      "author": "有川浩",
+      "theme_tag": "環境の変化と人間ドラマ",
+      "connection": "豆知識で取り上げた「塩害」や環境の激変というテーマに緩やかに共鳴する、日常が突如として別のものに変貌していく世界を描いた名作です。極限状態の中で人々がどのように絆を保ち、社会の仕組みに向き合うのかを描いた知的なエンターテインメントとして深く心に響きます。",
+      "hidden_story": "著者のデビュー作であり、自衛隊や社会制度のリアリティを描く緻密な筆致が、のちの多くのヒット作の原点となったことで知られています。"
     },
     {
       "kind": "nonfiction",
-      "title": "人類の歴史を変えた10の植物",
-      "author": "ビル・ローリー",
-      "theme_tag": "科学と文明",
-      "connection": "小麦や米といった私たちが日常的に口にする植物が、いかにして人類の文明を形作り、歴史の大きなうねりを生み出してきたのかを科学と歴史の両面から解き明かします。そうめんの素材である小麦をはじめとする農作物が持つ壮大な背景を知ることで、日々の食卓の見え方がガラリと変わる一冊です。",
-      "hidden_story": "私たちが何気なく消費している身近な植物が、かつて国家間の戦争や貿易の独占権を巡る激しい争いの火種になっていたという歴史的な事実が描かれています。"
+      "title": "文明の崩壊",
+      "author": "ジャレド・ダイアモンド",
+      "theme_tag": "歴史と環境の教訓",
+      "connection": "灌漑農業による塩害や環境破壊がいかにして過去の偉大な社会を滅ぼしてきたかを、科学的かつ歴史的な視点から徹底的に解き明かした教養の金字塔です。今日のニュースにおける気候変動や持続可能性の課題を考える上で、過去の歴史が私たちに語りかける警鐘を深く理解することができます。",
+      "hidden_story": "著者は単なる環境論だけでなく、その社会が持つ政治体制や文化的な価値観がいかに環境問題への対処を左右したかを多角的に分析しています。"
     }
   ]
 }
