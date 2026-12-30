@@ -1,75 +1,75 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T09:39:18.059091+09:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T08:11:10.980163+09:00",
   "model": "gemini-3.5-flash-lite",
-  "total_fetched": 202,
-  "editor_note": "米国のキューバ攻撃をめぐる安保理の紛糾や、Googleの主力AIコード流出など国際秩序と技術の安全保障を揺るがすニュースが続きます。静かな年末のひとときに、世界の大きな動きと深い知的好奇心をフラットにお届けします。",
+  "total_fetched": 204,
+  "editor_note": "本日は2026年12月31日の大晦日。米国のキューバ軍事作戦をめぐる国際緊張や、AIモデルのコード流出事件など緊迫するニュースの一方、日常の知的好奇心を刺激する科学・歴史・カルチャーの深い話題をお届けします。",
   "articles": [
     {
-      "id": "2026-12-30-01",
+      "id": "2026-12-31-01",
       "category": "world",
       "category_label": "世界時事",
       "category_emoji": "🌍",
       "is_top3": true,
-      "title": "米国のキューバ軍事攻撃に安保理で批判集中、孤立深める",
+      "title": "米軍のキューバ攻撃で国際社会に波紋、国連安保理で米国の孤立深まる",
       "summary_points": [
-        "国連安保理の緊急会合で、米国のキューバに対する軍事攻撃に対し国際法違反との批判が相次いだ。",
-        "国連事務総長や欧州の同盟国も懸念を表明し、米国は外交的に孤立した状態となっている。",
-        "米側は米国の本土防衛のための脅威除去と主張しているが、国際社会の反発は収まっていない。"
+        "米軍がハバナの造船所などに対して攻撃を実施し、キューバ側は反発している",
+        "国連安保理ではキューバ攻撃を巡り、米国が孤立する展開となっている",
+        "トランプ政権側はドローン能力などを理由に挙げるが、専門家や各国からは疑問の声が相次ぐ"
       ],
-      "why_it_matters": "米政権によるキューバへの突然の軍事攻撃は、中南米の緊張を高めるだけでなく、国際法秩序や主要国間の信頼関係に深刻な亀裂を生じさせています。今後の外交的報復やエネルギー輸送ルートへの影響も懸念されます。",
+      "why_it_matters": "米国のラテンアメリカ政策の急転換は、冷戦期を思わせる軍事的緊張を呼び起こしています。国際秩序や地政学的リスクに大きな影響を与える最重要の国際トピックです。",
       "keywords": [
         "キューバ",
-        "国連安保理",
-        "国際法違反"
+        "米国",
+        "地政学"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
       "sources": [
         {
           "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting"
+          "original_title": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
         },
         {
           "name": "The Guardian (World)",
-          "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
           "lang": "en",
-          "original_title": "US isolated as UN security council members condemn attack on Cuba"
+          "original_title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes"
         },
         {
-          "name": "NPR News (World)",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-          "lang": "en",
-          "original_title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
+          "name": "Yahoo!ニュース（国際）",
+          "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+          "lang": "ja",
+          "original_title": "安保理で米孤立 キューバ攻撃巡り"
         }
       ]
     },
     {
-      "id": "2026-12-30-02",
+      "id": "2026-12-31-02",
       "category": "ai_gadget",
       "category_label": "AI・ガジェット",
       "category_emoji": "🤖",
       "is_top3": true,
-      "title": "Google、主力AIモデル「Gemini 4」のコード流出を発表",
+      "title": "グーグルの主力AI「Gemini 4」コード流出、クラウド環境への不正侵入で",
       "summary_points": [
-        "米Googleは、サイバー攻撃により「Gemini 4 Hydrogen」などのコードが流出したと公表した。",
-        "従業員の認証情報の脆弱性を悪用され、独立したクラウドテスト環境に不正侵入されたという。",
-        "モデルの重みの有無や顧客データへの影響は不明だが、セキュリティ管理の脆弱さに波紋が広がっている。"
+        "グーグルは主力AIモデルのコードが外部に流出したことを明らかにした",
+        "従業員の認証情報の脆弱性を突かれ、独立したクラウドテスト環境に侵入された",
+        "顧客データ等への影響はないとされるが、FBIも関与して調査が進められている"
       ],
-      "why_it_matters": "最先端の生成AIを開発するビッグテックの内部コード流出は、AIの安全保障や企業秘密の保護において極めて重大なインシデントです。開発競争の裏で高まるサイバーリスクの現実を浮き彫りにしています。",
+      "why_it_matters": "最先端AIの開発コード流出は、セキュリティ上の重大なインシデントです。AI開発競争の裏にある脆弱性とサイバー防御の重要性を改めて浮き彫りにしています。",
       "keywords": [
         "Gemini 4",
-        "Google",
-        "サイバー攻撃"
+        "サイバーセキュリティ",
+        "Google"
       ],
-      "image_url": "",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
       "sources": [
         {
-          "name": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
           "lang": "en",
-          "original_title": "Google says attacker stole code of Gemini AI models in cyber breach"
+          "original_title": "Google’s Gemini AI code breach is being investigated by the FBI"
         },
         {
           "name": "ITmedia AI+",
@@ -86,335 +86,383 @@
       ]
     },
     {
-      "id": "2026-12-30-03",
+      "id": "2026-12-31-03",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": true,
+      "title": "ウクライナとロシアの間で48時間の短期間停戦が再び発効、年末の緊迫続く",
+      "summary_points": [
+        "新年を迎えるにあたり、ウクライナとロシアの間で48時間の停戦合意が発効した",
+        "発効直前まで双方による激しい攻撃が続いており、依然として予断を許さない状況",
+        "ロシア側はウクライナ4州制圧の基本方針を崩しておらず、和平への道のりは遠い"
+      ],
+      "why_it_matters": "年末年始の束の間の停戦合意ですが、根本的な和平交渉の糸口は見出せていません。長期化する紛争の現状と欧州情勢の行方を左右する重要な局面です。",
+      "keywords": [
+        "ウクライナ",
+        "ロシア",
+        "停戦"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "sources": [
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261231/k00/00m/030/002000c",
+          "lang": "ja",
+          "original_title": "年末年始の停戦始まる ロシア、ウクライナ4州制圧の方針変えず"
+        },
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-04",
       "category": "japan",
       "category_label": "日本時事",
       "category_emoji": "🇯🇵",
-      "is_top3": true,
-      "title": "物価高の冬、若者も頼る炊き出しに広がる深刻な生活困窮",
+      "is_top3": false,
+      "title": "能登半島地震から続く課題、被災地での子育て世代流出や復興の現状",
       "summary_points": [
-        "長引く物価高と経済的負担により、従来の高齢者層に加え若い世代の生活困窮が表面化している。",
-        "各地の炊き出しや支援現場には、支援を求める若者の姿が目立つようになり、支援者が警鐘を鳴らしている。",
-        "社会的な安全網のほころびが指摘される中、きめ細やかなセーフティネットの構築が急務となっている。"
+        "能登半島地震の被災地では教育や医療、遊び場の不足により子育て世代の流出が続く",
+        "原発30km圏内では全半壊家屋が多数残るなど、厳しい生活環境が伝えられている",
+        "過疎化とインフラ急変に直面する地方の交通網や生活維持のあり方が問われている"
       ],
-      "why_it_matters": "日本国内における構造的な物価高と賃金上昇の乖離は、若年層の生活基盤を直撃しています。社会の持続可能性を考える上で、見過ごせない国内経済のひずみを映し出す重要なニュースです。",
+      "why_it_matters": "震災から時間が経つなか、インフラの維持や人口流出といった日本の地方が抱える構造的課題が、能登の地でより深刻な形で表面化しています。",
+      "keywords": [
+        "能登半島地震",
+        "地方創生",
+        "復興"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（国内）",
+          "url": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
+          "lang": "ja",
+          "original_title": "原発30km圏の全半壊1.4万件 能登"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261229/k00/00m/040/068000c",
+          "lang": "ja",
+          "original_title": "教育、医療、遊び場の不足… 能登から子育て世代が流出する背景"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-05",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "年末年始の生活実態と物価高の波、全国で分かれる消費者の選択",
+      "summary_points": [
+        "物価高騰が続く年の瀬、全国の消費者は買うものと見送るものの取捨選択を迫られている",
+        "秋葉原の名物ミルクスタンドなど、長年親しまれてきた昭和からの店舗が営業終了を迎える",
+        "交通網の維持やバス便の減便など、日常生活の足を守るための模索が各地で続く"
+      ],
+      "why_it_matters": "日々のインフレが私たちのライフスタイルや身近なインフラにどのような影を落としているか、日本国内の生活実感を示す重要な定点観測です。",
       "keywords": [
         "物価高",
-        "炊き出し",
-        "生活困窮"
+        "生活実感",
+        "インフラ"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDY3DB1VDYPIHB00DM.html?ref=rss",
+          "url": "http://www.asahi.com/articles/ASVDY32NMVDYUQIP00BM.html?ref=rss",
           "lang": "ja",
-          "original_title": "物価高の冬、炊き出しに若者も 支援者「生活に困っていたら来て」"
+          "original_title": "物価高の年の瀬に買うもの、見送るもの 全国で聞いた譲れない一品"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDT0V0PVDTPTIL015M.html?ref=rss",
+          "lang": "ja",
+          "original_title": "ニュータウンでバスの本数3割減 急変する状況「オセロの白が黒に」"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDY245QVDYUTFL00CM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "秋葉原駅の名物ミルクスタンド営業終了 社長が事前告知しなかった訳"
         }
       ]
     },
     {
-      "id": "2026-12-30-04",
+      "id": "2026-12-31-06",
       "category": "japan",
       "category_label": "日本時事",
       "category_emoji": "🇯🇵",
       "is_top3": false,
-      "title": "能登半島地震のビル倒壊、原因究明を求める声と復興の課題",
+      "title": "大みそかの風物詩と年末年始の特番事情、多様化するメディアの構図",
       "summary_points": [
-        "能登半島地震におけるビル倒壊を巡り、住民や専門家から詳細な原因究明を求める声が上がっている。",
-        "耐震性の課題や建物の構造的特徴に関する検証が進められており、今後の防災体制への反映が期待される。",
-        "被災地の復興プロセスにおいて、安全確保と生活再建の両立に向けた議論が続けられている。"
+        "『孤独のグルメ』が年末の風物詩として定着した背景には、視聴者の共感を呼ぶ理由がある",
+        "元日にクイズ特番が複数組まれるなど、テレビ各局の編成や企画に変化が見られる",
+        "伝統的な年末年始の過ごし方が多様化する現代におけるメディアの役割が注目される"
       ],
-      "why_it_matters": "大地震による構造物の倒壊原因を徹底的に分析することは、今後の日本全国の防災・建築基準の強化において極めて重要な知見となります。被災地の教訓を未来へどう生かすかが問われています。",
+      "why_it_matters": "私たちが年末年始にどのようなコンテンツを求めているか、時代の空気感やエンターテインメントの受け止め方の変化を映し出しています。",
       "keywords": [
-        "能登地震",
-        "ビル倒壊",
-        "原因究明"
+        "メディア",
+        "年末年始",
+        "カルチャー"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6608124?source=rss",
+          "url": "https://news.yahoo.co.jp/pickup/6608255?source=rss",
           "lang": "ja",
-          "original_title": "能登地震でビル倒壊 望む原因究明"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-05",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "検察トップが打ち出した異例の人事、信頼回復への試行錯誤",
-      "summary_points": [
-        "検察組織のトップが人心一新を掲げて異例の人事を断行し、組織内の意識改革を図っている。",
-        "相次ぐ不祥事や過去の捜査への批判を踏まえ、特捜部をはじめとする現場の士気や改革の行方に注目が集まる。",
-        "組織の全能感や硬直した体質をいかに脱却するかが、司法の信頼回復に向けた大きな焦点となっている。"
-      ],
-      "why_it_matters": "司法の公正性と信頼は民主主義の根幹です。検察組織が自浄作用を発揮できるかどうかの試金石であり、組織統治のあり方について深い示唆を与えています。",
-      "keywords": [
-        "検察人事",
-        "組織改革",
-        "司法信頼"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDX215SVDXUTIL01FM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "逆風の検察トップが打ち出した異例人事 「人心一新」に特捜検事は…"
+          "original_title": "孤独のグルメ なぜ年越し風物詩に"
         },
         {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDX2GLNVDXUTIL01HM.html?ref=rss",
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6608250?source=rss",
           "lang": "ja",
-          "original_title": "検察に巣くう「全能感という病理」 失望抱く村木厚子氏、改革道半ば"
+          "original_title": "異例 なぜ元日にクイズ特番4つ"
         }
       ]
     },
     {
-      "id": "2026-12-30-06",
-      "category": "world",
-      "category_label": "世界時事",
-      "category_emoji": "🌍",
-      "is_top3": false,
-      "title": "セルビアの学生主導運動、大統領選で圧勝を宣言",
-      "summary_points": [
-        "セルビアの大統領選挙において、学生主導の政治運動から出馬した候補者が得票率83.7%で勝利を宣言した。",
-        "長年の政治体制に対する若者層の不満が結集し、既存の政治構造に大きな変化をもたらす可能性が高まっている。",
-        "欧州のバルカン半島地域における民主化の新たなうねりとして、国際的な注目を集めている。"
-      ],
-      "why_it_matters": "若者や学生が主体となった政治変革は、欧州の地政学バランスや民主主義のダイナミクスに大きな影響を与えます。既存のポピュリズムや権威主義に対する新しい市民参加の形を示しています。",
-      "keywords": [
-        "セルビア",
-        "大統領選",
-        "学生運動"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-      "sources": [
-        {
-          "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Serbia's student-led movement declares victory in presidential election"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-07",
+      "id": "2026-12-31-07",
       "category": "economy",
       "category_label": "経済・ビジネス",
       "category_emoji": "💹",
       "is_top3": false,
-      "title": "ワタミへのTOBが成立、外食大手の上場廃止と再編の波",
+      "title": "2026年株式市場は終値6万1060円で締めくくり、年間1万円超の上昇",
       "summary_points": [
-        "ワタミに対する株式公開買付（TOB）が成立し、同社は上場廃止となる見通しであることが明らかになった。",
-        "コロナ禍以降の外食産業は大きな経営環境の変化に直面しており、構造改革やM&Aを通じた生き残りが加速している。",
-        "非上場化により、中長期的な視点での事業再構築やブランド再編に注力するとみられている。"
+        "今年の株式市場は力強い上昇を見せ、年末終値は6万1060円を記録した",
+        "年間を通して1万円を超える大幅な上昇となり、経済動向に大きな足跡を残した",
+        "金利動向や金融政策の先行きについては、市場参加者の間で様々な見方が交錯している"
       ],
-      "why_it_matters": "日本の外食産業における老舗企業の非上場化は、激変する市場環境とコスト高の中でのビジネスモデル転換の難しさと、生き残りをかけた再編劇の象徴的な出来事です。",
+      "why_it_matters": "異例とも言える株価の上昇を見せた2026年市場の総括であり、来期の金融政策や日本経済の持続性を占う上で欠かせない経済トピックです。",
       "keywords": [
-        "ワタミ",
-        "TOB",
-        "上場廃止"
+        "株式市場",
+        "日経平均",
+        "金融政策"
       ],
       "image_url": "",
       "sources": [
         {
           "name": "Yahoo!ニュース（経済）",
-          "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+          "url": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
           "lang": "ja",
-          "original_title": "ワタミへのTOBが成立 上場廃止へ"
+          "original_title": "年末終値6万1060円 年1万円超上昇"
+        },
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+          "lang": "en",
+          "original_title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
+        },
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+          "lang": "en",
+          "original_title": "Prediction market traders are split on rate outlook for 2027"
         }
       ]
     },
     {
-      "id": "2026-12-30-08",
+      "id": "2026-12-31-08",
       "category": "science",
       "category_label": "科学・技術",
       "category_emoji": "🔬",
       "is_top3": false,
-      "title": "充電するほど速くなる「量子バッテリー」から電流の取り出しに成功",
+      "title": "新年の抱負は本当に達成できる？科学的調査が明かす意外な事実",
       "summary_points": [
-        "オーストラリアの研究チームが、サイズを大きくするほど充電が高速化する「量子バッテリー」の検証に成功した。",
-        "光を用いてエネルギーを蓄え、電気として取り出す一連のプロセスを量子力学的な効果で実証した。",
-        "従来の電池の常識を覆す技術であり、次世代の超高速エネルギー貯蔵デバイスへの応用が期待される。"
+        "1年を通じた大規模な追跡調査により、約6割の人が新年の抱負を維持していることが判明",
+        "世間で信じられている「ほとんどが失敗する」という通説に疑問を投げかける結果に",
+        "従来型のありふれた目標設定のアドバイス自体は、達成率に大きな差を生んでいなかった"
       ],
-      "why_it_matters": "物理法則の新たな応用によって、これまでのバッテリー技術の限界を突破する可能性を示しています。未来のモビリティや電子機器のエネルギー効率を根本から変える基礎科学の大きな成果です。",
+      "why_it_matters": "私たちが抱く「目標達成の難しさ」に関する一般的な思い込みを科学的に検証したもので、新年を迎える知的好奇心をくすぐるトピックです。",
       "keywords": [
-        "量子バッテリー",
-        "量子力学",
-        "次世代エネルギー"
-      ],
-      "image_url": "https://nazology.kusuguru.co.jp/_emdash/api/media/file/01MB16FW1WZ0ZJ1F7HTMRKKEPS.jpg",
-      "sources": [
-        {
-          "name": "ナゾロジー",
-          "url": "https://nazology.kusuguru.co.jp/archives/222142",
-          "lang": "ja",
-          "original_title": "「デカいほど充電が速い」常識破りの量子バッテリーが誕生"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-09",
-      "category": "culture",
-      "category_label": "アート・カルチャー",
-      "category_emoji": "🎨",
-      "is_top3": false,
-      "title": "フィンランドのデザインが古びない理由、自然と素材の美学",
-      "summary_points": [
-        "北欧フィンランドのテキスタイルやジュエリー、建築に宿るタイムレスなデザインの秘密が注目されている。",
-        "過酷な気候や自然環境からインスピレーションを得た造形は、流行に左右されない普遍的な魅力を放つ。",
-        "持続可能性と機能性を高次元で融合させた北欧デザインの思想は、現代のデザイナーたちに影響を与え続けている。"
-      ],
-      "why_it_matters": "大量生産・大量消費の現代において、世代を超えて愛され続けるデザインの本質を問い直す契機となります。素材への敬意と機能美の調和は、知的なカルチャー探求において欠かせない視点です。",
-      "keywords": [
-        "フィンランド",
-        "デザイン",
-        "北欧カルチャー"
-      ],
-      "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/IMG_2340.jpg",
-      "sources": [
-        {
-          "name": "AXIS Web",
-          "url": "https://www.axismag.jp/posts/2026/12/735789.html",
-          "lang": "ja",
-          "original_title": "フィンランドのデザインは、なぜ古びないのか ――テキスタイル、ジュエリー、建築の「いま」を訪ねて"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-30-10",
-      "category": "entertainment",
-      "category_label": "エンタメ",
-      "category_emoji": "🎬",
-      "is_top3": false,
-      "title": "「劇場版 忍たま乱太郎」が初放送、ファンの間で高まる熱気",
-      "summary_points": [
-        "名作アニメの人気作を映画化した「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」がテレビ初放送を迎える。",
-        "緻密なストーリーとキャラクターの魅力でファンの高い評価を得ており、年末年始の注目コンテンツとなっている。",
-        "長年愛される作品群の深みと、アニメーション業界における質の高い表現力が改めて脚光を浴びている。"
-      ],
-      "why_it_matters": "単なる子供向けアニメの枠を超え、大人の鑑賞にも堪えうる重厚な物語性とキャラクター描写は、日本のアニメーション文化の成熟度を示しています。ファンの間で語り継がれる名作の魅力に迫ります。",
-      "keywords": [
-        "忍たま乱太郎",
-        "劇場版アニメ",
-        "日本アニメ"
+        "心理学",
+        "行動科学",
+        "研究"
       ],
       "image_url": "",
       "sources": [
         {
-          "name": "アニメ！アニメ！",
-          "url": "http://animeanime.jp/article/2026/12/29/106066.html",
-          "lang": "ja",
-          "original_title": "「劇場版 忍たま乱太郎 ドクタケ忍者隊最強の軍師」明日12月30日に初放送！ 珠玉の「軍師」セレクションは12月31日に一挙お届け"
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "lang": "en",
+          "original_title": "Do New Year’s resolutions really work? Scientists have a surprising answer"
         }
       ]
     },
     {
-      "id": "2026-12-30-11",
+      "id": "2026-12-31-09",
+      "category": "culture",
+      "category_label": "アート・カルチャー",
+      "category_emoji": "🎨",
+      "is_top3": false,
+      "title": "英国ベントレーが本社工場ファクトリーツアーを一般公開、職人技の現在地",
+      "summary_points": [
+        "高級自動車メーカーのベントレーが、英国クルーの本社工場ツアーを一般に公開へ",
+        "これまでオーナー限定だったファクトリーツアーを通じて、クラフトマンシップを体感できる",
+        "伝統的な手仕事と最新の先端技術が融合する製造現場のいまを伝える試み"
+      ],
+      "why_it_matters": "ものづくりの裏側にある職人の技とブランドの哲学に一般が触れられるようになることで、デザインや工業製品への理解がより深まります。",
+      "keywords": [
+        "ベントレー",
+        "ファクトリーツアー",
+        "デザイン"
+      ],
+      "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/Public-Factory-Tours-1-720x480.jpg",
+      "sources": [
+        {
+          "name": "AXIS Web",
+          "url": "https://www.axismag.jp/posts/2026/12/735443.html",
+          "lang": "ja",
+          "original_title": "ベントレーが英国本社工場を一般公開。職人技と先端技術に触れるファクトリーツアー"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-10",
+      "category": "entertainment",
+      "category_label": "エンタメ",
+      "category_emoji": "🎬",
+      "is_top3": false,
+      "title": "Mrs. GREEN APPLEが「日本レコード大賞」で史上初の4連覇を達成",
+      "summary_points": [
+        "年末の音楽シーンを彩る日本レコード大賞で、ミセスが前人未到の4連覇を達成した",
+        "新人賞にはモナキが選ばれ、涙ながらに喜びを報告するなどフレッシュな話題も",
+        "長年愛される名曲の披露やアーティストたちの活動が大きな注目を集めた"
+      ],
+      "why_it_matters": "日本の音楽シーンにおける歴史的な快挙であり、エンターテインメント業界のトレンドや時代の象徴をフラットに捉える重要なトピックです。",
+      "keywords": [
+        "日本レコード大賞",
+        "Mrs. GREEN APPLE",
+        "音楽"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（エンタメ）",
+          "url": "https://news.yahoo.co.jp/pickup/6608234?source=rss",
+          "lang": "ja",
+          "original_title": "ミセス 史上初の「レコ大」4連覇"
+        },
+        {
+          "name": "Yahoo!ニュース（エンタメ）",
+          "url": "https://news.yahoo.co.jp/pickup/6608217?source=rss",
+          "lang": "ja",
+          "original_title": "モナキ 涙のレコ大最優秀新人賞"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-11",
       "category": "sports",
       "category_label": "スポーツ",
       "category_emoji": "🏅",
       "is_top3": false,
-      "title": "プレミアリーグで躍進するリーズ、欧州出場権へ視界良好",
+      "title": "プレミアリーグ首位争い、アーセナルがフラムを下してリードを拡大",
       "summary_points": [
-        "イングランド・プレミアリーグでリーズ・ユナイテッドが好調を維持し、上位争いに加わっている。",
-        "堅実な戦術とチームの総合力がかみ合い、2002年以来となるシーズン序盤の高順位をキープしている。",
-        "名門復活を目指すチームの快進撃は、欧州カップ戦出場に向けた現実的な目標として現地サポーターを熱狂させている。"
+        "アーセナルがフラム戦で逆転勝利を収め、プレミアリーグの首位を守り抜いた",
+        "マンチェスター・ユナイテッドやチェルシーもそれぞれ勝利を収めて好調を維持",
+        "年の瀬の過密日程の中、各チームが欧州出場権や順位浮上を目指して激戦を展開"
       ],
-      "why_it_matters": "欧州サッカーの激しい競争環境において、組織的な戦術と育成が実を結ぶ過程を示しています。データ分析と監督の手腕がもたらすチーム改革の成功例としてスポーツ界で高く評価されています。",
+      "why_it_matters": "世界最高峰のサッカーリーグにおける白熱した首位争いは、スポーツファンにとって見逃せない欧州スポーツのハイライトです。",
       "keywords": [
         "プレミアリーグ",
-        "リーズ",
-        "欧州サッカー"
+        "アーセナル",
+        "サッカー"
       ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/502b/live/61e646b0-049b-11f2-857b-116d6e26972c.jpg",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe"
+          "original_title": "Man Utd beat Sunderland to earn consecutive wins"
         },
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "Five star Leeds thrash Hull to move into top four"
+          "original_title": "Arsenal extend lead at the top after fighting back to beat Fulham"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Rogers scores stunner as Chelsea add to Ipswich's woes"
         }
       ]
     },
     {
-      "id": "2026-12-30-12",
+      "id": "2026-12-31-12",
       "category": "discovery",
       "category_label": "未知の扉",
       "category_emoji": "🧭",
       "is_top3": false,
-      "title": "発酵の仕組みは「微生物の食事」、腐敗と発酵の境界線",
+      "title": "地球の海の水はどこから来たのか？月の砂の分析が示す意外な真実",
       "summary_points": [
-        "私たちが日常で口にするパンやみそなどの発酵食品は、微生物の代謝活動という「食事」の結果生み出されている。",
-        "微生物が栄養源を分解・変換するプロセスは腐敗と本質的に同じであり、人間にとって有益かどうかの違いにすぎない。",
-        "古代から人類が利用してきた発酵技術の背景には、自然界のミクロな生態系との巧みな共生関係があった。"
+        "地球の海は宇宙からの隕石が運んだという通説に、アポロ計画の月の砂が異議を唱えた",
+        "約40億年前以降に落ちた隕石が運んだ水は、地球の海のごく一部にすぎないと判明",
+        "地球の水がどのようなプロセスで形成されたのか、惑星科学の歴史を塗り替える発見"
       ],
-      "why_it_matters": "普段何気なく消費している食品の背後にある科学的メカニズムと歴史を知ることで、自然界の循環システムに対する理解が深まります。人類の知恵と微生物の営みが織りなす知的な知的探求の扉を開きます。",
+      "why_it_matters": "私たちが当たり前のように見上げている月と、母なる地球の知られざる歴史を紐解く、知的好奇心を刺激する壮大な科学の扉です。",
       "keywords": [
-        "発酵",
-        "微生物",
-        "食文化"
+        "惑星科学",
+        "月の砂",
+        "地球の海"
       ],
-      "image_url": "https://nazology.kusuguru.co.jp/wp-content/uploads/2026/12/fermentation-eyecatch.jpg",
+      "image_url": "https://nazology.kusuguru.co.jp/_emdash/api/media/file/01MB3RE2TTV0Z9BPYAYNBEYKKK.jpg",
       "sources": [
         {
           "name": "ナゾロジー",
-          "url": "https://nazology.kusuguru.co.jp/archives/218466",
+          "url": "https://nazology.kusuguru.co.jp/archives/222330",
           "lang": "ja",
-          "original_title": "発酵の仕組みは「微生物の食事」？ パンやみそから9000年前の飲み物まで、腐敗との違い"
+          "original_title": "地球の海は「隕石のお届け物」じゃなかった"
         }
       ]
     }
   ],
   "daily_trivia": {
-    "title": "なぜ「右側通行」と「左側通行」に分かれたのか？歴史の必然",
-    "category_tag": "歴史と制度の裏話",
-    "hook": "私たちが歩くときや車を運転するとき、日本が「左側」で米国が「右側」なのには、古代の武士や騎士たちの身を守る知恵が深く関係していました。",
+    "title": "「保存食の歴史は水分を奪う歴史だった？身近な食品に隠された科学」",
+    "category_tag": "科学と歴史の裏話",
+    "hook": "同じように水分を含んでいるはずの食パンとイチゴジャム。なぜジャムのほうが圧倒的に腐りにくいのでしょうか？そこには人類が数千年にわたり培ってきた「水分のコントロール」という知恵が隠されています。",
     "deep_dive": [
-      "中世のヨーロッパでは、ほとんどの人が右利きでした。そのため、剣を持つ右手をいつでも相手に向けられるようにするため、すれ違うときは互いの左側を通るのが自然なルールとなりました。これが馬に乗る騎士たちの基本的な交差作法となり、イギリスなどで左側通行の基盤が作られたといわれています。",
-      "一方で、フランスやアメリカなどの大陸では、農作業で複数の馬に荷車を引かせる際、御者が左側の馬に乗って右ムチを振るう習慣が広まりました。そのため、対向車と安全に行き交うためには右側に寄る必要が生じ、これが米国の右側通行の起源になったという説が有力です。",
-      "さらに近代に入ると、ナポレオンが軍事的な戦略や権威の誇示として右側通行をヨーロッパ各地に強制したことも、世界的な分布を決定づける大きな要因となりました。交通ルールという日常的な制度の裏には、武器の持ち方や運搬の歴史という泥臭い実用性が隠されているのです。"
+      "微生物が活動して食べ物を腐敗させるためには、必ず「自由水」と呼ばれる水分が必要になります。冷蔵庫のない時代の人類は、この水分をいかにして食品から奪うか、あるいは糖や塩を使って自由に動けない状態にするかに知恵を絞ってきました。干物や塩ザケといった伝統的な保存食は、まさにこの原則を突いたものです。",
+      "例えばジャムは、多量の砂糖を加えることで水分をしっかり結合させ、微生物が利用できる自由水を奪っています。水分量自体が少なくなくても、微生物にとっては「砂漠のような状態」を作り出しているわけです。人類は科学的な仕組みを知るはるか昔から、経験則としてこの微小な環境制御をマスターしていました。",
+      "塩蔵や乾燥、糖蔵といった先人たちの技術は、現代の食品科学においても基本中の基本として息づいています。保存食の歴史を振り返ることは、私たちが普段何気なく口にしている安全な食事が、物理法則と人類の知恵の結晶の上に成り立っていることを教えてくれます。"
     ],
-    "conversation_tip": "「イギリスや日本が左側通行なのは、むかし侍や騎士が右手に刀を持ってすれ違うときに、利き手でいつでも斬りかかれるようにするためだったんだよ」と話すと、一気に会話が盛り上がります。",
+    "conversation_tip": "「ジャムって水分が結構あるのに腐らないのは、砂糖が微生物から水を奪って砂漠状態にしているからなんだよ」と話すと、今日のコーヒーブレイクでちょっとした知的な会話になります。",
     "deep_questions": [
       {
-        "question": "日本が正式に左側通行を法律で定めたのはいつ頃ですか？",
-        "answer": "日本で道路交通に関する近代的な法整備が進んだのは明治時代です。1900年に警視庁が発令した「人力車夫取締規則」などで左側通行が明文化され、自動車の普及とともに全国的なルールとして定着していきました。"
+        "question": "自由水と結合水はどう違うのですか？",
+        "answer": "自由水は微生物が繁殖や化学反応に利用できる水分ですが、結合水はタンパク質や塩分などにしっかりと引きつけられていて自由に使えない水分です。食品の保存性を高めるには、この自由水をいかに減らすかが重要になります。"
       },
       {
-        "question": "世界全体で見ると、左側通行と右側通行の割合はどちらが多いですか？",
-        "answer": "圧倒的に右側通行が多く、世界の国の約3分の2が右側通行を採用しています。左側通行なのはイギリスや日本、オーストラリア、インドなどの旧英連邦や島国を中心に約30カ国ほどに限られています。"
+        "question": "古代人はどのようにして乾燥保存の技術を見つけたのですか？",
+        "answer": "乾燥した気候の地域では肉や魚が自然に干からびて食べられることが偶然発見され、それが保存性を高めるという経験則につながりました。塩の存在が知られると、塩分による脱水効果を利用した高度な保存技術へと発展していきました。"
       }
     ]
   },
   "book_recommendations": [
     {
       "kind": "novel",
-      "title": "図書館の魔女",
-      "author": "高田大介",
-      "theme_tag": "歴史と制度",
-      "connection": "言葉の成り立ちや古代の文書、そして人間が築き上げてきた知の体系の裏側を壮大なスケールで描いた傑作ファンタジーです。日々のニュースや歴史的制度の背景にある「言葉と権力の関係」に深い知的好奇心を刺激される一冊です。",
-      "hidden_story": "作中に登場する圧倒的な言語表現や緻密な世界観は、著者の類まれなる言語学・歴史学への深い造詣から丁寧に構築されています。"
+      "title": "銀河鉄道の夜",
+      "author": "宮沢 賢治",
+      "theme_tag": "科学と幻想の旅",
+      "connection": "星空や宇宙、そして地球の成り立ちに思いを馳せる今日の科学ニュースの雰囲気に優しく寄り添う名作です。切なくも美しい銀河の旅を通じて、私たちが住む世界の不思議や命の意味を深く見つめ直すことができます。",
+      "hidden_story": "宮沢賢治が生前自力で出版できた唯一の童話集には入っておらず、ノートに残された幾度もの推敲の跡から、彼の科学的知見と宗教観が幾重にも織り込まれていることが分かっています。"
     },
     {
       "kind": "nonfiction",
-      "title": "測量技師たちの世界",
-      "author": "那須昭一",
-      "theme_tag": "科学と文明",
-      "connection": "日本全国を歩き、過酷な自然環境の中で正確な地図を作り上げた測量技師たちの知られざるドラマを描いたノンフィクションです。科学技術の進歩や測量の裏側にある人間の執念と知恵は、現代のテクノロジー社会を生きる私たちに新鮮な驚きを与えてくれます。",
-      "hidden_story": "私たちが何気なく使っている地図やインフラの裏には、命がけで正確なデータを残そうとした先人たちのドラマが幾重にも眠っています。"
+      "title": "銃・病原菌・鉄",
+      "author": "ジャレド・ダイアモンド",
+      "theme_tag": "歴史と文明の仕組み",
+      "connection": "地球の自然環境や歴史的背景が、なぜ地域ごとに異なる文明の発展を生んだのかを壮大なスケールで解き明かす名著です。私たちが当たり前と考えている現代社会の成り立ちを根底から考え直させてくれます。",
+      "hidden_story": "著者のジャレド・ダイアモンドがこの本の着想を得たのは、パプアニューギニアの政治家から「なぜあなたたちの白人の社会はそんなに豊かなのに、私たちの社会には荷物（モノ）が少ないのか」と素朴な質問を投げかけられたことがきっかけでした。"
     }
   ]
 }
