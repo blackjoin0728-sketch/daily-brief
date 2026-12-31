@@ -1,25 +1,167 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T08:56:41.043408+09:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T05:15:05.003112+09:00",
   "model": "gemini-3.5-flash-lite",
-  "total_fetched": 205,
-  "editor_note": "本日は大晦日。ウクライナ情勢の停戦合意や米国のキューバ空爆といった緊迫する国際ニュースから、生成AIのコード流出問題、そして新しい年に向けて心を整える知的好奇心の扉まで、世界と科学のいまをフラットにお届けします。",
+  "total_fetched": 200,
+  "editor_note": "2027年元日。能登の歩みや米国の対キューバ政策など激動の国際・国内ニュースに加え、数学や古代の人類史といった知的好奇心を刺激する話題をフラットにお届けします。",
   "articles": [
     {
-      "id": "2026-12-31-01",
+      "id": "2027-01-01-01",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": true,
+      "title": "能登半島地震から3年 復興の現在地と見据える未来",
+      "summary_points": [
+        "能登半島地震の発生から3年を迎え、被災地では祈りと共に復興への歩みが続けられています。",
+        "仮設住宅には約1万3千人が暮らし、復興住宅の完成は5%程度と入居長期化の課題が残ります。",
+        "過疎化が進む地域において、「現代集落」としての再起や産業の灯火を守る挑戦が続いています。"
+      ],
+      "why_it_matters": "地震から3年が経過した今も、住まいの再建やインフラ整備には大きな時間がかかっています。被災地が直面する課題は、日本の多くの地方が抱える過疎化や高齢化の縮図であり、社会全体の持続可能性を考える上で重要な教訓を含んでいます。",
+      "keywords": [
+        "能登半島地震",
+        "復興",
+        "地方創生"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVD01S36VD0PJLB00CM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "祈りの日、迎えた被災地 変わる姿と変わらぬ思い 能登半島地震3年"
+        },
+        {
+          "name": "朝日新聞デジタル（速報）",
+          "url": "http://www.asahi.com/articles/ASVDY04CXVDYPQIP00GM.html?ref=rss",
+          "lang": "ja",
+          "original_title": "仮設に1万3千人、復興住宅は完成5％で入居長期化へ 能登地震3年"
+        },
+        {
+          "name": "毎日新聞（速報）",
+          "url": "https://mainichi.jp/articles/20261230/k00/00m/040/331000c",
+          "lang": "ja",
+          "original_title": "目指すのは「現代集落」 能登の「限界集落」、被災後も続く挑戦"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-02",
       "category": "world",
       "category_label": "世界時事",
       "category_emoji": "🌍",
       "is_top3": true,
-      "title": "ウクライナとロシアが新たな48時間停戦合意、新年迎える",
+      "title": "米国のキューバ攻撃をめぐる動向と国際社会の反応",
       "summary_points": [
-        "ウクライナとロシアの間で新たな48時間の一時停戦が発効した。",
-        "新年を挟む形で1月1日の夕方まで継続される予定となっている。",
-        "双方による致命的な空爆が続いた後の合意であり、今後の展開が注目される。"
+        "米国によるキューバへの軍事攻撃を巡り、現地では生活への影響を懸念する声が高まっています。",
+        "キューバのディアルカネル大統領は「帝国にひざまずかない」と述べ、徹底抗戦の姿勢を示しました。",
+        "米国防総省の方針や軍事介入の根拠について、国際社会や国内法制の観点から議論が続いています。"
       ],
-      "why_it_matters": "新年を迎えるタイミングでの停戦合意は、長期化する紛争において極めて異例の動きです。今後の和平交渉への糸口となるか、あるいは一時的な小康状態にとどまるのか、国際社会の動向を左右する重要な局面です。",
+      "why_it_matters": "米国の予期せぬ軍事行動は、カリブ海および中南米の安全保障環境を急激に不安定化させています。冷戦時代を想起させる緊張の高まりは、今後の国際秩序やエネルギー市場にも重大な波及効果をもたらします。",
       "keywords": [
-        "ウクライナ",
+        "キューバ",
+        "米国",
+        "国際情勢"
+      ],
+      "image_url": "https://i.guim.co.uk/img/media/be63be9ac9958aa91fffdf76fff90b396aa7f42d/0_0_6319_5055/master/6319.jpg?width=700&quality=85&auto=format&fit=max&s=3c3b47f490ff9481b5b763383ebc128c",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6608377?source=rss",
+          "lang": "ja",
+          "original_title": "キューバ攻撃の根拠 証拠は乏しく"
+        },
+        {
+          "name": "The Guardian (World)",
+          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "lang": "en",
+          "original_title": "Cuban president vows never to surrender as US urges Americans to consider leaving island"
+        },
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655",
+          "lang": "en",
+          "original_title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-03",
+      "category": "discovery",
+      "category_label": "未知の扉",
+      "category_emoji": "🧭",
+      "is_top3": true,
+      "title": "10万年前の人類「最初のアフリカ脱出」が失敗に終わった理由",
+      "summary_points": [
+        "約10万年前にアフリカを出た初期の人類集団が、アラビア半島南部で定着できず姿を消していたことが判明しました。",
+        "当時の現地は一時期雨が降る豊かな土地でしたが、その後の気候の乾燥化が生活の痕跡を断絶させました。",
+        "現在のアジアや欧州に暮らす人々の祖先は、その約3万年後となる約7万年前に出発した別の集団とされています。"
+      ],
+      "why_it_matters": "「人類の移動は一度きりで直線的だった」という単純な見方を覆し、気候変動が初期人類の生存と拡散にどれほど決定的な影響を与えたかを示す重要な考古学的成果です。",
+      "keywords": [
+        "人類学",
+        "アフリカ脱出",
+        "気候変動"
+      ],
+      "image_url": "https://nazology.kusuguru.co.jp/_emdash/api/media/file/01MAPW7PPGJFWHGT57V613695S.jpg",
+      "sources": [
+        {
+          "name": "ナゾロジー",
+          "url": "https://nazology.kusuguru.co.jp/archives/222128",
+          "lang": "ja",
+          "original_title": "10万年前の人類のアフリカ脱出は、実は失敗していた――なぜなのか？"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-04",
+      "category": "japan",
+      "category_label": "日本時事",
+      "category_emoji": "🇯🇵",
+      "is_top3": false,
+      "title": "首相が年頭所感を発表 不安を希望に変える政治へ",
+      "summary_points": [
+        "新年を迎え、首相が年頭所感を発表し、国民が抱える将来への不安を希望へと変える決意を示しました。",
+        "国内外で激変する政治・経済環境に対応するため、内政および外交両面での政策実行が求められています。",
+        "今後の政権運営においては、対立候補の動向や党内のパワーバランスも重要な焦点となります。"
+      ],
+      "why_it_matters": "新年の幕開けにあたり、政府がどのような国家ビジョンと優先課題を掲げるのかは、今年の国内経済や社会保障の方向性を占う上で基準となります。",
+      "keywords": [
+        "年頭所感",
+        "政治",
+        "首相"
+      ],
+      "image_url": "",
+      "sources": [
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
+          "lang": "ja",
+          "original_title": "首相が年頭所感 不安を希望に変え"
+        },
+        {
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
+          "lang": "ja",
+          "original_title": "総裁選 対立候補現れるかが焦点"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-05",
+      "category": "world",
+      "category_label": "世界時事",
+      "category_emoji": "🌍",
+      "is_top3": false,
+      "title": "ロシアとウクライナが年末年始の停戦合意、捕虜交換を実施",
+      "summary_points": [
+        "ロシアとウクライナの間で48時間の短期停戦が発効し、双方が多数の捕虜の身柄を交換しました。",
+        "停戦期間中にもかかわらず一部地域ではドローン攻撃による犠牲者が出るなど、完全な平穏には至っていません。",
+        "双方は正当な宗教的祝日に合わせた追加の停戦期間の設定についても調整を進めています。"
+      ],
+      "why_it_matters": "終わりの見えない紛争の中での一時的な休戦と対話の試みは、人道的な観点だけでなく、将来的な和平交渉への糸口を見出すための試金石として注目されています。",
+      "keywords": [
+        "ウクライナ侵攻",
         "ロシア",
         "停戦"
       ],
@@ -29,76 +171,76 @@
           "name": "BBC News (World)",
           "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
           "lang": "en",
-          "original_title": "Second 48-hour ceasefire between Ukraine and Russia takes effect"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-02",
-      "category": "world",
-      "category_label": "世界時事",
-      "category_emoji": "🌍",
-      "is_top3": true,
-      "title": "米軍のハバナ空爆を受け、キューバ大統領が「屈服しない」と強調",
-      "summary_points": [
-        "米軍がキューバ・ハバナの造船所などに対して精密空爆を実施した。",
-        "キューバのディアス＝カネル大統領は帝国にひざまずかないと非難した。",
-        "米国のトランプ政権はさらなる強硬姿勢を示し、国際的な議論が拡大している。"
-      ],
-      "why_it_matters": "米国とキューバの関係は1960年代の軍事衝突時代に逆戻りしかねない緊張状態に陥っています。安全保障上の脅威の有無を巡る議論や、国連安保理での米国の孤立など、ラテンアメリカ情勢全体を揺るがす重大な火種となっています。",
-      "keywords": [
-        "キューバ",
-        "アメリカ",
-        "国際情勢"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
-      "sources": [
-        {
-          "name": "BBC News (World)",
-          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Cuba 'will not kneel before the empire', President Díaz-Canel says"
+          "original_title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way"
         },
         {
-          "name": "The Guardian (World)",
-          "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+          "name": "NPR News (World)",
+          "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
           "lang": "en",
-          "original_title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes"
+          "original_title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners"
         },
         {
           "name": "Yahoo!ニュース（国際）",
-          "url": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+          "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
           "lang": "ja",
-          "original_title": "安保理で米孤立 キューバ攻撃巡り"
+          "original_title": "米露首脳 ウ和平交渉の再開へ調整"
         }
       ]
     },
     {
-      "id": "2026-12-31-03",
+      "id": "2027-01-01-06",
+      "category": "economy",
+      "category_label": "経済・ビジネス",
+      "category_emoji": "💹",
+      "is_top3": false,
+      "title": "米政府が中国製自動車の国内販売を禁止、安全保障上の措置",
+      "summary_points": [
+        "米国政府は国家安全保障および国内の雇用保護を理由に、中国製自動車の国内市場での販売を禁止する法案に署名しました。",
+        "自動車産業におけるここ数十年で最大級の強力な規制措置であり、サプライチェーン全体の再編が必至です。",
+        "これに加え、中国とのハイテク分野や貿易をめぐる摩擦は一層深まる見通しです。"
+      ],
+      "why_it_matters": "米中間の経済的デカップリングが自動車という基幹産業の領域にまで及び、グローバルなサプライチェーンや各国のメーカーの戦略に甚大な影響を与えつつあります。",
+      "keywords": [
+        "自動車産業",
+        "米中関係",
+        "貿易規制"
+      ],
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+      "sources": [
+        {
+          "name": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "lang": "en",
+          "original_title": "Trump signs legislation to ban Chinese cars from US market"
+        },
+        {
+          "name": "Yahoo!ニュース（経済）",
+          "url": "https://news.yahoo.co.jp/pickup/6608291?source=rss",
+          "lang": "ja",
+          "original_title": "中国車を2042年まで販売禁止 米国"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-07",
       "category": "ai_gadget",
       "category_label": "AI・ガジェット",
       "category_emoji": "🤖",
-      "is_top3": true,
-      "title": "米Google、不正アクセスにより「Gemini 4」のコードが流出",
+      "is_top3": false,
+      "title": "GoogleのAI「Gemini」関連コードがクラウドテスト環境から流出",
       "summary_points": [
-        "Googleが独立したクラウドテスト環境への不正侵入を受けたことを公表した。",
-        "次世代AIモデル「Gemini 4 Hydrogen」などのコードが外部に流出した。",
-        "米連邦捜査局（FBI）なども巻き込んだサイバーセキュリティ上の重大事案となっている。"
+        "米Googleの独立したクラウドテスト環境に対する不正侵入が発生し、AIモデルに関するコードが外部に流出しました。",
+        "流出したのは最新のGeminiモデルに関連するコードであり、同社が詳細な原因究明を進めています。",
+        "FBIもサイバー攻撃の経緯について捜査に着手するなど、AI開発企業におけるセキュリティの重要性が改めて浮き彫りになっています。"
       ],
-      "why_it_matters": "生成AIの最前線を走る主要モデルのソースコード流出は、AI産業全体のセキュリティ体制に深刻な警鐘を鳴らすものです。技術競争が激化する中、企業が直面するサイバー攻撃の脅威と対策の難しさを浮き彫りにしています。",
+      "why_it_matters": "AIの能力が急速に高まる中、最先端のモデルやその設計図をいかにサイバー脅威から守るかは、テクノロジー企業の信頼性を左右する死活問題となっています。",
       "keywords": [
-        "Google",
         "Gemini",
+        "Google",
         "サイバーセキュリティ"
       ],
       "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
       "sources": [
-        {
-          "name": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-          "lang": "en",
-          "original_title": "Google says the Gemini hack was material. It hasn’t said why"
-        },
         {
           "name": "The Verge",
           "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -114,146 +256,22 @@
       ]
     },
     {
-      "id": "2026-12-31-04",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "あす元日にかけ東北や北陸で大雪の予報、交通障害に警戒を",
-      "summary_points": [
-        "日本付近は強い冬型の気圧配置となり、あす元日にかけて大雪が予想される。",
-        "東北や北陸を中心に積雪の急増が懸念され、各自治体が警戒を呼びかけている。",
-        "年末年始の帰省やUターンラッシュの交通機関への影響に注意が必要となる。"
-      ],
-      "why_it_matters": "年末年始の移動が集中する時期に重なった寒波と大雪は、人々の生活や交通網に大きな混乱をもたらします。事前の気象情報の確認と十分な備えが求められる重要な国内ニュースです。",
-      "keywords": [
-        "大雪",
-        "気象情報",
-        "年末年始"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6608252?source=rss",
-          "lang": "ja",
-          "original_title": "あす東北や北陸は大雪予報 警戒を"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-05",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "能登半島地震から長期化、仮設住宅退去後の行き先見えず",
-      "summary_points": [
-        "能登半島地震の被災地で仮設住宅からの移行や生活再建の課題が続いている。",
-        "原発30km圏内の全半壊が多数に上るなど、インフラや住まいの復旧が難航。",
-        "支え合うバス会社や子ども食堂など、地域コミュニティ維持の試みが続けられている。"
-      ],
-      "why_it_matters": "震災から時間が経過する中で、被災者の生活再建や過疎化地域における交通網・インフラの維持は深刻な社会問題です。復興の現実的な課題と、支え合う人々の営みを継続して見つめる必要があります。",
-      "keywords": [
-        "能登半島地震",
-        "復興",
-        "社会問題"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（主要）",
-          "url": "https://news.yahoo.co.jp/pickup/6608257?source=rss",
-          "lang": "ja",
-          "original_title": "能登で見えぬ 仮設退去後の行き先"
-        },
-        {
-          "name": "Yahoo!ニュース（国内）",
-          "url": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
-          "lang": "ja",
-          "original_title": "原発30km圏の全半壊1.4万件 能登"
-        },
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDT0RWMVDTPTIL00QM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "社屋はプレハブ、支える「ワンオペ部長」 能登のバス会社が守るもの"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-06",
-      "category": "japan",
-      "category_label": "日本時事",
-      "category_emoji": "🇯🇵",
-      "is_top3": false,
-      "title": "ニセ警察官詐欺の被害が急増、昨年の1.5倍を超える水準に",
-      "summary_points": [
-        "警察官をかたって現金をだまし取る特殊詐欺の被害が急増している。",
-        "11月までに確認された被害は130件を超え、前年同期比で約1.5倍に拡大。",
-        "手口が巧妙化しており、警察や関係機関が強い警戒と注意を呼びかけている。"
-      ],
-      "why_it_matters": "信頼の象徴である公的機関を装う卑劣な手口は、個人の財産を脅かすだけでなく社会的な信用を揺るがします。年末年始の慌ただしい時期においても、防犯への意識と注意深い対策が不可欠です。",
-      "keywords": [
-        "特殊詐欺",
-        "警察",
-        "防犯"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "朝日新聞デジタル（速報）",
-          "url": "http://www.asahi.com/articles/ASVDY2136VDYUTIL00BM.html?ref=rss",
-          "lang": "ja",
-          "original_title": "ニセ警察詐欺、1億円超被害が昨年の1.5倍 11月までに130件"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-07",
-      "category": "economy",
-      "category_label": "経済・ビジネス",
-      "category_emoji": "💹",
-      "is_top3": false,
-      "title": "2026年の株式市場が終了、日経平均は年間1万円超の上昇を記録",
-      "summary_points": [
-        "2026年の東京株式市場の取引が終了し、大納会の終値をつけた。",
-        "年間を通じて株価は1万円を超える大幅な上昇を記録した。",
-        "物価高や金利動向など経済環境が変化する中で堅調な一年となった。"
-      ],
-      "why_it_matters": "今年のマーケットの動向は、日本経済の企業業績や金融政策の転換点を映し出す鏡です。新年の相場見通しや私たちの生活を取り巻く物価・賃金の動向を考える上での大きな指標となります。",
-      "keywords": [
-        "株式市場",
-        "日経平均",
-        "経済"
-      ],
-      "image_url": "",
-      "sources": [
-        {
-          "name": "Yahoo!ニュース（経済）",
-          "url": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
-          "lang": "ja",
-          "original_title": "年末終値6万1060円 年1万円超上昇"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-08",
+      "id": "2027-01-01-08",
       "category": "science",
       "category_label": "科学・技術",
       "category_emoji": "🔬",
       "is_top3": false,
-      "title": "火星の地下わずか数ミリに生命が隠れている可能性、生存戦略が提唱される",
+      "title": "火星の地下数ミリに生命が潜んでいる可能性、新たな生存戦略",
       "summary_points": [
-        "火星の表面からごく浅い地下に生命が潜んでいる可能性が指摘された。",
-        "空気中の水分を吸収し、ほぼ年間を通じて休眠状態で生き延びる戦略が想定されている。",
-        "将来の火星探査において生命探査のターゲットを絞る上で重要な知見となる。"
+        "科学者チームが、火星の表面からわずか数ミリ下の地下に微生物などの生命が隠れている可能性があるとの見解を発表しました。",
+        "大気中の水分を巧みに取り込み、火星の過酷な環境下で長期間の休眠状態を維持する5つの生存戦略が示されています。",
+        "今後の火星探査ミッションにおいて、生命探査のターゲットエリアを絞り込む上で重要な手がかりとなります。"
       ],
-      "why_it_matters": "地球外生命体の探索において、過酷な宇宙環境でいかに生物が適応できるかを知ることは極めて刺激的です。科学技術の進展が、長年の人類の謎に迫るアプローチを現実のものにしつつあります。",
+      "why_it_matters": "地球外生命体の存在を探る宇宙生物学において、宇宙の過酷な環境を生き抜く生命の驚異的な適応メカニズムを具体的に提示する画期的な研究です。",
       "keywords": [
         "火星",
-        "宇宙生命",
-        "天文学"
+        "宇宙生物学",
+        "生命探査"
       ],
       "image_url": "",
       "sources": [
@@ -266,167 +284,151 @@
       ]
     },
     {
-      "id": "2026-12-31-09",
+      "id": "2027-01-01-09",
       "category": "culture",
       "category_label": "アート・カルチャー",
       "category_emoji": "🎨",
       "is_top3": false,
-      "title": "東京・六本木のホテル屋上に禅の庭が出現、YOSHIROTTENが手がけるアート空間",
+      "title": "オランダの建築スタジオがバクーにデザインした洗練の歩行者橋",
       "summary_points": [
-        "東京・六本木に開業するカルチャービジネスホテルの屋上に新たなアート空間が誕生した。",
-        "アーティストのYOSHIROTTENがデザインを手がけ、瞑想のための禅の庭を構築。",
-        "都市の中心に位置しながら、静謐な体験をもたらすデザインとして注目を集めている。"
+        "オランダの建築スタジオがアゼルバイジャンの首都バクーに、都市の社会生活を豊かにする歩行者橋を完成させました。",
+        "広々としたデッキや滞在用のベンチをしつらえ、ただ通過するだけでなく人々が自然と集い交流できる空間となっています。",
+        "近年の都市景観において、公共空間のデザインがいかに住民のウェルビーイングに寄与するかを示す好例です。"
       ],
-      "why_it_matters": "都市の喧騒の中に現代的な解釈による伝統的空間を組み込む試みは、建築やデザインの新しい可能性を示しています。空間が人々のメンタルや創造性に与える影響を考える好例です。",
+      "why_it_matters": "コンクリート主体の近代都市において、人間中心のパブリックスペースをどのようにデザインするかという建築的アプローチの現在地を示しています。",
       "keywords": [
-        "アート",
-        "デザイン",
-        "建築"
+        "建築",
+        "都市デザイン",
+        "公共空間"
       ],
-      "image_url": "https://www.axismag.jp/axismag-admin/wp-content/uploads/2026/12/main-8-720x480.jpg",
+      "image_url": "https://static-2026.dezeen.com/uploads/2026/12/uns-baku-white-city-pedestrian-bridge-sq_dezeen_2364_col_1-1024x1024.jpg",
       "sources": [
         {
-          "name": "AXIS Web",
-          "url": "https://www.axismag.jp/posts/2026/12/735458.html",
-          "lang": "ja",
-          "original_title": "六本木のホテル屋上に禅の庭。YOSHIROTTENが手がける瞑想のためのアート空間"
+          "name": "Dezeen (Architecture & Design)",
+          "url": "https://www.dezeen.com/2026/12/31/uns-baku-white-city-bridge/",
+          "lang": "en",
+          "original_title": "UNS designs Baku pedestrian bridge to bolster city's \"social life\""
         }
       ]
     },
     {
-      "id": "2026-12-31-10",
+      "id": "2027-01-01-10",
       "category": "entertainment",
       "category_label": "エンタメ",
       "category_emoji": "🎬",
       "is_top3": false,
-      "title": "ミセスグリーンアップル、日本レコード大賞で史上初の4連覇を達成",
+      "title": "アニメ主題歌が彩った紅白歌合戦、時代を象徴する圧倒的な歌唱力",
       "summary_points": [
-        "「日本レコード大賞」の受賞者が発表され、Mrs. GREEN APPLEが栄冠に輝いた。",
-        "同賞において史上初となる4年連続の受賞という快挙を成し遂げた。",
-        "幅広い世代に支持される楽曲の強さと、近年の音楽シーンを象徴するトピックとなった。"
+        "年末の国民的音楽番組において、数々の有名アニメ作品を彩った名曲の数々がステージで披露されました。",
+        "世代を超えて愛されるアニメ主題歌を通じて、アーティストたちが持つ「物語を歌う力」の軌跡が広く共有されました。",
+        "音楽業界とアニメカルチャーの結びつきが、エンターテインメント市場においてますます強まっていることを印象づけました。"
       ],
-      "why_it_matters": "年末の音楽シーンを締めくくる歴史的な出来事であり、アーティストの圧倒的な存在感とリスナーとの結びつきを証明しています。大衆文化のトレンドと音楽業界の現在地を映し出すニュースです。",
+      "why_it_matters": "日本のポップカルチャーの核であるアニメと音楽の融合が、いかに幅広い世代の感情を揺さぶり、時代を映し出す鏡となっているかを体現するトピックです。",
       "keywords": [
-        "音楽",
-        "レコード大賞",
-        "エンタメ"
+        "アニメ主題歌",
+        "紅白歌合戦",
+        "ポップカルチャー"
       ],
       "image_url": "",
       "sources": [
         {
-          "name": "Yahoo!ニュース（エンタメ）",
-          "url": "https://news.yahoo.co.jp/pickup/6608234?source=rss",
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/31/106108.html",
           "lang": "ja",
-          "original_title": "ミセス 史上初の「レコ大」4連覇"
+          "original_title": "MISIA、紅組トリは「名探偵コナン」主題歌！ ガンダムファンを泣かせた「オルフェンズの涙」も…アニメ主題歌でたどる圧倒的な“物語を歌う力”の軌跡"
+        },
+        {
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/31/106107.html",
+          "lang": "ja",
+          "original_title": "稲葉浩志、紅白ソロ初出場で「タッチ」！ 「地獄先生ぬ～べ～」から「名探偵コナン」まで、ロックの頂点・B'zがアニメ主題歌に刻んだ伝説"
+        },
+        {
+          "name": "アニメ！アニメ！",
+          "url": "https://animeanime.jp/article/2026/12/31/106106.html",
+          "lang": "ja",
+          "original_title": "King Gnu、紅白で初めてアニメ主題歌を歌う！ 「呪術廻戦」OP「AIZO」で4年ぶり出場 「名探偵コナン」「攻殻機動隊」も彩ったロックの力を振り返る"
         }
       ]
     },
     {
-      "id": "2026-12-31-11",
+      "id": "2027-01-01-11",
       "category": "sports",
       "category_label": "スポーツ",
       "category_emoji": "🏅",
       "is_top3": false,
-      "title": "イングランド・プレミアリーグ、アーセナルが首位を堅持",
+      "title": "ボクシングの元世界王者・井岡一翔が試合後に引退を表明",
       "summary_points": [
-        "プレミアリーグの年末の過密日程で、強豪クラブが激しい戦いを繰り広げた。",
-        "首位を行くアーセナルが粘り強い試合運びで勝利し、リードを広げた。",
-        "リヴァプールやマンチェスター・ユナイテッドも連勝を飾り上位争いが加熱している。"
+        "ボクシングの元世界王者である井岡一翔選手が、再起戦での敗北を受けて現役引退の意向を表明しました。",
+        "試合後には「これ以上できない」とこれまでの競技生活を振り返り、リングを去る決意を語りました。",
+        "長年にわたり日本のボクシング界を牽引し、数々の階級で世界を制してきた功績に大きな敬意が寄せられています。"
       ],
-      "why_it_matters": "世界最高峰のサッカーリーグにおけるシーズンの折り返し地点での攻防は、スポーツファンの知的好奇心を刺激します。戦術の進化や選手たちのコンディショニングの妙が見事に表れる舞台です。",
+      "why_it_matters": "一つの時代を築いた格闘技界のレジェンドが引退を決断したことは、日本スポーツ界における大きな節目のニュースであり、その偉大なキャリアの足跡が改めて讃えられています。",
       "keywords": [
-        "サッカー",
-        "プレミアリーグ",
-        "スポーツ"
-      ],
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/957f/live/b06886c0-04a2-11f2-857b-116d6e26972c.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Liverpool score five as they fight back to beat 10-man Villa"
-        },
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Man Utd beat Sunderland to earn consecutive wins"
-        },
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss",
-          "lang": "en",
-          "original_title": "Arsenal extend lead at the top after fighting back to beat Fulham"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-31-12",
-      "category": "discovery",
-      "category_label": "未知の扉",
-      "category_emoji": "🧭",
-      "is_top3": false,
-      "title": "タイで発見された新種のクモ、日本の妖怪にちなみ「泥田坊」と命名",
-      "summary_points": [
-        "タイで体に泥をまとう独自の性質を持つ新種のクモが発見された。",
-        "泥の中から現れる生態から、日本の伝承に登場する妖怪「泥田坊」にちなんで学名が付けられた。",
-        "生物の巧妙なカモフラージュ能力と、世界各地の科学者に親しまれる日本文化の融合が話題に。"
-      ],
-      "why_it_matters": "自然界の神秘である生物の進化と擬態のメカニズムに、日本古来の妖怪という文化的モチーフが結びついたユニークな発見です。科学と文化が思わぬところで交差する知的好奇心をくすぐるトピックです。",
-      "keywords": [
-        "生物学",
-        "新種",
-        "民俗学"
+        "ボクシング",
+        "井岡一翔",
+        "引退"
       ],
       "image_url": "",
       "sources": [
         {
-          "name": "GIGAZINE",
-          "url": "https://gigazine.net/news/20261231-cryptothele-dorotabo-spider/",
+          "name": "Yahoo!ニュース（主要）",
+          "url": "https://news.yahoo.co.jp/pickup/6608386?source=rss",
           "lang": "ja",
-          "original_title": "泥を体に塗ってカモフラージュする新種のクモが日本の妖怪にちなんで「泥田坊」と名付けられる"
+          "original_title": "井岡が引退表明 これ以上できない"
+        },
+        {
+          "name": "Yahoo!ニュース（スポーツ）",
+          "url": "https://news.yahoo.co.jp/pickup/6608367?source=rss",
+          "lang": "ja",
+          "original_title": "井岡一翔が引退表明 再起戦で敗北"
+        },
+        {
+          "name": "Yahoo!ニュース（スポーツ）",
+          "url": "https://news.yahoo.co.jp/pickup/6608360?source=rss",
+          "lang": "ja",
+          "original_title": "井岡一翔が1回TKO負け ぼう然"
         }
       ]
     }
   ],
   "daily_trivia": {
-    "title": "なぜ昔の人は保存食に「塩」を選んだのか？水分の魔術が生んだ知恵",
-    "category_tag": "科学と歴史の裏話",
-    "hook": "冷蔵庫のない時代、人類はいかにして腐敗の恐怖から食べ物を守り抜いたのでしょうか。その鍵は、微生物を撃退する「水分のコントロール」にありました。",
+    "title": "人類はなぜ「ほどけやすい布」を何千年も織りつづけたのか",
+    "category_tag": "歴史と技術の裏話",
+    "hook": "ハンカチや服の端から糸がスルスルと解けるのは少し不便ですが、実はもっとほどけにくい布の作り方は古代から存在しました。では、なぜ人類はあえて「ほどけやすい布」の機織りを選んだのでしょうか？",
     "deep_dive": [
-      "私たちが口にする食品には多くの水分が含まれていますが、すべての水分が微生物の利用できる状態にあるわけではありません。食品科学ではこれを「水分活性」と呼びます。塩や砂糖を大量に加えると、それらが水分子と強く結びつき、微生物が活動するための自由な水を奪い去ります。つまり、保存食の本質は乾燥だけでなく、化学的な力で水を「使えなくする」ことだったのです。",
-      "縄文時代の遺跡からも海水から塩を作るための土器が見つかっているように、人類は太古の昔から塩の持つ防腐効果に気づいていました。現代の私たちは冷蔵庫のスイッチ一つで食材の鮮度を保てますが、かつての職人や主婦たちは経験と勘、そして自然の物理法則を利用して、魚や野菜を冬の間持たせるための知恵を磨き上げました。塩辛やジャムが長持ちするのは、まさにこの浸透圧と水分の束縛のメカニズムのおかげです。",
-      "面白いことに、この「水分を奪う」というアプローチは、干物や塩蔵だけでなく、現代のフリーズドライ技術や宇宙食の保存にもそのまま受け継がれています。時代や科学技術が変わっても、微生物との生存競争において人類が使う基本戦略は、数千年前からほとんど変わっていないのです。"
+      "私たちが普段着ている服の多くは、縦糸と横糸を交互に交差させる「平織り」などの手法で作られています。この構造はハサミを入れたり端を切ったりすると簡単に糸がほつれてしまう弱点を持っています。しかし考古学の調査によると、古代の人々はフェルトのように糸を解けないように絡ませる技法や、より強固な組織を作る方法を知っていながら、あえて糸を交差させて織る方法を発達させました。",
+      "その最大の理由は、布の「しなやかさ」と「通気性」にありました。糸を一本ずつ交差させて織る布は、体に優しくフィットし、折りたたんだり縫製したりするのが非常に容易です。さらに、植物の繊維や動物の毛から紡いだ糸を巧みに操ることで、軽くて丈夫、かつ気候の変化に対応できる衣服を大量に生産することが可能になったのです。つまり、多少のほつれやすさは、それらを補って余りある圧倒的な利便性と引き換えに選ばれた特性でした。",
+      "弥生時代の遺跡などから出土する「紡錘車」という小さな円盤は、まさにその細い糸を効率よく大量に紡ぐために人類が発明した知恵の結晶です。私たちが何気なく身にまとっている「布」の歴史の裏には、素材の特性を極限まで引き出しながら、暮らしを快適にしようとした数千年にわたる先人たちの試行錯誤が隠されているのです。"
     ],
-    "conversation_tip": "「ジャムとパンって水分量はほとんど同じなのに、なんでジャムは腐りにくいと思う？」と出題すれば、食卓の会話が盛り上がること間違いなしです。",
+    "conversation_tip": "「服の端がほつれるのは不便だけど、あれは人類が太古の昔にしなやかさと通気性を手に入れるために選んだ合理的なトレードオフなんだよね」と語ると、普段のファッションや歴史の見方がちょっと変わって盛り上がります。",
     "deep_questions": [
       {
-        "question": "塩分が微生物の細胞を破壊する仕組みはどうなっているのですか？",
-        "answer": "高濃度の塩水にさらされた微生物の細胞は、浸透圧の原理によって内部の水分が外へ吸い出されてしまいます。細胞が干からびて脱水状態になるため、生命活動や分裂ができなくなるのです。"
+        "question": "古代の人はどんな道具を使って最初の糸を紡いでいたのですか？",
+        "answer": "遺跡から出土する「紡錘車」と呼ばれる中央に穴の開いた石や土器の破片が使われました。これに棒を挿してコマのように回転させることで、植物の繊維や動物の毛を撚り合わせ、均一で強い糸を効率よく作り出すことができました。"
       },
       {
-        "question": "砂糖漬けであるジャムが腐らないのも塩と同じ理由ですか？",
-        "answer": "基本的には同じ原理です。砂糖も塩と同様に水分子と結びつきやすいため、微生物が利用できる自由水を奪い、浸透圧によって菌の繁殖を抑える効果を発揮します。"
+        "question": "ほどけにくい布の代表例にはどのようなものがありますか？",
+        "answer": "代表的なものにフェルトなどの不織布があります。これらは糸を織るのではなく、繊維を熱や水分、圧力で直接絡ませて作ります。非常にほつれにくい反面、平織りの布のようなドレープ性や通気性を出すのが難しいため、用途が限られてきました。"
       }
     ]
   },
   "book_recommendations": [
     {
       "kind": "novel",
-      "title": "銀河鉄道の父",
-      "author": "門井慶喜",
-      "theme_tag": "歴史と家族のドラマ",
-      "connection": "宮沢賢治の生涯を、厳格でありながら深い愛情で支え続けた父親の視点から描いた直木賞受賞作です。大晦日のような家族が集う季節に、親子の絆や人が表現に向き合う情熱の原点を静かに見つめ直すことができます。",
-      "hidden_story": "作中で描かれる宮沢家の人々のやり取りや、質実剛健でありながら文化を愛した東北の空気感は、史料の綿密な読み込みによって見事に再現されています。"
+      "title": "測量技師たちの世界",
+      "author": "ダニエル・ケールマン",
+      "theme_tag": "実在の場所とモデル",
+      "connection": "地理や大地を正確に捉えようとした実在の偉人たちの情熱を描いた名作です。今回のニュースにある科学的な探究心や、未知の領域を切り拓く人類の歴史的営みとも深く共鳴し、知的好奇心を心地よく刺激してくれます。",
+      "hidden_story": "作中に登場する科学者たちの奇妙な人間関係や実話に基づくエピソードは、理知的な視点とユーモアが絶妙にブレンドされており、読む者の知的好奇心を大いにくすぐります。"
     },
     {
       "kind": "nonfiction",
-      "title": "コンパスの歴史",
-      "author": "アミール・D・アクセル",
-      "theme_tag": "科学と文明の歩み",
-      "connection": "人類が地球上の現在地を知るために生み出した「磁石と方位磁針」の発展をたどる名著です。宇宙探査や地球の物理現象に思いを馳せる今日の科学ニュースの背景にある、地味ながらも偉大な技術革新のドラマを深く味わうことができます。",
-      "hidden_story": "羅針盤が中国で発明されてからイスラム圏を経由してヨーロッパに伝わり、大航海時代を切り開くまでの歴史は、まるでスリリングな冒険小説のようなダイナミズムに満ちています。"
+      "title": "フェルマーの最終定理",
+      "author": "サイモン・シン",
+      "theme_tag": "科学と文明",
+      "connection": "3世紀にわたって数学者たちを悩ませた難問に挑んだ人々のドラマを描いたノンフィクションの金字塔です。今日の記事で見られる最先端の研究や、人類が長年積み重ねてきた知性の軌跡に通じる感動があります。",
+      "hidden_story": "ワイルズが証明を完成させるまでの7年間、家族にも隠して屋根裏部屋で没頭していたという驚異的なエピソードは、科学的探究の執念を物語る伝説として知られています。"
     }
   ]
 }
